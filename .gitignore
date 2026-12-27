@@ -1,0 +1,7 @@
+.venv/
+data/corpus.jsonl
+data/frames.json
+data/filings_meta.json
+kaggle/data/
+__pycache__/
+.pytest_cache/

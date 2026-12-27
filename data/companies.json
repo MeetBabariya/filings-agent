@@ -1,0 +1,842 @@
+{
+ "0001101239-26-000032": {
+  "name": "Equinix INC",
+  "year_end": "2025-12-31"
+ },
+ "0001868275-26-000032": {
+  "name": "Constellation Energy Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001921963-26-000015": {
+  "name": "Atmus Filtration Technologies Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000908255-26-000011": {
+  "name": "Borgwarner INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001408198-26-000011": {
+  "name": "MSCI INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-015920": {
+  "name": "THE Davey TREE Expert Company",
+  "year_end": "2025-12-31"
+ },
+ "0001606268-26-000013": {
+  "name": "Via Renewables, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000821483-26-000005": {
+  "name": "Par Pacific Holdings, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001140361-26-007380": {
+  "name": "Lincoln Educational Services Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-017085": {
+  "name": "Select Water Solutions, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001156039-26-000013": {
+  "name": "Elevance Health, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012377": {
+  "name": "Cactus, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001398659-26-000004": {
+  "name": "Genpact Limited",
+  "year_end": "2025-12-31"
+ },
+ "0001437749-26-005803": {
+  "name": "Gray Media, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000102729-26-000007": {
+  "name": "Valmont Industries, Inc.",
+  "year_end": "2025-12-27"
+ },
+ "0001628280-26-012419": {
+  "name": "Marcus & Millichap, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0000789570-26-000018": {
+  "name": "MGM Resorts International",
+  "year_end": "2025-12-31"
+ },
+ "0001213900-26-024099": {
+  "name": "RUM Group Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001345016-26-000019": {
+  "name": "YELP INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001437749-26-004524": {
+  "name": "Huntsman Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001699838-26-000006": {
+  "name": "Confluent, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001140361-26-007170": {
+  "name": "U S Physical Therapy INC",
+  "year_end": "2025-12-31"
+ },
+ "0002014596-26-000029": {
+  "name": "Concentra Group Holdings Parent, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001964738-26-000007": {
+  "name": "Solventum Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-051422": {
+  "name": "Weyerhaeuser Company",
+  "year_end": "2025-12-31"
+ },
+ "0001590714-26-000018": {
+  "name": "Element Solutions Inc",
+  "year_end": "2025-12-31"
+ },
+ "0001683168-26-001588": {
+  "name": "Athena Bitcoin Global",
+  "year_end": "2025-12-31"
+ },
+ "0001793229-26-000017": {
+  "name": "Claritev Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001875444-26-000010": {
+  "name": "Arhaus, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001506307-26-000011": {
+  "name": "Kinder Morgan, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001651562-26-000015": {
+  "name": "Coursera, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-071569": {
+  "name": "Expeditors International OF Washington, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001013934-26-000006": {
+  "name": "Strategic Education, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001668397-26-000006": {
+  "name": "Medpace Holdings, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-008033": {
+  "name": "Polaris Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001393883-26-000041": {
+  "name": "DHI Group, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-064309": {
+  "name": "Ovintiv Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000793074-26-000071": {
+  "name": "Werner Enterprises, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001609550-26-000016": {
+  "name": "Inspire Medical Systems, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001601548-26-000015": {
+  "name": "V2X, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-063120": {
+  "name": "Dominion Energy, INC",
+  "year_end": "2025-12-31"
+ },
+ "0001704715-26-000010": {
+  "name": "Alpha Metallurgical Resources, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-011213": {
+  "name": "AdaptHealth Corp.",
+  "year_end": "2025-12-31"
+ },
+ "0001039684-26-000006": {
+  "name": "Oneok, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-013442": {
+  "name": "Liberty Capital Corp",
+  "year_end": "2025-12-31"
+ },
+ "0001000623-26-000016": {
+  "name": "Mativ Holdings, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-042983": {
+  "name": "Unitil Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-067039": {
+  "name": "CTS Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001670076-26-000020": {
+  "name": "Frontier Group Holdings, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-024682": {
+  "name": "FGI Industries Ltd.",
+  "year_end": "2025-12-31"
+ },
+ "0001038074-26-000005": {
+  "name": "Silicon Laboratories INC.",
+  "year_end": "2026-01-03"
+ },
+ "0001622536-26-000017": {
+  "name": "Talen Energy Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-048139": {
+  "name": "Church & Dwight CO., INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-010570": {
+  "name": "Sonic Automotive, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001099800-26-000009": {
+  "name": "Edwards Lifesciences Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0000937556-26-000017": {
+  "name": "Masimo CORP",
+  "year_end": "2026-01-03"
+ },
+ "0001944013-26-000095": {
+  "name": "Crane Company",
+  "year_end": "2025-12-31"
+ },
+ "0001401257-26-000015": {
+  "name": "Forum Energy Technologies, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0000028823-26-000008": {
+  "name": "Diebold Nixdorf, Incorporated",
+  "year_end": "2025-12-31"
+ },
+ "0000715787-26-000006": {
+  "name": "Interface INC",
+  "year_end": "2025-12-28"
+ },
+ "0001628280-26-006268": {
+  "name": "Norfolk Southern CORP",
+  "year_end": "2025-12-31"
+ },
+ "0001929561-26-000013": {
+  "name": "RXO, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001653477-26-000014": {
+  "name": "Ingevity Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-007757": {
+  "name": "Utz Brands, Inc.",
+  "year_end": "2025-12-28"
+ },
+ "0001566011-26-000003": {
+  "name": "PBF Holding Company LLC",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012545": {
+  "name": "Alignment Healthcare, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-007567": {
+  "name": "KIMBERLY-CLARK Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-007719": {
+  "name": "Gates Industrial Corporation Ltd.",
+  "year_end": "2025-12-31"
+ },
+ "0001282637-26-000005": {
+  "name": "Newmarket Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-067030": {
+  "name": "Saia, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012438": {
+  "name": "H2O America",
+  "year_end": "2025-12-31"
+ },
+ "0000766421-26-000010": {
+  "name": "Alaska AIR Group, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001564408-26-000013": {
+  "name": "SNAP INC",
+  "year_end": "2025-12-31"
+ },
+ "0001071255-26-000015": {
+  "name": "Golden Entertainment, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012555": {
+  "name": "Smurfit Westrock plc",
+  "year_end": "2025-12-31"
+ },
+ "0001833756-26-000013": {
+  "name": "Leonardo DRS, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000077543-26-000028": {
+  "name": "Tutor Perini Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0000792987-26-000011": {
+  "name": "Astec Industries, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-007587": {
+  "name": "CURTISS-WRIGHT Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-016543": {
+  "name": "Voyager Technologies, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001493152-26-009139": {
+  "name": "National Energy Services Reunited CORP.",
+  "year_end": "2025-12-31"
+ },
+ "0000080035-26-000007": {
+  "name": "Preformed Line Products Company",
+  "year_end": "2025-12-31"
+ },
+ "0001410636-26-000034": {
+  "name": "American Water Works Company, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-025290": {
+  "name": "NLI Holdings, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012830": {
+  "name": "Penske Automotive Group, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001743907-26-000032": {
+  "name": "Sun Country Airlines Holdings, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-011965": {
+  "name": "PAPA JOHN\u2019S International, INC.",
+  "year_end": "2025-12-28"
+ },
+ "0001486957-26-000007": {
+  "name": "BWX Technologies, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000078890-26-000010": {
+  "name": "BRINK\u2019S CO",
+  "year_end": "2025-12-31"
+ },
+ "0000076282-26-000007": {
+  "name": "Park-Ohio Holdings Corp",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-009228": {
+  "name": "Figma, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012904": {
+  "name": "Crown Holdings, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-044918": {
+  "name": "Diodes INC",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-085678": {
+  "name": "Cerus CORP",
+  "year_end": "2025-12-31"
+ },
+ "0001097864-26-000006": {
+  "name": "ON Semiconductor CORP",
+  "year_end": "2025-12-31"
+ },
+ "0001529274-26-000009": {
+  "name": "Alkami Technology, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001818383-26-000049": {
+  "name": "MediaAlpha, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000097216-26-000035": {
+  "name": "Terex Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001357615-26-000051": {
+  "name": "KBR, Inc.",
+  "year_end": "2026-01-02"
+ },
+ "0000915913-26-000018": {
+  "name": "Albemarle Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001869198-26-000010": {
+  "name": "Life Time Group Holdings, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001760965-26-000014": {
+  "name": "Kontoor Brands, INC.",
+  "year_end": "2026-01-03"
+ },
+ "0001309402-26-000019": {
+  "name": "Green Plains INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001441236-26-000007": {
+  "name": "Clearwater Paper Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-025932": {
+  "name": "Westrock Coffee Co",
+  "year_end": "2025-12-31"
+ },
+ "0001834622-26-000008": {
+  "name": "Hayward Holdings, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001794515-26-000012": {
+  "name": "ZoomInfo Technologies Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000821189-26-000054": {
+  "name": "EOG Resources, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-067065": {
+  "name": "BETA Bionics, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-055414": {
+  "name": "OGE Energy CORP.",
+  "year_end": "2025-12-31"
+ },
+ "0000802481-26-000011": {
+  "name": "PILGRIM\u2019S Pride Corporation",
+  "year_end": "2025-12-28"
+ },
+ "0001100682-26-000022": {
+  "name": "Charles River Laboratories International, INC.",
+  "year_end": "2025-12-27"
+ },
+ "0000790051-26-000012": {
+  "name": "Carlisle Companies Incorporated",
+  "year_end": "2025-12-31"
+ },
+ "0000835011-26-000031": {
+  "name": "MGP Ingredients, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-009114": {
+  "name": "American States Water CO",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-025219": {
+  "name": "Kronos Worldwide, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0000313616-26-000062": {
+  "name": "Danaher Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-057356": {
+  "name": "The Manitowoc Company, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001841761-26-000010": {
+  "name": "Grove Collaborative Holdings, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001915657-26-000016": {
+  "name": "HF Sinclair Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-015450": {
+  "name": "Traeger, Inc",
+  "year_end": "2025-12-31"
+ },
+ "0000763744-26-000011": {
+  "name": "LCI Industries",
+  "year_end": "2025-12-31"
+ },
+ "0000091440-26-000045": {
+  "name": "Snap-on Inc",
+  "year_end": "2026-01-03"
+ },
+ "0001803737-26-000018": {
+  "name": "Enhabit, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001764046-26-000019": {
+  "name": "Clarivate PLC",
+  "year_end": "2025-12-31"
+ },
+ "0001056288-26-000007": {
+  "name": "Federated Hermes, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000858470-26-000073": {
+  "name": "Coterra Energy INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-092521": {
+  "name": "Myers Industries, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000097476-26-000059": {
+  "name": "Texas Instruments INC",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-019699": {
+  "name": "Arcbest Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001012100-26-000016": {
+  "name": "Sealed AIR CORP",
+  "year_end": "2025-12-31"
+ },
+ "0001031203-26-000064": {
+  "name": "Group 1 Automotive, Inc",
+  "year_end": "2025-12-31"
+ },
+ "0000027430-26-000011": {
+  "name": "THE Dayton Power AND Light Company",
+  "year_end": "2025-12-31"
+ },
+ "0001317630-26-000006": {
+  "name": "ITC Holdings CORP.",
+  "year_end": "2025-12-31"
+ },
+ "0001022079-26-000015": {
+  "name": "Quest Diagnostics Inc",
+  "year_end": "2025-12-31"
+ },
+ "0000045876-26-000010": {
+  "name": "Enviri Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0000879526-26-000036": {
+  "name": "Wabash National Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0000787250-26-000013": {
+  "name": "DPL LLC",
+  "year_end": "2025-12-31"
+ },
+ "0001587523-26-000005": {
+  "name": "Knowles Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001670592-26-000013": {
+  "name": "YETI Holdings, Inc.",
+  "year_end": "2026-01-03"
+ },
+ "0000354963-26-000125": {
+  "name": "Shenandoah Telecommunications Company",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-069307": {
+  "name": "Willis Towers Watson PLC",
+  "year_end": "2025-12-31"
+ },
+ "0001138118-26-000005": {
+  "name": "CBRE Group, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0000827052-26-000012": {
+  "name": "Edison International",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-024573": {
+  "name": "Information Services Group Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012501": {
+  "name": "Solaris Energy Infrastructure, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-025862": {
+  "name": "Cadre Holdings, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012237": {
+  "name": "Supernus, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001895262-26-000076": {
+  "name": "Noble Corporation plc",
+  "year_end": "2025-12-31"
+ },
+ "0001300514-26-000013": {
+  "name": "LAS Vegas Sands CORP",
+  "year_end": "2025-12-31"
+ },
+ "0001140361-26-005311": {
+  "name": "Sensient Technologies Corp",
+  "year_end": "2025-12-31"
+ },
+ "0000089439-26-000008": {
+  "name": "Mueller Industries, INC",
+  "year_end": "2025-12-27"
+ },
+ "0001737706-26-000010": {
+  "name": "Seadrill Limited",
+  "year_end": "2025-12-31"
+ },
+ "0001274494-26-000021": {
+  "name": "First Solar, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-023496": {
+  "name": "Mayville Engineering Company, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-008067": {
+  "name": "Westinghouse AIR Brake Technologies Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001739940-26-000006": {
+  "name": "The Cigna Group",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-006372": {
+  "name": "ZURN Elkay Water Solutions Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001571949-26-000004": {
+  "name": "Intercontinental Exchange, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-015791": {
+  "name": "Cross Country Healthcare, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-019108": {
+  "name": "PC Connection, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0000084839-26-000008": {
+  "name": "Rollins, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001866368-26-000011": {
+  "name": "Clearwater Analytics Holdings, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001532286-26-000005": {
+  "name": "Nine Energy Service, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-008116": {
+  "name": "Aon plc",
+  "year_end": "2025-12-31"
+ },
+ "0001437749-26-005316": {
+  "name": "Douglas Dynamics, INC",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-045495": {
+  "name": "Parsons Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-007695": {
+  "name": "Service Corporation International",
+  "year_end": "2025-12-31"
+ },
+ "0001585364-26-000009": {
+  "name": "Perrigo Company plc",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-046028": {
+  "name": "Bright Horizon Energy Corp",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012013": {
+  "name": "Vericel Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001660280-26-000005": {
+  "name": "Tenable Holdings, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0000898173-26-000009": {
+  "name": "O Reilly Automotive Inc",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-066820": {
+  "name": "MKS INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-067872": {
+  "name": "Avista CORP",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012779": {
+  "name": "Primo Brands Corp",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-065627": {
+  "name": "Allison Transmission Holdings, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001865107-26-000008": {
+  "name": "a.k.a. Brands Holding Corp.",
+  "year_end": "2025-12-31"
+ },
+ "0001922446-26-000020": {
+  "name": "Diversified Energy Company",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-020461": {
+  "name": "Axcelis Technologies INC",
+  "year_end": "2025-12-31"
+ },
+ "0001376139-26-000014": {
+  "name": "CVR Energy, INC",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-067145": {
+  "name": "Atlas Energy Solutions Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-005939": {
+  "name": "Philip Morris International Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000064803-26-000010": {
+  "name": "CVS Health Corp",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-018859": {
+  "name": "Harmony Biosciences Holdings, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-015252": {
+  "name": "Bowman Consulting Group LTD.",
+  "year_end": "2025-12-31"
+ },
+ "0001104659-26-021621": {
+  "name": "Tootsie ROLL Industries INC",
+  "year_end": "2025-12-31"
+ },
+ "0001378950-26-000035": {
+  "name": "CARPARTS.COM, INC.",
+  "year_end": "2026-01-03"
+ },
+ "0001628280-26-007500": {
+  "name": "Hubbell INC",
+  "year_end": "2025-12-31"
+ },
+ "0001060391-26-000094": {
+  "name": "Republic Services, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001563190-26-000057": {
+  "name": "Compass, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001568651-26-000011": {
+  "name": "Oscar Health, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-010694": {
+  "name": "Quaker Chemical Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0000851968-26-000011": {
+  "name": "Mohawk Industries, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-082863": {
+  "name": "Hackett Group, Inc.",
+  "year_end": "2025-12-26"
+ },
+ "0000880266-26-000010": {
+  "name": "AGCO CORP",
+  "year_end": "2025-12-31"
+ },
+ "0000097134-26-000008": {
+  "name": "Tennant CO",
+  "year_end": "2025-12-31"
+ },
+ "0000106640-26-000009": {
+  "name": "Whirlpool CORP",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-007668": {
+  "name": "Zebra Technologies Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001437749-26-007065": {
+  "name": "NCS Multistage Holdings, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001309108-26-000010": {
+  "name": "WEX Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-010666": {
+  "name": "ERIE Indemnity Company",
+  "year_end": "2025-12-31"
+ },
+ "0001628280-26-012671": {
+  "name": "Teradata Corporation",
+  "year_end": "2025-12-31"
+ },
+ "0001158463-26-000007": {
+  "name": "Jetblue Airways CORP",
+  "year_end": "2025-12-31"
+ },
+ "0001031296-26-000046": {
+  "name": "Firstenergy CORP",
+  "year_end": "2025-12-31"
+ },
+ "0001193125-26-084392": {
+  "name": "Tegna INC.",
+  "year_end": "2025-12-31"
+ },
+ "0001043277-26-000009": {
+  "name": "C.H. Robinson Worldwide, Inc.",
+  "year_end": "2025-12-31"
+ },
+ "0000107263-26-000006": {
+  "name": "Williams Companies, INC.",
+  "year_end": "2025-12-31"
+ },
+ "0000931148-26-000017": {
+  "name": "Graftech International LTD.",
+  "year_end": "2025-12-31"
+ },
+ "0001805651-26-000016": {
+  "name": "MarketWise, Inc.",
+  "year_end": "2025-12-31"
+ }
+}

@@ -1,0 +1,7 @@
+huggingface-hub==2.8.0
+numpy==2.5.5
+pyarrow==27.0.0
+pytest==9.2.0
+rank-bm25==0.2.2
+requests==2.34.2
+tokenizers==1.0.1

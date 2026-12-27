@@ -1,0 +1,2188 @@
+[
+ {
+  "type": "ratio",
+  "question": "What was Solaris Energy Infrastructure, INC.'s operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": 16.86921693692888,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "| Operating income | 135,386 | 52,816 | 49,902 |",
+   "| Total revenues | $622,205 | $313,091 | $309,114 |"
+  ],
+  "id": "val-0000"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Rollins, INC. or Cadre Holdings, INC.?",
+  "answer": "Rollins, INC.",
+  "unit": "name",
+  "companies": [
+   "0000084839-26-000008",
+   "0001104659-26-025862"
+  ],
+  "evidence": [
+   "| Net income | $526,705 | $466,379 | 60,326 | 12.9 |",
+   "| Total assets | $3,140,523 | $2,819,695 |",
+   "| Net income | \u200b |  | $44,139 | \u200b |  | $36,133 |",
+   "| Total assets | \u200b |  | $770,031 | \u200b |  | $652,713 |"
+  ],
+  "options": [
+   "Rollins, INC.",
+   "Cadre Holdings, INC."
+  ],
+  "id": "val-0001"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Mayville Engineering Company, Inc.'s total assets change from December 31, 2024 to December 31, 2025?",
+  "answer": 26.49864218865723,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-023496"
+  ],
+  "evidence": [
+   "| Total assets | \u200b |  | $563,640 | \u200b |  | $445,570 |",
+   "| Total assets | \u200b |  | $563,640 | \u200b |  | $445,570 |"
+  ],
+  "id": "val-0002"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Mueller Industries, INC's net cash provided by (used in) operating activities for the fiscal year ended December 27, 2025. Give the answer in millions of US dollars.",
+  "answer": 755.444,
+  "unit": "usd_m",
+  "companies": [
+   "0000089439-26-000008"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | 755,444 | 645,908 |"
+  ],
+  "id": "val-0003"
+ },
+ {
+  "type": "missing",
+  "question": "What was SolarEdge Technologies, Inc.'s total assets as of December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": [],
+  "id": "val-0004"
+ },
+ {
+  "type": "missing",
+  "question": "What was Cross Country Healthcare, Inc.'s net income (loss) attributable to the company for the fiscal year ended December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-015791"
+  ],
+  "evidence": [],
+  "id": "val-0005"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Sensient Technologies Corp's net cash provided by (used in) operating activities change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": -18.66039668853523,
+  "unit": "%",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | 127,826 | 157,151 | 169,697 |",
+   "| Net cash provided by operating activities | 127,826 | 157,151 | 169,697 |"
+  ],
+  "id": "val-0006"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Edison International's ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2024?",
+  "answer": 3.9049844236760123,
+  "unit": "x",
+  "companies": [
+   "0000827052-26-000012"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | 5,800 | 5,014 | 3,401 |",
+   "| Net income available to Edison International common shareholders | 4,459 | 1,284 | 1,197 |"
+  ],
+  "id": "val-0007"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Clearwater Analytics Holdings, Inc.'s stockholders' equity attributable to the company as of December 31, 2025?",
+  "answer": 2021.732,
+  "unit": "usd_m",
+  "companies": [
+   "0001866368-26-000011"
+  ],
+  "evidence": [
+   "| Total stockholders' equity attributable to Clearwater Analytics Holdings, Inc. | 2,021,732 | 1,008,255 |"
+  ],
+  "id": "val-0008"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, ZURN Elkay Water Solutions Corporation or Edison International?",
+  "answer": "Edison International",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-006372",
+   "0000827052-26-000012"
+  ],
+  "evidence": [
+   "| Income from operations | $278.9 | $244.6 | $34.3 | 14.0% |",
+   "| Net sales | $1,695.9 | $1,566.5 | $129.4 | 8.3% |",
+   "| Operating income | 7,093 | 2,930 | 2,627 |",
+   "| Operating revenue | $19,317 | $17,599 | $16,338 |"
+  ],
+  "options": [
+   "ZURN Elkay Water Solutions Corporation",
+   "Edison International"
+  ],
+  "id": "val-0009"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher goodwill as a percentage of total assets in its latest annual report, The Cigna Group or Willis Towers Watson PLC?",
+  "answer": "Willis Towers Watson PLC",
+  "unit": "name",
+  "companies": [
+   "0001739940-26-000006",
+   "0001193125-26-069307"
+  ],
+  "evidence": [
+   "| Goodwill | 44,924 | 44,370 |",
+   "| TOTAL ASSETS | $157,919 | $155,881 |",
+   "| Goodwill | 8,938 | 8,799 |",
+   "| TOTAL ASSETS | $29,530 | $27,681 |"
+  ],
+  "options": [
+   "The Cigna Group",
+   "Willis Towers Watson PLC"
+  ],
+  "id": "val-0010"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Noble Corporation plc's net cash provided by (used in) operating activities change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 45.18906136771044,
+  "unit": "%",
+  "companies": [
+   "0001895262-26-000076"
+  ],
+  "evidence": [
+   "| Net cash provided by (used in) operating activities | 951,678 | 655,475 | 574,337 |",
+   "| Net cash provided by (used in) operating activities | $751,855 | $186,144 | $13,679 | $\u2014 | $951,678 |"
+  ],
+  "id": "val-0011"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Solaris Energy Infrastructure, INC.'s current ratio (total current assets divided by total current liabilities) as of December 31, 2024?",
+  "answer": 3.829765156486045,
+  "unit": "x",
+  "companies": [
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "| Total current assets | 483,023 | 250,976 |",
+   "| Total current liabilities | 163,300 | 65,533 |"
+  ],
+  "id": "val-0012"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Cross Country Healthcare, Inc.'s return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2025?",
+  "answer": -21.127472708602944,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-015791"
+  ],
+  "evidence": [
+   "| Net loss attributable to common stockholders | $(94,852) | $(14,556) | $(80,296) | (551.6)% |",
+   "| Total assets | $448,951 | $589,251 |"
+  ],
+  "id": "val-0013"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Shenandoah Telecommunications Company's total current assets between December 31, 2024 and December 31, 2025?",
+  "answer": 3.0924672027084155,
+  "unit": "%",
+  "companies": [
+   "0000354963-26-000125"
+  ],
+  "evidence": [
+   "| Total current assets | 97,443 | 94,520 |",
+   "| Total current assets | 38,869 | 73,942 | (15,368) | 97,443 |"
+  ],
+  "id": "val-0014"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Noble Corporation plc or Mayville Engineering Company, Inc.?",
+  "answer": "Noble Corporation plc",
+  "unit": "name",
+  "companies": [
+   "0001895262-26-000076",
+   "0001104659-26-023496"
+  ],
+  "evidence": [
+   "| Net income (loss) | $216,717 | $448,353 | $481,902 |",
+   "| Total assets | $7,529,767 | $7,964,768 |",
+   "| Net income (loss) and comprehensive income (loss) | \u200b |  | $(8,110) | \u200b |  | $25,968 | \u200b |  | $7,844 |",
+   "| Total assets | \u200b |  | $563,640 | \u200b |  | $445,570 |"
+  ],
+  "options": [
+   "Noble Corporation plc",
+   "Mayville Engineering Company, Inc."
+  ],
+  "id": "val-0015"
+ },
+ {
+  "type": "missing",
+  "question": "What was First Solar, Inc.'s total assets as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [],
+  "id": "val-0016"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Clearwater Analytics Holdings, Inc.'s current ratio (total current assets divided by total current liabilities) as of December 31, 2025?",
+  "answer": 1.83193568980371,
+  "unit": "x",
+  "companies": [
+   "0001866368-26-000011"
+  ],
+  "evidence": [
+   "| Total current assets | 295,570 | 384,646 |",
+   "| Total current liabilities | 161,343 | 77,052 |"
+  ],
+  "id": "val-0017"
+ },
+ {
+  "type": "missing",
+  "question": "What was Acadia Pharmaceuticals Inc.'s total assets as of December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": [],
+  "id": "val-0018"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Westinghouse AIR Brake Technologies Corporation's research and development expense as a percentage of total revenue for the fiscal year ended December 31, 2024?",
+  "answer": 1.983248291133147,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-008067"
+  ],
+  "evidence": [
+   "| Engineering expenses | (223) | (206) |",
+   "| Total Net sales | 11,167 | 10,387 |"
+  ],
+  "id": "val-0019"
+ },
+ {
+  "type": "missing",
+  "question": "What was CBRE Group, INC.'s total assets as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001138118-26-000005"
+  ],
+  "evidence": [],
+  "id": "val-0020"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, LAS Vegas Sands CORP or Seadrill Limited?",
+  "answer": "Seadrill Limited",
+  "unit": "name",
+  "companies": [
+   "0001300514-26-000013",
+   "0001737706-26-000010"
+  ],
+  "evidence": [
+   "| Total current assets | 4,832 | 4,290 |",
+   "| Total current liabilities | 4,222 | 5,801 |",
+   "| Total current assets | 758 | 928 |",
+   "| Total current liabilities | 374 | 501 |"
+  ],
+  "options": [
+   "LAS Vegas Sands CORP",
+   "Seadrill Limited"
+  ],
+  "id": "val-0021"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual report, Edison International or Supernus, Inc.?",
+  "answer": "Edison International",
+  "unit": "name",
+  "companies": [
+   "0000827052-26-000012",
+   "0001628280-26-012237"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | 5,800 | 5,014 | 3,401 |",
+   "| Net income available to Edison International common shareholders | 4,459 | 1,284 | 1,197 |",
+   "| Operating activities | $(27) | $36 |",
+   "| Net income | 210 | 7 | NM |"
+  ],
+  "options": [
+   "Edison International",
+   "Supernus, Inc."
+  ],
+  "id": "val-0022"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Supernus, Inc.'s income tax expense (benefit) between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 123.07692307692308,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012237"
+  ],
+  "evidence": [
+   "| Income tax expense | 29 | 13 | 126% |",
+   "| Income tax expense | 29 | 13 | 126% |"
+  ],
+  "id": "val-0023"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Aon plc's total current liabilities as of December 31, 2024, in millions of US dollars?",
+  "answer": 22995.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-008116"
+  ],
+  "evidence": [
+   "| Total current liabilities | 23,226 | 22,995 |"
+  ],
+  "id": "val-0024"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Edison International's total current liabilities between December 31, 2024 and December 31, 2025?",
+  "answer": 24.848915748311406,
+  "unit": "%",
+  "companies": [
+   "0000827052-26-000012"
+  ],
+  "evidence": [
+   "| Total current liabilities | 10,536 | 8,439 |",
+   "| Total current liabilities | 10,536 | 8,439 |"
+  ],
+  "id": "val-0025"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Sensient Technologies Corp's return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2024?",
+  "answer": 6.160014309756823,
+  "unit": "%",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "| Net Earnings (GAAP) | $134,489 | $124,666 | 7.9% |",
+   "| Total assets | $2,244,137 | $2,023,794 |"
+  ],
+  "id": "val-0026"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Seadrill Limited's total current liabilities as of December 31, 2025?",
+  "answer": 374.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001737706-26-000010"
+  ],
+  "evidence": [
+   "| Total current liabilities | 374 | 501 |"
+  ],
+  "id": "val-0027"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Intercontinental Exchange, Inc.'s current ratio (total current assets divided by total current liabilities) as of December 31, 2025?",
+  "answer": 1.0197584288363688,
+  "unit": "x",
+  "companies": [
+   "0001571949-26-000004"
+  ],
+  "evidence": [
+   "| Total current assets | 85,778 | 89,095 |",
+   "| Total current liabilities | 84,116 | 89,553 |"
+  ],
+  "id": "val-0028"
+ },
+ {
+  "type": "lookup",
+  "question": "What was The Cigna Group's net income (loss) attributable to the company for the fiscal year ended December 31, 2024, in millions of US dollars?",
+  "answer": 3434.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001739940-26-000006"
+  ],
+  "evidence": [
+   "| Shareholders' net income | $5,957 | $3,434 | $5,164 | $2,523 | 73% | $(1,730) | (34)% |  |"
+  ],
+  "id": "val-0029"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Cross Country Healthcare, Inc.'s cash paid to repurchase common stock for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": 6.833,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-015791"
+  ],
+  "evidence": [
+   "| Stock repurchase and retirement | (6,833) | (37,310) | (57,654) |"
+  ],
+  "id": "val-0030"
+ },
+ {
+  "type": "ratio",
+  "question": "What was LAS Vegas Sands CORP's return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2024?",
+  "answer": 6.996999903222685,
+  "unit": "%",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [
+   "| Net income attributable to Las Vegas Sands Corp. | $1,627 | $1,446 | $1,221 |",
+   "| Total assets | $21,920 | $20,666 |"
+  ],
+  "id": "val-0031"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Willis Towers Watson PLC's ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2025?",
+  "answer": 1.1059190031152648,
+  "unit": "x",
+  "companies": [
+   "0001193125-26-069307"
+  ],
+  "evidence": [
+   "| Operating activities | $1,775 | $1,512 |",
+   "| NET INCOME/(LOSS) ATTRIBUTABLE TO WTW | $1,605 | 17% | $(98) | (1)% |"
+  ],
+  "id": "val-0032"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was ZURN Elkay Water Solutions Corporation's cash paid to repurchase common stock for the fiscal year ended December 31, 2023?",
+  "answer": 125.1,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-006372"
+  ],
+  "evidence": [
+   "| Repurchase of common stock | (159.9) | (150.2) | (125.1) |"
+  ],
+  "id": "val-0033"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Shenandoah Telecommunications Company's return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2024?",
+  "answer": 11.137160663872853,
+  "unit": "%",
+  "companies": [
+   "0000354963-26-000125"
+  ],
+  "evidence": [
+   "| Net (loss) income | (32,943) | (9.2)% | 193,817 | 59.1% | (226,760) | NMF |",
+   "| Total assets | $1,910,762 | $1,740,273 |"
+  ],
+  "id": "val-0034"
+ },
+ {
+  "type": "missing",
+  "question": "What was Intercontinental Exchange, Inc.'s total assets as of December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001571949-26-000004"
+  ],
+  "evidence": [],
+  "id": "val-0035"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Solaris Energy Infrastructure, INC.'s total revenue for the fiscal year ended December 31, 2025?",
+  "answer": 622.205,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "| Total revenues | $622,205 | $313,091 | $309,114 |"
+  ],
+  "id": "val-0036"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Sensient Technologies Corp or Information Services Group Inc.?",
+  "answer": "Sensient Technologies Corp",
+  "unit": "name",
+  "companies": [
+   "0001140361-26-005311",
+   "0001104659-26-024573"
+  ],
+  "evidence": [
+   "| Net Earnings (GAAP) | $134,489 | $124,666 | 7.9% |",
+   "| Revenue | $1,612,111 | $1,557,228 | $1,456,450 |",
+   "| Net income | \u200b \u200b \u200b |  | $9,341 | \u200b \u200b \u200b |  | $2,839 | \u200b |",
+   "| Total revenues | \u200b |  | $244,725 | \u200b |  | $247,585 | \u200b |  | $(2,860) |  | (1)% |  |"
+  ],
+  "options": [
+   "Sensient Technologies Corp",
+   "Information Services Group Inc."
+  ],
+  "id": "val-0037"
+ },
+ {
+  "type": "missing",
+  "question": "What was Cadre Holdings, INC.'s net income (loss) attributable to the company for the fiscal year ended December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001104659-26-025862"
+  ],
+  "evidence": [],
+  "id": "val-0038"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Willis Towers Watson PLC's goodwill as a percentage of total assets as of December 31, 2025?",
+  "answer": 30.267524551303758,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-069307"
+  ],
+  "evidence": [
+   "| Goodwill | 8,938 | 8,799 |",
+   "| TOTAL ASSETS | $29,530 | $27,681 |"
+  ],
+  "id": "val-0039"
+ },
+ {
+  "type": "missing",
+  "question": "What was LAS Vegas Sands CORP's total revenue for the fiscal year ended December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [],
+  "id": "val-0040"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual report, Supernus, Inc. or Solaris Energy Infrastructure, INC.?",
+  "answer": "Solaris Energy Infrastructure, INC.",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-012237",
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "| Operating activities | $(27) | $36 |",
+   "| Net income | 210 | 7 | NM |",
+   "| Net cash provided by operating activities | $209,104 | $59,367 | $149,737 |",
+   "| Net income attributable to Solaris Energy Infrastructure, Inc. | 30,169 | 15,808 | 24,336 |"
+  ],
+  "options": [
+   "Supernus, Inc.",
+   "Solaris Energy Infrastructure, INC."
+  ],
+  "id": "val-0041"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Seadrill Limited's total current liabilities as of December 31, 2024, in millions of US dollars?",
+  "answer": 501.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001737706-26-000010"
+  ],
+  "evidence": [
+   "| Total current liabilities | 374 | 501 |"
+  ],
+  "id": "val-0042"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Sensient Technologies Corp's selling, general and administrative expense for the fiscal year ended December 31, 2023?",
+  "answer": 305.274,
+  "unit": "usd_m",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "| Selling and administrative expenses | 332,172 | 315,514 | 305,274 |"
+  ],
+  "id": "val-0043"
+ },
+ {
+  "type": "ratio",
+  "question": "What was First Solar, Inc.'s research and development expense as a percentage of total revenue for the fiscal year ended December 31, 2025?",
+  "answer": 4.472201274635128,
+  "unit": "%",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "| Research and development | $233,421 | $191,375 | $152,307 | $42,046 | 22% | $39,068 | 26% |",
+   "| Net sales | $5,219,376 | $4,206,289 | $3,318,602 | $1,013,087 | 24% | $887,687 | 27% |"
+  ],
+  "id": "val-0044"
+ },
+ {
+  "type": "missing",
+  "question": "What was The Cigna Group's research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001739940-26-000006"
+  ],
+  "evidence": [],
+  "id": "val-0045"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Supernus, Inc.'s total revenue between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 4.292929292929304,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012237"
+  ],
+  "evidence": [
+   "| Net revenue | $1,239 | $1,188 | 4% |",
+   "| Net revenue | $1,239 | $1,188 | 4% |"
+  ],
+  "id": "val-0046"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Noble Corporation plc's return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2024?",
+  "answer": 5.629203512268028,
+  "unit": "%",
+  "companies": [
+   "0001895262-26-000076"
+  ],
+  "evidence": [
+   "| Net income (loss) | $216,717 | $448,353 | $481,902 |",
+   "| Total assets | $7,529,767 | $7,964,768 |"
+  ],
+  "id": "val-0047"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher research and development expense as a percentage of total revenue in its latest annual report, First Solar, Inc. or Westinghouse AIR Brake Technologies Corporation?",
+  "answer": "First Solar, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001274494-26-000021",
+   "0001628280-26-008067"
+  ],
+  "evidence": [
+   "| Research and development | $233,421 | $191,375 | $152,307 | $42,046 | 22% | $39,068 | 26% |",
+   "| Net sales | $5,219,376 | $4,206,289 | $3,318,602 | $1,013,087 | 24% | $887,687 | 27% |",
+   "| Engineering expenses | (223) | (206) |",
+   "| Less: 2025 Net sales | (8,036) | (3,131) | (11,167) |"
+  ],
+  "options": [
+   "First Solar, Inc.",
+   "Westinghouse AIR Brake Technologies Corporation"
+  ],
+  "id": "val-0048"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in LAS Vegas Sands CORP's total assets between December 31, 2024 and December 31, 2025?",
+  "answer": 6.067937675408874,
+  "unit": "%",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [
+   "| Total assets | $21,920 | $20,666 |",
+   "| Total assets | $21,920 | $20,666 |"
+  ],
+  "id": "val-0049"
+ },
+ {
+  "type": "missing",
+  "question": "What was Nine Energy Service, Inc.'s total revenue for the fiscal year ended December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001532286-26-000005"
+  ],
+  "evidence": [],
+  "id": "val-0050"
+ },
+ {
+  "type": "missing",
+  "question": "What was Rollins, INC.'s net income (loss) attributable to the company for the fiscal year ended December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000084839-26-000008"
+  ],
+  "evidence": [],
+  "id": "val-0051"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did PC Connection, INC.'s operating income (loss) change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 2.2871978735241383,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-019108"
+  ],
+  "evidence": [
+   "| Income from operations | \u200b |  | 99,282 | \u200b |  | 97,062 | \u200b |  | 103,153 |",
+   "| Income from operations | \u200b |  | 99,282 | \u200b |  | 97,062 | \u200b |  | 103,153 |"
+  ],
+  "id": "val-0052"
+ },
+ {
+  "type": "missing",
+  "question": "What was Noble Corporation plc's research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001895262-26-000076"
+  ],
+  "evidence": [],
+  "id": "val-0053"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did CBRE Group, INC.'s total assets change from December 31, 2024 to December 31, 2025?",
+  "answer": 26.63331009309764,
+  "unit": "%",
+  "companies": [
+   "0001138118-26-000005"
+  ],
+  "evidence": [
+   "| Total Assets | $30,877 | $24,383 |",
+   "| Total Assets | $30,877 | $24,383 |"
+  ],
+  "id": "val-0054"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Supernus, Inc.'s total revenue for the fiscal year ended December 31, 2024, in millions of US dollars?",
+  "answer": 1188.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-012237"
+  ],
+  "evidence": [
+   "| Net revenue | $1,239 | $1,188 | 4% |"
+  ],
+  "id": "val-0055"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Rollins, INC.'s net income (loss) attributable to the company between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 12.934973487228207,
+  "unit": "%",
+  "companies": [
+   "0000084839-26-000008"
+  ],
+  "evidence": [
+   "| Net income | $526,705 | $466,379 | 60,326 | 12.9 |",
+   "| Net income | $526,705 | $466,379 | 60,326 | 12.9 |"
+  ],
+  "id": "val-0056"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did ZURN Elkay Water Solutions Corporation's total current assets change from December 31, 2024 to December 31, 2025?",
+  "answer": 12.408253704473072,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-006372"
+  ],
+  "evidence": [
+   "| Total current assets | 811.7 | 722.1 |",
+   "| Total current assets | 811.7 | 722.1 |"
+  ],
+  "id": "val-0057"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Mueller Industries, INC's net income (loss) attributable to the company change from the fiscal year ended December 28, 2024 to the fiscal year ended December 27, 2025?",
+  "answer": 26.50315187004344,
+  "unit": "%",
+  "companies": [
+   "0000089439-26-000008"
+  ],
+  "evidence": [
+   "| Net income | 765,191 | 604,879 | 26.5 |",
+   "| Net income | 765,191 | 604,879 | 26.5 |"
+  ],
+  "id": "val-0058"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Nine Energy Service, Inc.'s stockholders' equity attributable to the company as of December 31, 2023?",
+  "answer": -35.63,
+  "unit": "usd_m",
+  "companies": [
+   "0001532286-26-000005"
+  ],
+  "evidence": [
+   "| Total stockholders\u2019 deficit | $(66,064) | $(35,630) |"
+  ],
+  "id": "val-0059"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in CBRE Group, INC.'s operating income (loss) between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 24.062278839348906,
+  "unit": "%",
+  "companies": [
+   "0001138118-26-000005"
+  ],
+  "evidence": [
+   "| Operating income | 1,753 | 4.3% | 1,413 | 4.0% |",
+   "| Operating income | 1,753 | 4.3% | 1,413 | 4.0% |"
+  ],
+  "id": "val-0060"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Mayville Engineering Company, Inc.'s operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": 7.660366847545753,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-023496"
+  ],
+  "evidence": [
+   "| Income from operations |  | \u200b | (3,844) |  | (0.7)% |  | \u200b | \u200b | 44,553 |  | 7.7% |  | \u200b | \u200b | (48,397) |  | (108.6)% |  |",
+   "| Net sales | \u200b |  | $546,487 | \u200b |  | $581,604 | \u200b |  | $588,425 |"
+  ],
+  "id": "val-0061"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Edison International's return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2025?",
+  "answer": 4.74230531980516,
+  "unit": "%",
+  "companies": [
+   "0000827052-26-000012"
+  ],
+  "evidence": [
+   "| Net income available to Edison International common shareholders | 4,459 | 1,284 | 1,197 |",
+   "| Total assets | $94,026 | $85,579 |"
+  ],
+  "id": "val-0062"
+ },
+ {
+  "type": "missing",
+  "question": "What was Willis Towers Watson PLC's cash and cash equivalents as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001193125-26-069307"
+  ],
+  "evidence": [],
+  "id": "val-0063"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Intercontinental Exchange, Inc.'s operating income (loss) for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": 4929.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001571949-26-000004"
+  ],
+  "evidence": [
+   "| Operating income | $4,929 | $4,309 | 14% | $4,309 | $3,694 | 17% |"
+  ],
+  "id": "val-0064"
+ },
+ {
+  "type": "missing",
+  "question": "What was PC Connection, INC.'s cash and cash equivalents as of December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001104659-26-019108"
+  ],
+  "evidence": [],
+  "id": "val-0065"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Intercontinental Exchange, Inc.'s total assets between December 31, 2024 and December 31, 2025?",
+  "answer": -1.8224459936311166,
+  "unit": "%",
+  "companies": [
+   "0001571949-26-000004"
+  ],
+  "evidence": [
+   "| Total assets | $136,887 | $139,428 |",
+   "| Total assets | $136,887 | $139,428 |"
+  ],
+  "id": "val-0066"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Seadrill Limited or The Cigna Group?",
+  "answer": "The Cigna Group",
+  "unit": "name",
+  "companies": [
+   "0001737706-26-000010",
+   "0001739940-26-000006"
+  ],
+  "evidence": [
+   "| Net (loss)/income | (77) | 446 | (523) | (117)% |",
+   "| Total assets | 3,947 | 4,156 |",
+   "| Shareholders' net income | $5,957 | $3,434 | $5,164 | $2,523 | 73% | $(1,730) | (34)% |  |",
+   "| TOTAL ASSETS | $157,919 | $155,881 |"
+  ],
+  "options": [
+   "Seadrill Limited",
+   "The Cigna Group"
+  ],
+  "id": "val-0067"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Mueller Industries, INC's total revenue for the fiscal year ended December 27, 2025?",
+  "answer": 4178.547,
+  "unit": "usd_m",
+  "companies": [
+   "0000089439-26-000008"
+  ],
+  "evidence": [
+   "| Net sales | $4,178,547 | $3,768,766 | 10.9% |"
+  ],
+  "id": "val-0068"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Cadre Holdings, INC.'s ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2025?",
+  "answer": 1.4432814517773398,
+  "unit": "x",
+  "companies": [
+   "0001104659-26-025862"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | \u200b \u200b \u200b |  | $63,705 | \u200b |  | $31,777 |",
+   "| Net income | \u200b |  | $44,139 | \u200b |  | $36,133 |"
+  ],
+  "id": "val-0069"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Information Services Group Inc.'s return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2025?",
+  "answer": 4.426993236998877,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-024573"
+  ],
+  "evidence": [
+   "| Net income | \u200b \u200b \u200b |  | $9,341 | \u200b \u200b \u200b |  | $2,839 | \u200b |",
+   "| Total assets | \u200b |  | $211,001 | \u200b |  | $204,515 | \u200b |"
+  ],
+  "id": "val-0070"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Mueller Industries, INC's current ratio (total current assets divided by total current liabilities) as of December 28, 2024?",
+  "answer": 5.056016905074789,
+  "unit": "x",
+  "companies": [
+   "0000089439-26-000008"
+  ],
+  "evidence": [
+   "| Total current assets | 2,445,745 | 2,012,229 |",
+   "| Total current liabilities | 413,134 | 397,987 |"
+  ],
+  "id": "val-0071"
+ },
+ {
+  "type": "lookup",
+  "question": "What was ZURN Elkay Water Solutions Corporation's income tax expense (benefit) for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": 63.9,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-006372"
+  ],
+  "evidence": [
+   "| Provision for income taxes | 63.9 |"
+  ],
+  "id": "val-0072"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Cadre Holdings, INC.'s cash dividends paid between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 10.754229997132203,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-025862"
+  ],
+  "evidence": [
+   "| Dividends distributed | \u200b |  | (15,448) | \u200b |  | (13,948) | \u200b |  | (12,006) |",
+   "| Dividends distributed | \u200b |  | (15,448) | \u200b |  | (13,948) | \u200b |  | (12,006) |"
+  ],
+  "id": "val-0073"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Seadrill Limited's ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2024?",
+  "answer": 0.19730941704035873,
+  "unit": "x",
+  "companies": [
+   "0001737706-26-000010"
+  ],
+  "evidence": [
+   "| Net cash (used in)/provided by operating activities (a) | (28) | 88 | (116) | (132)% |",
+   "| Net (loss)/income | (77) | 446 | (523) | (117)% |"
+  ],
+  "id": "val-0074"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Shenandoah Telecommunications Company's operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": -8.715227185436722,
+  "unit": "%",
+  "companies": [
+   "0000354963-26-000125"
+  ],
+  "evidence": [
+   "| Operating loss | (23,237) | (6.5)% | (28,591) | (8.7)% | 5,354 | NMF |",
+   "| Total revenue | 357,854 | 100.0% | 328,058 | 100.0% | 29,796 | 9.1% |"
+  ],
+  "id": "val-0075"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Cadre Holdings, INC.'s operating income (loss) for the fiscal year ended December 31, 2024?",
+  "answer": 66.761,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-025862"
+  ],
+  "evidence": [
+   "| Operating income | \u200b |  | 67,351 | \u200b |  | 66,761 | \u200b | 0.9% |  |"
+  ],
+  "id": "val-0076"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Rollins, INC.'s total revenue for the fiscal year ended December 31, 2024, in millions of US dollars?",
+  "answer": 3388.708,
+  "unit": "usd_m",
+  "companies": [
+   "0000084839-26-000008"
+  ],
+  "evidence": [
+   "| Revenues | $3,761,050 | $3,388,708 | 372,342 | 11.0 |"
+  ],
+  "id": "val-0077"
+ },
+ {
+  "type": "missing",
+  "question": "What was Clearwater Analytics Holdings, Inc.'s cash and cash equivalents as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001866368-26-000011"
+  ],
+  "evidence": [],
+  "id": "val-0078"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Solaris Energy Infrastructure, INC. or The Cigna Group?",
+  "answer": "The Cigna Group",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-012501",
+   "0001739940-26-000006"
+  ],
+  "evidence": [
+   "| Net income attributable to Solaris Energy Infrastructure, Inc. | 30,169 | 15,808 | 24,336 |",
+   "| Total assets | $2,143,106 | $1,130,458 |",
+   "| Shareholders' net income | $5,957 | $3,434 | $5,164 | $2,523 | 73% | $(1,730) | (34)% |  |",
+   "| TOTAL ASSETS | $157,919 | $155,881 |"
+  ],
+  "options": [
+   "Solaris Energy Infrastructure, INC.",
+   "The Cigna Group"
+  ],
+  "id": "val-0079"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher goodwill as a percentage of total assets in its latest annual report, Information Services Group Inc. or Westinghouse AIR Brake Technologies Corporation?",
+  "answer": "Westinghouse AIR Brake Technologies Corporation",
+  "unit": "name",
+  "companies": [
+   "0001104659-26-024573",
+   "0001628280-26-008067"
+  ],
+  "evidence": [
+   "| Goodwill | \u200b |  | 89,375 | \u200b |  | 87,293 | \u200b |",
+   "| Total assets | \u200b |  | $211,001 | \u200b |  | $204,515 | \u200b |",
+   "| Goodwill | 10,216 | 8,710 |",
+   "| Total Assets | $22,069 | $18,702 |"
+  ],
+  "options": [
+   "Information Services Group Inc.",
+   "Westinghouse AIR Brake Technologies Corporation"
+  ],
+  "id": "val-0080"
+ },
+ {
+  "type": "missing",
+  "question": "What was Mueller Industries, INC's total assets as of December 27, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000089439-26-000008"
+  ],
+  "evidence": [],
+  "id": "val-0081"
+ },
+ {
+  "type": "missing",
+  "question": "What was Shenandoah Telecommunications Company's research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000354963-26-000125"
+  ],
+  "evidence": [],
+  "id": "val-0082"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Nine Energy Service, Inc.'s total revenue between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 1.4089412817810398,
+  "unit": "%",
+  "companies": [
+   "0001532286-26-000005"
+  ],
+  "evidence": [
+   "| Revenues | $561,911 | $554,104 | $7,807 | 1% |",
+   "| Revenues | $561,911 | $554,104 | $7,807 | 1% |"
+  ],
+  "id": "val-0083"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Cross Country Healthcare, Inc. or Sensient Technologies Corp?",
+  "answer": "Sensient Technologies Corp",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-015791",
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "| Total current assets | 293,589 | 335,000 |",
+   "| Total current liabilities | 77,756 | 120,402 |",
+   "| Total current assets | 1,081,448 | 961,886 |",
+   "| Total current liabilities | 263,583 | 270,639 |"
+  ],
+  "options": [
+   "Cross Country Healthcare, Inc.",
+   "Sensient Technologies Corp"
+  ],
+  "id": "val-0084"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did First Solar, Inc.'s stockholders' equity attributable to the company change from December 31, 2024 to December 31, 2025?",
+  "answer": 19.560024303118606,
+  "unit": "%",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "| Total stockholders\u2019 equity | 9,537,993 | 7,977,577 |",
+   "| Total stockholders\u2019 equity | 9,537,993 | 7,977,577 |"
+  ],
+  "id": "val-0085"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Sensient Technologies Corp's total current assets as of December 31, 2025?",
+  "answer": 1081.448,
+  "unit": "usd_m",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "| Total current assets | 1,081,448 | 961,886 |"
+  ],
+  "id": "val-0086"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in The Cigna Group's total current liabilities between December 31, 2024 and December 31, 2025?",
+  "answer": -2.823436071681129,
+  "unit": "%",
+  "companies": [
+   "0001739940-26-000006"
+  ],
+  "evidence": [
+   "| Total current liabilities | 56,342 | 57,979 |",
+   "| Total current liabilities | 56,342 | 57,979 |"
+  ],
+  "id": "val-0087"
+ },
+ {
+  "type": "missing",
+  "question": "What was Westinghouse AIR Brake Technologies Corporation's total assets as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-008067"
+  ],
+  "evidence": [],
+  "id": "val-0088"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Clearwater Analytics Holdings, Inc.'s stockholders' equity attributable to the company between December 31, 2024 and December 31, 2025?",
+  "answer": 100.51792453298023,
+  "unit": "%",
+  "companies": [
+   "0001866368-26-000011"
+  ],
+  "evidence": [
+   "| Total stockholders' equity attributable to Clearwater Analytics Holdings, Inc. | 2,021,732 | 1,008,255 |",
+   "| Total stockholders' equity attributable to Clearwater Analytics Holdings, Inc. | 2,021,732 | 1,008,255 |"
+  ],
+  "id": "val-0089"
+ },
+ {
+  "type": "missing",
+  "question": "What was Aon plc's research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-008116"
+  ],
+  "evidence": [],
+  "id": "val-0090"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Willis Towers Watson PLC's total current assets between December 31, 2024 and December 31, 2025?",
+  "answer": 11.711353856338969,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-069307"
+  ],
+  "evidence": [
+   "| Total current assets | 16,874 | 15,105 |",
+   "| Total current assets | 16,874 | 15,105 |"
+  ],
+  "id": "val-0091"
+ },
+ {
+  "type": "ratio",
+  "question": "What was PC Connection, INC.'s ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2024?",
+  "answer": 1.996302887651415,
+  "unit": "x",
+  "companies": [
+   "0001104659-26-019108"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | \u200b |  | $65.5 | \u200b |  | $173.9 | \u200b |  | $197.9 |",
+   "| Net income | \u200b |  | $83.7 | \u200b |  | $87.1 | \u200b |  | $(3.4) |"
+  ],
+  "id": "val-0092"
+ },
+ {
+  "type": "missing",
+  "question": "What was Information Services Group Inc.'s total revenue for the fiscal year ended December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001104659-26-024573"
+  ],
+  "evidence": [],
+  "id": "val-0093"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Mayville Engineering Company, Inc.'s income tax expense (benefit) for the fiscal year ended December 31, 2024. Give the answer in millions of US dollars.",
+  "answer": 7.596,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-023496"
+  ],
+  "evidence": [
+   "| Provision (benefit) for income taxes |  | \u200b | (5,949) | \u200b | \u200b | 7,596 | \u200b | \u200b | 1,039 |"
+  ],
+  "id": "val-0094"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Mayville Engineering Company, Inc.'s cash paid for property, plant and equipment for the fiscal year ended December 31, 2025?",
+  "answer": 11.648,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-023496"
+  ],
+  "evidence": [
+   "| Less: Capital expenditures | \u200b | \u200b | 11,648 | \u200b | \u200b | 12,098 | \u200b | \u200b | 16,598 |"
+  ],
+  "id": "val-0095"
+ },
+ {
+  "type": "missing",
+  "question": "What was Seadrill Limited's cash and cash equivalents as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001737706-26-000010"
+  ],
+  "evidence": [],
+  "id": "val-0096"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Shenandoah Telecommunications Company's cash paid for property, plant and equipment for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": 358.919,
+  "unit": "usd_m",
+  "companies": [
+   "0000354963-26-000125"
+  ],
+  "evidence": [
+   "| Capital expenditures | (358,919) | (319,070) | (255,070) |"
+  ],
+  "id": "val-0097"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual report, Solaris Energy Infrastructure, INC. or Cadre Holdings, INC.?",
+  "answer": "Solaris Energy Infrastructure, INC.",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-012501",
+   "0001104659-26-025862"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | $209,104 | $59,367 | $149,737 |",
+   "| Net income attributable to Solaris Energy Infrastructure, Inc. | 30,169 | 15,808 | 24,336 |",
+   "| Net cash provided by operating activities | \u200b \u200b \u200b |  | $63,705 | \u200b |  | $31,777 |",
+   "| Net income | \u200b |  | $44,139 | \u200b |  | $36,133 |"
+  ],
+  "options": [
+   "Solaris Energy Infrastructure, INC.",
+   "Cadre Holdings, INC."
+  ],
+  "id": "val-0098"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Sensient Technologies Corp or The Cigna Group?",
+  "answer": "Sensient Technologies Corp",
+  "unit": "name",
+  "companies": [
+   "0001140361-26-005311",
+   "0001739940-26-000006"
+  ],
+  "evidence": [
+   "| Net Earnings (GAAP) | $134,489 | $124,666 | 7.9% |",
+   "| Total assets | $2,244,137 | $2,023,794 |",
+   "| Shareholders' net income | $5,957 | $3,434 | $5,164 | $2,523 | 73% | $(1,730) | (34)% |  |",
+   "| TOTAL ASSETS | $157,919 | $155,881 |"
+  ],
+  "options": [
+   "Sensient Technologies Corp",
+   "The Cigna Group"
+  ],
+  "id": "val-0099"
+ },
+ {
+  "type": "ratio",
+  "question": "What was CBRE Group, INC.'s goodwill as a percentage of total assets as of December 31, 2024?",
+  "answer": 23.052946725177378,
+  "unit": "%",
+  "companies": [
+   "0001138118-26-000005"
+  ],
+  "evidence": [
+   "| Goodwill | 7,051 | 5,621 |",
+   "| Total Assets | $30,877 | $24,383 |"
+  ],
+  "id": "val-0100"
+ },
+ {
+  "type": "lookup",
+  "question": "What was CBRE Group, INC.'s stockholders' equity attributable to the company as of December 31, 2024, in millions of US dollars?",
+  "answer": 8411.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001138118-26-000005"
+  ],
+  "evidence": [
+   "| Total CBRE Group, Inc. Stockholders\u2019 Equity | 8,878 | 8,411 |"
+  ],
+  "id": "val-0101"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Westinghouse AIR Brake Technologies Corporation's research and development expense change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 8.252427184466015,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-008067"
+  ],
+  "evidence": [
+   "| Engineering expenses | (223) | (206) |",
+   "| Engineering expenses | (223) | (206) |"
+  ],
+  "id": "val-0102"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Cadre Holdings, INC. or Solaris Energy Infrastructure, INC.?",
+  "answer": "Cadre Holdings, INC.",
+  "unit": "name",
+  "companies": [
+   "0001104659-26-025862",
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "| Net income | \u200b |  | $44,139 | \u200b |  | $36,133 |",
+   "| Net sales | \u200b \u200b \u200b |  | $610,308 | \u200b \u200b \u200b |  | $567,561 |",
+   "| Net income attributable to Solaris Energy Infrastructure, Inc. | 30,169 | 15,808 | 24,336 |",
+   "| Total revenues | $622,205 | $313,091 | $309,114 |"
+  ],
+  "options": [
+   "Cadre Holdings, INC.",
+   "Solaris Energy Infrastructure, INC."
+  ],
+  "id": "val-0103"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Nine Energy Service, Inc. or Shenandoah Telecommunications Company?",
+  "answer": "Shenandoah Telecommunications Company",
+  "unit": "name",
+  "companies": [
+   "0001532286-26-000005",
+   "0000354963-26-000125"
+  ],
+  "evidence": [
+   "| Net loss | $(51,322) | $(41,082) | $(10,240) | 25% |",
+   "| Total assets | $339,464 | $360,076 |",
+   "| Net (loss) income | (32,943) | (9.2)% | 193,817 | 59.1% | (226,760) | NMF |",
+   "| Total assets | $980,811 | $1,440,323 | $(510,372) | $1,910,762 |"
+  ],
+  "options": [
+   "Nine Energy Service, Inc.",
+   "Shenandoah Telecommunications Company"
+  ],
+  "id": "val-0104"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Willis Towers Watson PLC's income tax expense (benefit) for the fiscal year ended December 31, 2023?",
+  "answer": 215.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-069307"
+  ],
+  "evidence": [
+   "| Provision for income taxes | (318) | (192) | (215) |"
+  ],
+  "id": "val-0105"
+ },
+ {
+  "type": "lookup",
+  "question": "What was PC Connection, INC.'s cash dividends paid for the fiscal year ended December 31, 2024, in millions of US dollars?",
+  "answer": 10.527,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-019108"
+  ],
+  "evidence": [
+   "| Dividend declaration |  | \u2014 | \u200b |  | \u2014 | \u200b |  | \u2014 | \u200b |  | (10,527) |  |  | \u2014 |  | \u2014 | \u200b |  | \u2014 | \u200b |  | (10,527) |"
+  ],
+  "id": "val-0106"
+ },
+ {
+  "type": "missing",
+  "question": "What was Solaris Energy Infrastructure, INC.'s total assets as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-012501"
+  ],
+  "evidence": [],
+  "id": "val-0107"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, Clearwater Analytics Holdings, Inc. or Nine Energy Service, Inc.?",
+  "answer": "Nine Energy Service, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001866368-26-000011",
+   "0001532286-26-000005"
+  ],
+  "evidence": [
+   "| Income (loss) from operations | (7,686) | 12,234 | (16,745) |",
+   "| Revenue | $731,368 | 100% | $451,803 | 100% | $368,168 | 100% |",
+   "| Income from operations | 2,348 | 8,940 | (6,592) | (74)% |",
+   "| Revenues | $561,911 | $554,104 | $7,807 | 1% |"
+  ],
+  "options": [
+   "Clearwater Analytics Holdings, Inc.",
+   "Nine Energy Service, Inc."
+  ],
+  "id": "val-0108"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, PC Connection, INC. or Information Services Group Inc.?",
+  "answer": "Information Services Group Inc.",
+  "unit": "name",
+  "companies": [
+   "0001104659-26-019108",
+   "0001104659-26-024573"
+  ],
+  "evidence": [
+   "| Income from operations | \u200b |  | 99,282 | \u200b |  | 97,062 | \u200b |  | 103,153 |",
+   "| Net sales | \u200b |  | $2,872.7 | \u200b |  | $2,802.1 | \u200b |  | $2,850.6 | \u200b |",
+   "| Operating income | \u200b |  | 17,796 | \u200b |  | 5,757 |",
+   "| Total revenues | \u200b |  | $244,725 | \u200b |  | $247,585 | \u200b |  | $(2,860) |  | (1)% |  |"
+  ],
+  "options": [
+   "PC Connection, INC.",
+   "Information Services Group Inc."
+  ],
+  "id": "val-0109"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Noble Corporation plc or Rollins, INC.?",
+  "answer": "Rollins, INC.",
+  "unit": "name",
+  "companies": [
+   "0001895262-26-000076",
+   "0000084839-26-000008"
+  ],
+  "evidence": [
+   "| Net income (loss) | $216,717 | $448,353 | $481,902 |",
+   "| Total assets | $7,529,767 | $7,964,768 |",
+   "| Net income | $526,705 | $466,379 | 60,326 | 12.9 |",
+   "| Total assets | $3,140,523 | $2,819,695 |"
+  ],
+  "options": [
+   "Noble Corporation plc",
+   "Rollins, INC."
+  ],
+  "id": "val-0110"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Information Services Group Inc.'s total revenue between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -1.15515883433972,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-024573"
+  ],
+  "evidence": [
+   "| Total revenues | \u200b |  | $244,725 | \u200b |  | $247,585 | \u200b |  | $(2,860) |  | (1)% |  |",
+   "| Total revenues | \u200b |  | $244,725 | \u200b |  | $247,585 | \u200b |  | $(2,860) |  | (1)% |  |"
+  ],
+  "id": "val-0111"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Solaris Energy Infrastructure, INC.'s operating income (loss) change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 156.3352014541048,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "| Operating income | 135,386 | 52,816 | 49,902 |",
+   "| Operating income | 135,386 | 52,816 | 49,902 |"
+  ],
+  "id": "val-0112"
+ },
+ {
+  "type": "missing",
+  "question": "What was ZURN Elkay Water Solutions Corporation's total revenue for the fiscal year ended December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-006372"
+  ],
+  "evidence": [],
+  "id": "val-0113"
+ },
+ {
+  "type": "missing",
+  "question": "What was Supernus, Inc.'s total assets as of December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-012237"
+  ],
+  "evidence": [],
+  "id": "val-0114"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Information Services Group Inc.'s stockholders' equity attributable to the company as of December 31, 2024, in millions of US dollars?",
+  "answer": 96.286,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-024573"
+  ],
+  "evidence": [
+   "| Total stockholders\u2019 equity | \u200b |  | 94,676 | \u200b | \u200b | 96,286 | \u200b |"
+  ],
+  "id": "val-0115"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Mayville Engineering Company, Inc. or Clearwater Analytics Holdings, Inc.?",
+  "answer": "Clearwater Analytics Holdings, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001104659-26-023496",
+   "0001866368-26-000011"
+  ],
+  "evidence": [
+   "| Total current assets | \u200b |  | 128,414 | \u200b |  | 112,944 |",
+   "| Total current liabilities | \u200b |  | 74,769 | \u200b |  | 64,592 |",
+   "| Total current assets | 295,570 | 384,646 |",
+   "| Total current liabilities | 161,343 | 77,052 |"
+  ],
+  "options": [
+   "Mayville Engineering Company, Inc.",
+   "Clearwater Analytics Holdings, Inc."
+  ],
+  "id": "val-0116"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual report, Aon plc or Supernus, Inc.?",
+  "answer": "Aon plc",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-008116",
+   "0001628280-26-012237"
+  ],
+  "evidence": [
+   "| Cash provided by operating activities | $3,481 | $3,035 |",
+   "| Net income attributable to Aon shareholders | $3,695 | $2,654 | $2,564 |",
+   "| Operating activities | $(27) | $36 |",
+   "| Net income | 210 | 7 | NM |"
+  ],
+  "options": [
+   "Aon plc",
+   "Supernus, Inc."
+  ],
+  "id": "val-0117"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Willis Towers Watson PLC or ZURN Elkay Water Solutions Corporation?",
+  "answer": "ZURN Elkay Water Solutions Corporation",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-069307",
+   "0001628280-26-006372"
+  ],
+  "evidence": [
+   "| Total current assets | 16,874 | 15,105 |",
+   "| Total current liabilities | 14,004 | 12,598 |",
+   "| Total current assets | 811.7 | 722.1 |",
+   "| Total current liabilities | 259.4 | 247.8 |"
+  ],
+  "options": [
+   "Willis Towers Watson PLC",
+   "ZURN Elkay Water Solutions Corporation"
+  ],
+  "id": "val-0118"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Cross Country Healthcare, Inc.'s net cash provided by (used in) operating activities change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": -59.82966465749775,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-015791"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | 48,251 | 120,116 | 248,498 |",
+   "| Net cash provided by operating activities | 48,251 | 120,116 | 248,498 |"
+  ],
+  "id": "val-0119"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Nine Energy Service, Inc.'s net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": -9.133474874134873,
+  "unit": "%",
+  "companies": [
+   "0001532286-26-000005"
+  ],
+  "evidence": [
+   "| Net loss | $(51,322) | $(41,082) | $(10,240) | 25% |",
+   "| Revenues | $561,911 | $554,104 | $7,807 | 1% |"
+  ],
+  "id": "val-0120"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Edison International's income tax expense (benefit) for the fiscal year ended December 31, 2024?",
+  "answer": 17.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000827052-26-000012"
+  ],
+  "evidence": [
+   "| Income tax expense | 1,291 | 17 | 108 |"
+  ],
+  "id": "val-0121"
+ },
+ {
+  "type": "lookup",
+  "question": "Find LAS Vegas Sands CORP's net cash provided by (used in) operating activities for the fiscal year ended December 31, 2025. Give the answer in millions of US dollars.",
+  "answer": 3023.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [
+   "| Net cash generated from operating activities | $3,023 | $3,204 |"
+  ],
+  "id": "val-0122"
+ },
+ {
+  "type": "ratio",
+  "question": "What was LAS Vegas Sands CORP's current ratio (total current assets divided by total current liabilities) as of December 31, 2024?",
+  "answer": 0.7395276676435097,
+  "unit": "x",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [
+   "| Total current assets | 4,832 | 4,290 |",
+   "| Total current liabilities | 4,222 | 5,801 |"
+  ],
+  "id": "val-0123"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Seadrill Limited's total current assets between December 31, 2024 and December 31, 2025?",
+  "answer": -18.31896551724138,
+  "unit": "%",
+  "companies": [
+   "0001737706-26-000010"
+  ],
+  "evidence": [
+   "| Total current assets | 758 | 928 |",
+   "| Total current assets | 758 | 928 |"
+  ],
+  "id": "val-0124"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Noble Corporation plc's net cash provided by (used in) operating activities for the fiscal year ended December 31, 2024?",
+  "answer": 655.475,
+  "unit": "usd_m",
+  "companies": [
+   "0001895262-26-000076"
+  ],
+  "evidence": [
+   "| Net cash provided by (used in) operating activities | 951,678 | 655,475 | 574,337 |"
+  ],
+  "id": "val-0125"
+ },
+ {
+  "type": "missing",
+  "question": "What was Sensient Technologies Corp's total revenue for the fiscal year ended December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [],
+  "id": "val-0126"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did LAS Vegas Sands CORP's cash paid for property, plant and equipment change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": -25.462667517549452,
+  "unit": "%",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [
+   "| Capital expenditures | (1,168) | (1,567) |",
+   "| Capital expenditures | (1,168) | (1,567) |"
+  ],
+  "id": "val-0127"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Aon plc's cash and cash equivalents between December 31, 2024 and December 31, 2025?",
+  "answer": 10.138248847926267,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-008116"
+  ],
+  "evidence": [
+   "| Cash and cash equivalents | $1,195 | $1,085 |",
+   "| Cash, Short-term investments, and funds held on behalf of clients | 1,195 | 1,603 | $7,378 | 10,176 |"
+  ],
+  "id": "val-0128"
+ },
+ {
+  "type": "missing",
+  "question": "What was Edison International's total assets as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000827052-26-000012"
+  ],
+  "evidence": [],
+  "id": "val-0129"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Edison International's cash and cash equivalents between December 31, 2024 and December 31, 2025?",
+  "answer": -18.134715025906733,
+  "unit": "%",
+  "companies": [
+   "0000827052-26-000012"
+  ],
+  "evidence": [
+   "| Cash and cash equivalents | $158 | $193 |",
+   "| Cash and cash equivalents | $158 | $193 |"
+  ],
+  "id": "val-0130"
+ },
+ {
+  "type": "missing",
+  "question": "What was Edison International's goodwill as of December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000827052-26-000012"
+  ],
+  "evidence": [],
+  "id": "val-0131"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Supernus, Inc.'s current ratio (total current assets divided by total current liabilities) as of December 31, 2025?",
+  "answer": 0.7133479212253829,
+  "unit": "x",
+  "companies": [
+   "0001628280-26-012237"
+  ],
+  "evidence": [
+   "| Total current assets | 652 | 827 |",
+   "| Total current liabilities | 914 | 924 |"
+  ],
+  "id": "val-0132"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, PC Connection, INC. or Sensient Technologies Corp?",
+  "answer": "Sensient Technologies Corp",
+  "unit": "name",
+  "companies": [
+   "0001104659-26-019108",
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "| Income from operations | \u200b |  | 99,282 | \u200b |  | 97,062 | \u200b |  | 103,153 |",
+   "| Net sales | \u200b |  | $2,872.7 | \u200b |  | $2,802.1 | \u200b |  | $2,850.6 | \u200b |",
+   "| Operating Income (GAAP) | $207,128 | $191,579 | 8.1% |",
+   "| Revenue | $1,612,111 | $1,557,228 | $1,456,450 |"
+  ],
+  "options": [
+   "PC Connection, INC.",
+   "Sensient Technologies Corp"
+  ],
+  "id": "val-0133"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Aon plc's ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2025?",
+  "answer": 0.9420838971583221,
+  "unit": "x",
+  "companies": [
+   "0001628280-26-008116"
+  ],
+  "evidence": [
+   "| Cash provided by operating activities | $3,481 | $3,035 |",
+   "| Net income attributable to Aon shareholders | $3,695 | $2,654 | $2,564 |"
+  ],
+  "id": "val-0134"
+ },
+ {
+  "type": "missing",
+  "question": "What was Mayville Engineering Company, Inc.'s total revenue for the fiscal year ended December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001104659-26-023496"
+  ],
+  "evidence": [],
+  "id": "val-0135"
+ },
+ {
+  "type": "ratio",
+  "question": "What was The Cigna Group's goodwill as a percentage of total assets as of December 31, 2025?",
+  "answer": 28.447495234898906,
+  "unit": "%",
+  "companies": [
+   "0001739940-26-000006"
+  ],
+  "evidence": [
+   "| Goodwill | 44,924 | 44,370 |",
+   "| TOTAL ASSETS | $157,919 | $155,881 |"
+  ],
+  "id": "val-0136"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Rollins, INC.'s net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": 13.762737893025898,
+  "unit": "%",
+  "companies": [
+   "0000084839-26-000008"
+  ],
+  "evidence": [
+   "| Net income | $526,705 | $466,379 | 60,326 | 12.9 |",
+   "| Revenues | $3,761,050 | $3,388,708 | 372,342 | 11.0 |"
+  ],
+  "id": "val-0137"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Westinghouse AIR Brake Technologies Corporation's cash paid for property, plant and equipment for the fiscal year ended December 31, 2024. Give the answer in millions of US dollars.",
+  "answer": 207.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-008067"
+  ],
+  "evidence": [
+   "| Purchase of property, plant and equipment | (260) | (207) | (186) |"
+  ],
+  "id": "val-0138"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual report, ZURN Elkay Water Solutions Corporation or Solaris Energy Infrastructure, INC.?",
+  "answer": "Solaris Energy Infrastructure, INC.",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-006372",
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "| Cash provided by operating activities | 346.5 | 293.5 | 253.9 |",
+   "| Net income | $198.0 |",
+   "| Net cash provided by operating activities | $209,104 | $59,367 | $149,737 |",
+   "| Net income attributable to Solaris Energy Infrastructure, Inc. | 30,169 | 15,808 | 24,336 |"
+  ],
+  "options": [
+   "ZURN Elkay Water Solutions Corporation",
+   "Solaris Energy Infrastructure, INC."
+  ],
+  "id": "val-0139"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, CBRE Group, INC. or Solaris Energy Infrastructure, INC.?",
+  "answer": "CBRE Group, INC.",
+  "unit": "name",
+  "companies": [
+   "0001138118-26-000005",
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "| Net income attributable to CBRE Group, Inc. | $1,157 | 2.9% | $968 | 2.7% |",
+   "| Total Assets | $30,877 | $24,383 |",
+   "| Net income attributable to Solaris Energy Infrastructure, Inc. | 30,169 | 15,808 | 24,336 |",
+   "| Total assets | $2,143,106 | $1,130,458 |"
+  ],
+  "options": [
+   "CBRE Group, INC.",
+   "Solaris Energy Infrastructure, INC."
+  ],
+  "id": "val-0140"
+ },
+ {
+  "type": "lookup",
+  "question": "What was First Solar, Inc.'s total current assets as of December 31, 2025, in millions of US dollars?",
+  "answer": 6028.832,
+  "unit": "usd_m",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "| Total current assets | 6,028,832 | 5,089,033 |"
+  ],
+  "id": "val-0141"
+ },
+ {
+  "type": "ratio",
+  "question": "What was ZURN Elkay Water Solutions Corporation's ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2024?",
+  "answer": 1.8320848938826466,
+  "unit": "x",
+  "companies": [
+   "0001628280-26-006372"
+  ],
+  "evidence": [
+   "| Cash provided by operating activities | 346.5 | 293.5 | 253.9 |",
+   "| Net income | $198.0 | $160.2 | $112.7 |"
+  ],
+  "id": "val-0142"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Westinghouse AIR Brake Technologies Corporation or Cross Country Healthcare, Inc.?",
+  "answer": "Cross Country Healthcare, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-008067",
+   "0001628280-26-015791"
+  ],
+  "evidence": [
+   "| Total current assets | 5,694 | 4,943 |",
+   "| Total current liabilities | 5,150 | 3,792 |",
+   "| Total current assets | 293,589 | 335,000 |",
+   "| Total current liabilities | 77,756 | 120,402 |"
+  ],
+  "options": [
+   "Westinghouse AIR Brake Technologies Corporation",
+   "Cross Country Healthcare, Inc."
+  ],
+  "id": "val-0143"
+ },
+ {
+  "type": "missing",
+  "question": "What was CBRE Group, INC.'s research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001138118-26-000005"
+  ],
+  "evidence": [],
+  "id": "val-0144"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, Intercontinental Exchange, Inc. or Shenandoah Telecommunications Company?",
+  "answer": "Intercontinental Exchange, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001571949-26-000004",
+   "0000354963-26-000125"
+  ],
+  "evidence": [
+   "| Operating income | $4,929 | $4,309 | 14% | $4,309 | $3,694 | 17% |",
+   "| Total revenues | 12,640 | 11,761 | 9,903 |",
+   "| Operating loss | (23,237) | (6.5)% | (28,591) | (8.7)% | 5,354 | NMF |",
+   "| Total revenue | 357,854 | 100.0% | 328,058 | 100.0% | 29,796 | 9.1% |"
+  ],
+  "options": [
+   "Intercontinental Exchange, Inc.",
+   "Shenandoah Telecommunications Company"
+  ],
+  "id": "val-0145"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, Intercontinental Exchange, Inc. or Supernus, Inc.?",
+  "answer": "Intercontinental Exchange, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001571949-26-000004",
+   "0001628280-26-012237"
+  ],
+  "evidence": [
+   "| Operating income | $4,929 | $4,309 | 14% | $4,309 | $3,694 | 17% |",
+   "| Total revenues | 12,640 | 11,761 | 9,903 |",
+   "| Operating income | 262 | 38 | 594% |",
+   "| Net revenue | $1,239 | $1,188 | 4% |"
+  ],
+  "options": [
+   "Intercontinental Exchange, Inc.",
+   "Supernus, Inc."
+  ],
+  "id": "val-0146"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Shenandoah Telecommunications Company's total current liabilities between December 31, 2024 and December 31, 2025?",
+  "answer": -5.302388911679223,
+  "unit": "%",
+  "companies": [
+   "0000354963-26-000125"
+  ],
+  "evidence": [
+   "| Total current liabilities | 108,496 | 114,571 |",
+   "| Total current liabilities | 20,408 | 104,568 | (16,480) | 108,496 |"
+  ],
+  "id": "val-0147"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Shenandoah Telecommunications Company or Sensient Technologies Corp?",
+  "answer": "Sensient Technologies Corp",
+  "unit": "name",
+  "companies": [
+   "0000354963-26-000125",
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "| Net (loss) income | (32,943) | (9.2)% | 193,817 | 59.1% | (226,760) | NMF |",
+   "| Total assets | $980,811 | $1,440,323 | $(510,372) | $1,910,762 |",
+   "| Net Earnings (GAAP) | $134,489 | $124,666 | 7.9% |",
+   "| Total assets | $2,244,137 | $2,023,794 |"
+  ],
+  "options": [
+   "Shenandoah Telecommunications Company",
+   "Sensient Technologies Corp"
+  ],
+  "id": "val-0148"
+ },
+ {
+  "type": "missing",
+  "question": "What was The Cigna Group's cash and cash equivalents as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001739940-26-000006"
+  ],
+  "evidence": [],
+  "id": "val-0149"
+ }
+]

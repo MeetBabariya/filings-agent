@@ -1,0 +1,4378 @@
+[
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, MarketWise, Inc. or Douglas Dynamics, INC?",
+  "answer": "Douglas Dynamics, INC",
+  "unit": "name",
+  "companies": [
+   "0001805651-26-000016",
+   "0001437749-26-005316"
+  ],
+  "evidence": [
+   "| Net income attributable to MarketWise, Inc. | $5,620 | $7,059 | $1,782 |",
+   "| Total net revenue | 328,122 | 408,701 | 448,182 |",
+   "| Net income | $23,723 | $56,151 | $46,897 |",
+   "| Net sales | $568,178 | $568,504 | $656,053 |"
+  ],
+  "options": [
+   "MarketWise, Inc.",
+   "Douglas Dynamics, INC"
+  ],
+  "id": "test-0000"
+ },
+ {
+  "type": "missing",
+  "question": "What was MarketWise, Inc.'s total assets as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001805651-26-000016"
+  ],
+  "evidence": [],
+  "id": "test-0001"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Parsons Corporation's goodwill as a percentage of total assets as of December 31, 2024?",
+  "answer": 37.94997122793489,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-045495"
+  ],
+  "evidence": [
+   "| Goodwill | 2,186,650 | 2,082,680 |",
+   "| Total assets | $5,769,534 | $5,487,962 |"
+  ],
+  "id": "test-0002"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Hackett Group, Inc.'s goodwill between December 27, 2024 and December 26, 2025?",
+  "answer": 0.9768104965360624,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-082863"
+  ],
+  "evidence": [
+   "| Goodwill | 90,659 | 89,782 |",
+   "| Goodwill | 90,659 | 89,782 |"
+  ],
+  "id": "test-0003"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, MKS INC. or Perrigo Company plc?",
+  "answer": "MKS INC.",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-066820",
+   "0001585364-26-000009"
+  ],
+  "evidence": [
+   "| Net income (loss) | $295 | $190 | $(1,841) |",
+   "| Total assets | $8,796 | $8,590 |",
+   "| Net income (loss) | $(1,425.4) | $(171.8) | $(12.7) |",
+   "| Total assets | $8,535.2 | $9,647.7 |"
+  ],
+  "options": [
+   "MKS INC.",
+   "Perrigo Company plc"
+  ],
+  "id": "test-0004"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Williams Companies, INC.'s total assets as of December 31, 2025, in millions of US dollars?",
+  "answer": 58573.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000107263-26-000006"
+  ],
+  "evidence": [
+   "| Total assets | $58,573 | $54,532 |"
+  ],
+  "id": "test-0005"
+ },
+ {
+  "type": "ratio",
+  "question": "What was NCS Multistage Holdings, Inc.'s ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2024?",
+  "answer": 1.9300773547702108,
+  "unit": "x",
+  "companies": [
+   "0001437749-26-007065"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | $22,175 | $12,725 |",
+   "| Net income attributable to NCS Multistage Holdings, Inc. | $23,748 | $6,593 | $17,155 | 260.2% |"
+  ],
+  "id": "test-0006"
+ },
+ {
+  "type": "missing",
+  "question": "What was Oscar Health, Inc.'s research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001568651-26-000011"
+  ],
+  "evidence": [],
+  "id": "test-0007"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in WEX Inc.'s net cash provided by (used in) operating activities between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -5.629414208558369,
+  "unit": "%",
+  "companies": [
+   "0001309108-26-000010"
+  ],
+  "evidence": [
+   "| Operating activities | $454.3 | $481.4 | $907.9 |",
+   "| Operating activities | $454.3 | $481.4 | $907.9 |"
+  ],
+  "id": "test-0008"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Hubbell INC's stockholders' equity attributable to the company change from December 31, 2024 to December 31, 2025?",
+  "answer": 13.300159001236667,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007500"
+  ],
+  "evidence": [
+   "| Total Hubbell Incorporated Shareholders\u2019 Equity | 3,847.9 | 3,396.2 |",
+   "| Total Hubbell Incorporated Shareholders\u2019 Equity | 3,847.9 | 3,396.2 |"
+  ],
+  "id": "test-0009"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Jetblue Airways CORP's operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": -4.060913705583756,
+  "unit": "%",
+  "companies": [
+   "0001158463-26-000007"
+  ],
+  "evidence": [
+   "| Operating loss | $(368) | $(684) | $(230) |",
+   "| Total operating revenues | $9,062 | $9,279 | (217) | (2.3)% |  |"
+  ],
+  "id": "test-0010"
+ },
+ {
+  "type": "missing",
+  "question": "What was CARPARTS.COM, INC.'s total revenue for the fiscal year ended January 3, 2018, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001378950-26-000035"
+  ],
+  "evidence": [],
+  "id": "test-0011"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was ERIE Indemnity Company's net cash provided by (used in) operating activities for the fiscal year ended December 31, 2025?",
+  "answer": 686.657,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-010666"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | $686,657 | $611,249 | $381,205 |"
+  ],
+  "id": "test-0012"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Parsons Corporation's net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": 3.481969538599373,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-045495"
+  ],
+  "evidence": [
+   "| Net income attributable to Parsons Corporation | $241,139 | $235,053 | $161,149 |",
+   "| Revenue | $6,364,245 | $6,750,576 | $(386,331) | (5.7)% |"
+  ],
+  "id": "test-0013"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Tootsie ROLL Industries INC's ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2024?",
+  "answer": 1.5996061133057689,
+  "unit": "x",
+  "companies": [
+   "0001104659-26-021621"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | \u200b |  | 130,614 | \u200b |  | 138,889 | \u200b |  | 94,611 | \u200b |",
+   "| Net earnings attributable to Tootsie Roll Industries, Inc. | \u200b |  | $100,052 | \u200b |  | $86,827 | \u200b |  | $91,912 | \u200b |"
+  ],
+  "id": "test-0014"
+ },
+ {
+  "type": "missing",
+  "question": "What was Axcelis Technologies INC's net income (loss) attributable to the company for the fiscal year ended December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001104659-26-020461"
+  ],
+  "evidence": [],
+  "id": "test-0015"
+ },
+ {
+  "type": "ratio",
+  "question": "What was CVS Health Corp's return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2025?",
+  "answer": 0.6973313665012739,
+  "unit": "%",
+  "companies": [
+   "0000064803-26-000010"
+  ],
+  "evidence": [
+   "| Net income attributable to CVS Health | $1,768 | $4,614 | $8,344 | $(2,846) | (61.7)% | $(3,730) | (44.7)% |",
+   "| Total assets | $253,538 | $253,215 |"
+  ],
+  "id": "test-0016"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Firstenergy CORP's stockholders' equity attributable to the company as of December 31, 2024, in millions of US dollars?",
+  "answer": 12455.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001031296-26-000046"
+  ],
+  "evidence": [
+   "| Total common stockholders' equity | 12,510 | 12,455 |"
+  ],
+  "id": "test-0017"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Tootsie ROLL Industries INC's total current assets between December 31, 2024 and December 31, 2025?",
+  "answer": -3.6381349200401703,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-021621"
+  ],
+  "evidence": [
+   "| Total current assets | \u200b |  | 321,468 | \u200b |  | 333,605 | \u200b |",
+   "| Total current assets | \u200b |  | 321,468 | \u200b |  | 333,605 | \u200b |"
+  ],
+  "id": "test-0018"
+ },
+ {
+  "type": "ratio",
+  "question": "What was O Reilly Automotive Inc's operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": 19.461329191915056,
+  "unit": "%",
+  "companies": [
+   "0000898173-26-000009"
+  ],
+  "evidence": [
+   "| Operating income |  | 3,460,612 |  | 3,251,157 |  | 3,186,376 |  | 2,954,491 |  | 2,917,168 |  | 2,419,336 |  | 1,920,726 |  | 1,815,184 |  | 1,725,400 |  | 1,699,206 |  |",
+   "| Sales ($) |  | 17,781,992 |  | 16,708,479 |  | 15,812,250 |  | 14,409,860 |  | 13,327,563 |  | 11,604,493 |  | 10,149,985 |  | 9,536,428 |  | 8,977,726 |  | 8,593,096 |  |"
+  ],
+  "id": "test-0019"
+ },
+ {
+  "type": "missing",
+  "question": "What was Republic Services, INC.'s research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001060391-26-000094"
+  ],
+  "evidence": [],
+  "id": "test-0020"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Compass, INC.'s cash paid for property, plant and equipment change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": -14.649681528662416,
+  "unit": "%",
+  "companies": [
+   "0001563190-26-000057"
+  ],
+  "evidence": [
+   "| Capital expenditures | (13.4) | (15.7) | (11.2) |",
+   "| Capital expenditures | (13.4) | (15.7) | (11.2) |"
+  ],
+  "id": "test-0021"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Tootsie ROLL Industries INC's selling, general and administrative expense for the fiscal year ended December 31, 2023, in millions of US dollars?",
+  "answer": 155.012,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-021621"
+  ],
+  "evidence": [
+   "| Selling, marketing and administrative expenses | \u200b |  | 157,503 | \u200b |  | 152,675 | \u200b |  | 155,012 | \u200b |"
+  ],
+  "id": "test-0022"
+ },
+ {
+  "type": "ratio",
+  "question": "What was ERIE Indemnity Company's current ratio (total current assets divided by total current liabilities) as of December 31, 2024?",
+  "answer": 1.4268098171740735,
+  "unit": "x",
+  "companies": [
+   "0001628280-26-010666"
+  ],
+  "evidence": [
+   "| Total current assets | 1,199,173 | 1,145,032 |",
+   "| Total current liabilities | 945,587 | 802,512 |"
+  ],
+  "id": "test-0023"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Zebra Technologies Corporation's total assets as of December 31, 2024?",
+  "answer": 7968.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-007668"
+  ],
+  "evidence": [
+   "| Total Assets | $8,502 | $7,968 |"
+  ],
+  "id": "test-0024"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Bowman Consulting Group LTD.'s cash paid to repurchase common stock between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -19.453486379989727,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-015252"
+  ],
+  "evidence": [
+   "| Repurchases of common stock | - | - | - | (958,013) | (23,348) | - | - | - | (23,348) |",
+   "| Repurchases of common stock | - | - | - | (683,448) | (18,806) | - | - | - | (18,806) |"
+  ],
+  "id": "test-0025"
+ },
+ {
+  "type": "missing",
+  "question": "What was Harmony Biosciences Holdings, INC.'s cash and cash equivalents as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001104659-26-018859"
+  ],
+  "evidence": [],
+  "id": "test-0026"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did CVS Health Corp's cash dividends paid change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 0.7115327601541654,
+  "unit": "%",
+  "companies": [
+   "0000064803-26-000010"
+  ],
+  "evidence": [
+   "| Dividends paid | (3,397) | (3,373) | (3,132) |",
+   "| Dividends paid | (3,397) | (3,373) | (3,132) |"
+  ],
+  "id": "test-0027"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Hubbell INC's net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": 15.178113130068782,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007500"
+  ],
+  "evidence": [
+   "| Net income attributable to Hubbell Incorporated | 887.1 | 15.2% | 779.0 | 13.8% | 751.4 | 14.0% |",
+   "| Net sales |  | $5,844.6 |  | $5,628.5 |  | $5,372.9 |"
+  ],
+  "id": "test-0028"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Perrigo Company plc or CVR Energy, INC?",
+  "answer": "CVR Energy, INC",
+  "unit": "name",
+  "companies": [
+   "0001585364-26-000009",
+   "0001376139-26-000014"
+  ],
+  "evidence": [
+   "| Net income (loss) | $(1,425.4) | $(171.8) | $(12.7) |",
+   "| Total assets | $8,535.2 | $9,647.7 |",
+   "| Net income attributable to CVR Energy stockholders | $27 | $7 | $769 |",
+   "| Total assets | $3,706 | $4,263 |"
+  ],
+  "options": [
+   "Perrigo Company plc",
+   "CVR Energy, INC"
+  ],
+  "id": "test-0029"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did CVR Energy, INC's total current assets change from December 31, 2024 to December 31, 2025?",
+  "answer": -30.537280701754387,
+  "unit": "%",
+  "companies": [
+   "0001376139-26-000014"
+  ],
+  "evidence": [
+   "| Total current assets | 1,267 | 1,824 |",
+   "| Total current assets | 1,267 | 1,824 |"
+  ],
+  "id": "test-0030"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Douglas Dynamics, INC's operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": 15.603935944162222,
+  "unit": "%",
+  "companies": [
+   "0001437749-26-005316"
+  ],
+  "evidence": [
+   "| Income from operations | 44,909 | 88,709 | 73,608 |",
+   "| Net sales | $568,178 | $568,504 | $656,053 |"
+  ],
+  "id": "test-0031"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Jetblue Airways CORP's net income (loss) attributable to the company for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": -602.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001158463-26-000007"
+  ],
+  "evidence": [
+   "| Net loss | $(602) | $(795) | $(310) |"
+  ],
+  "id": "test-0032"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Tenable Holdings, INC. or Service Corporation International?",
+  "answer": "Service Corporation International",
+  "unit": "name",
+  "companies": [
+   "0001660280-26-000005",
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "| Net loss | (36,118) | (36,301) | (78,284) |",
+   "| Revenue | $999,405 | $900,021 | $798,710 |",
+   "| Net income attributable to common stockholders | $542,614 | $518,648 | $537,317 |",
+   "| Total revenue | 4,309,234 | 4,186,379 | 4,099,778 |"
+  ],
+  "options": [
+   "Tenable Holdings, INC.",
+   "Service Corporation International"
+  ],
+  "id": "test-0033"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Harmony Biosciences Holdings, INC.'s net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": 20.356244421001378,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-018859"
+  ],
+  "evidence": [
+   "| Net income | \u200b |  | $158,687 | \u200b |  | $145,493 |",
+   "| Net product revenue | \u200b |  | $868,453 | \u200b |  | $714,734 |"
+  ],
+  "id": "test-0034"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Compass, INC. or Philip Morris International Inc.?",
+  "answer": "Philip Morris International Inc.",
+  "unit": "name",
+  "companies": [
+   "0001563190-26-000057",
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "| Net loss attributable to Compass, Inc. | $(58.5) | (0.8%) | $(154.4) | (2.7%) | $(321.3) | (6.6%) |",
+   "| Total assets | $1,539.5 | $1,178.0 |",
+   "| Net earnings attributable to PMI | $11,348 | $7,057 | $7,813 |",
+   "| Total Assets | $69,185 | $61,784 |"
+  ],
+  "options": [
+   "Compass, INC.",
+   "Philip Morris International Inc."
+  ],
+  "id": "test-0035"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Jetblue Airways CORP's stockholders' equity attributable to the company as of December 31, 2024. Give the answer in millions of US dollars.",
+  "answer": 2641.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001158463-26-000007"
+  ],
+  "evidence": [
+   "| Total stockholders' equity | 2,120 | 2,641 |"
+  ],
+  "id": "test-0036"
+ },
+ {
+  "type": "missing",
+  "question": "What was Tegna INC.'s total assets as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001193125-26-084392"
+  ],
+  "evidence": [],
+  "id": "test-0037"
+ },
+ {
+  "type": "missing",
+  "question": "What was Perrigo Company plc's total revenue for the fiscal year ended December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001585364-26-000009"
+  ],
+  "evidence": [],
+  "id": "test-0038"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Teradata Corporation or Service Corporation International?",
+  "answer": "Service Corporation International",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-012671",
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "| Net income | $130 | $114 | $62 |",
+   "| Total revenue | $1,663 | 100.0% | $1,750 | 100.0% |",
+   "| Net income attributable to common stockholders | $542,614 | $518,648 | $537,317 |",
+   "| Total revenue | 4,309,234 | 4,186,379 | 4,099,778 |"
+  ],
+  "options": [
+   "Teradata Corporation",
+   "Service Corporation International"
+  ],
+  "id": "test-0039"
+ },
+ {
+  "type": "ratio",
+  "question": "What was WEX Inc.'s goodwill as a percentage of total assets as of December 31, 2024?",
+  "answer": 22.395207782848907,
+  "unit": "%",
+  "companies": [
+   "0001309108-26-000010"
+  ],
+  "evidence": [
+   "| Goodwill | 3,015.3 | 2,983.4 |",
+   "| Total assets | $14,399.5 | $13,321.6 |"
+  ],
+  "id": "test-0040"
+ },
+ {
+  "type": "missing",
+  "question": "What was Williams Companies, INC.'s research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000107263-26-000006"
+  ],
+  "evidence": [],
+  "id": "test-0041"
+ },
+ {
+  "type": "missing",
+  "question": "What was WEX Inc.'s research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001309108-26-000010"
+  ],
+  "evidence": [],
+  "id": "test-0042"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Avista CORP's goodwill as a percentage of total assets as of December 31, 2024?",
+  "answer": 0.6548293665785165,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-067872"
+  ],
+  "evidence": [
+   "| Goodwill | 52 | 52 |",
+   "| Total assets | $8,359 | $7,941 |"
+  ],
+  "id": "test-0043"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Parsons Corporation or Allison Transmission Holdings, INC.?",
+  "answer": "Allison Transmission Holdings, INC.",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-045495",
+   "0001193125-26-065627"
+  ],
+  "evidence": [
+   "| Net income attributable to Parsons Corporation | $241,139 | $235,053 | $161,149 |",
+   "| Revenue | $6,364,245 | $6,750,576 | $(386,331) | (5.7)% |",
+   "| Net income (GAAP) | $623 | $731 | $673 |",
+   "| Total Net Sales | $3,010 | $3,225 | (7)% |"
+  ],
+  "options": [
+   "Parsons Corporation",
+   "Allison Transmission Holdings, INC."
+  ],
+  "id": "test-0044"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, Philip Morris International Inc. or Bowman Consulting Group LTD.?",
+  "answer": "Philip Morris International Inc.",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-005939",
+   "0001628280-26-015252"
+  ],
+  "evidence": [
+   "| Operating income | $7,165 | $4,096 | $3,126 | $505 | $14,892 |",
+   "| Net revenues | $17,111 | $12,051 | $6,632 | $4,854 | $40,648 |",
+   "| Income (loss) from operations | 19,660 | (2,000) |",
+   "| Gross contract revenue | $490,017 | $426,564 |"
+  ],
+  "options": [
+   "Philip Morris International Inc.",
+   "Bowman Consulting Group LTD."
+  ],
+  "id": "test-0045"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Diversified Energy Company's total current liabilities change from December 31, 2024 to December 31, 2025?",
+  "answer": 38.42200352072802,
+  "unit": "%",
+  "companies": [
+   "0001922446-26-000020"
+  ],
+  "evidence": [
+   "| Total current liabilities | $1,075,694 | $777,112 |",
+   "| Total current liabilities | $1,075,694 | $777,112 |"
+  ],
+  "id": "test-0046"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Jetblue Airways CORP's net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": -6.643125137938645,
+  "unit": "%",
+  "companies": [
+   "0001158463-26-000007"
+  ],
+  "evidence": [
+   "| Net loss | $(602) | $(795) | $(310) |",
+   "| Total operating revenues | $9,062 | $9,279 | (217) | (2.3)% |  |"
+  ],
+  "id": "test-0047"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Teradata Corporation or Axcelis Technologies INC?",
+  "answer": "Axcelis Technologies INC",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-012671",
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "| Net income | $130 | $114 | $62 |",
+   "| Total revenue | $1,663 | 100.0% | $1,750 | 100.0% |",
+   "| Net income | \u200b |  | $120,238 | \u200b |  | $200,992 | \u200b |  | $246,263 | \u200b |",
+   "| Total revenue | \u200b |  | $839,048 | \u200b |  | $1,017,865 | \u200b |  | $(178,817) | \u200b | (17.6)% |  | \u200b |"
+  ],
+  "options": [
+   "Teradata Corporation",
+   "Axcelis Technologies INC"
+  ],
+  "id": "test-0048"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Bright Horizon Energy Corp's net cash provided by (used in) operating activities change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": -6.381203948283054,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-046028"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | $673.4 | $719.3 | $(45.9) | $944.4 | $(225.1) |",
+   "| Net cash provided by operating activities | $673.4 | $719.3 | $(45.9) | $944.4 | $(225.1) |"
+  ],
+  "id": "test-0049"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Vericel Corporation's cash paid for property, plant and equipment between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -57.542126488886105,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012013"
+  ],
+  "evidence": [
+   "| Expenditures for property and equipment | (27,162) | (63,974) | (20,013) |",
+   "| Expenditures for property and equipment | (27,162) | (63,974) | (20,013) |"
+  ],
+  "id": "test-0050"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Bright Horizon Energy Corp or Jetblue Airways CORP?",
+  "answer": "Bright Horizon Energy Corp",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-046028",
+   "0001158463-26-000007"
+  ],
+  "evidence": [
+   "| Net income available for common stock | $291.6 | $273.1 | $18.5 | $262.2 | $10.9 |",
+   "| TOTAL ASSETS | $10,869.8 | $10,022.6 |",
+   "| Net loss | $(602) | $(795) | $(310) |",
+   "| TOTAL ASSETS | $16,570 | $16,841 |"
+  ],
+  "options": [
+   "Bright Horizon Energy Corp",
+   "Jetblue Airways CORP"
+  ],
+  "id": "test-0051"
+ },
+ {
+  "type": "missing",
+  "question": "What was Service Corporation International's research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-007695"
+  ],
+  "evidence": [],
+  "id": "test-0052"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was NCS Multistage Holdings, Inc.'s income tax expense (benefit) for the fiscal year ended December 31, 2024?",
+  "answer": 0.116,
+  "unit": "usd_m",
+  "companies": [
+   "0001437749-26-007065"
+  ],
+  "evidence": [
+   "| Income tax (benefit) expense | (9,217) | 116 | (9,333) | NM |"
+  ],
+  "id": "test-0053"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Whirlpool CORP's total current liabilities as of December 31, 2024?",
+  "answer": 7323.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000106640-26-000009"
+  ],
+  "evidence": [
+   "| Total current liabilities | 6,513 | 7,323 |"
+  ],
+  "id": "test-0054"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Tennant CO's net income (loss) attributable to the company for the fiscal year ended December 31, 2025. Give the answer in millions of US dollars.",
+  "answer": 43.8,
+  "unit": "usd_m",
+  "companies": [
+   "0000097134-26-000008"
+  ],
+  "evidence": [
+   "| Net income | 43.8 | 3.6 | 83.7 | 6.5 |"
+  ],
+  "id": "test-0055"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Williams Companies, INC.'s ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2024?",
+  "answer": 2.235505617977528,
+  "unit": "x",
+  "companies": [
+   "0000107263-26-000006"
+  ],
+  "evidence": [
+   "| Net cash provided (used) by operating activities | Operating | $5,898 | $4,974 | $5,938 |",
+   "| Net income (loss) attributable to The Williams Companies, Inc. | $2,618 | +393 | +18% | $2,225 | -954 | -30% | $3,179 |"
+  ],
+  "id": "test-0056"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Graftech International LTD.'s research and development expense as a percentage of total revenue for the fiscal year ended December 31, 2024?",
+  "answer": 1.0590554250141988,
+  "unit": "%",
+  "companies": [
+   "0000931148-26-000017"
+  ],
+  "evidence": [
+   "| Research and development | 6,475 | 5,706 | 769 | 13% |",
+   "| Net sales | $504,134 | $538,782 |"
+  ],
+  "id": "test-0057"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Williams Companies, INC.'s net income (loss) attributable to the company between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 17.662921348314597,
+  "unit": "%",
+  "companies": [
+   "0000107263-26-000006"
+  ],
+  "evidence": [
+   "| Net income (loss) attributable to The Williams Companies, Inc. | $2,618 | +393 | +18% | $2,225 | -954 | -30% | $3,179 |",
+   "| Net income (loss) attributable to The Williams Companies, Inc. | $2,618 | +393 | +18% | $2,225 | -954 | -30% | $3,179 |"
+  ],
+  "id": "test-0058"
+ },
+ {
+  "type": "missing",
+  "question": "What was Whirlpool CORP's cash and cash equivalents as of December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000106640-26-000009"
+  ],
+  "evidence": [],
+  "id": "test-0059"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Tennant CO's total assets change from December 31, 2024 to December 31, 2025?",
+  "answer": 6.621292328375761,
+  "unit": "%",
+  "companies": [
+   "0000097134-26-000008"
+  ],
+  "evidence": [
+   "| Total assets | $1,268.9 | $1,190.1 |",
+   "| Total assets | $1,268.9 | $1,190.1 |"
+  ],
+  "id": "test-0060"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in CVR Energy, INC's selling, general and administrative expense between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 6.474820143884896,
+  "unit": "%",
+  "companies": [
+   "0001376139-26-000014"
+  ],
+  "evidence": [
+   "| Selling, general and administrative expenses (exclusive of depreciation and amortization) | 148 | 139 | 141 |",
+   "| Selling, general and administrative expenses (exclusive of depreciation and amortization) | 148 | 139 | 141 |"
+  ],
+  "id": "test-0061"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual report, Firstenergy CORP or Vericel Corporation?",
+  "answer": "Firstenergy CORP",
+  "unit": "name",
+  "companies": [
+   "0001031296-26-000046",
+   "0001628280-26-012013"
+  ],
+  "evidence": [
+   "| Net cash provided from operating activities | $3,700 | $2,891 | $1,387 |",
+   "| Net income | \u2014 | \u2014 | \u2014 |  | 1,020 | 1,020 | 251 | 1,271 |",
+   "| Net cash provided by operating activities | $51,910 | $58,163 | $35,311 |",
+   "| Net income (loss) | $16,518 | $10,362 | $(3,182) | $6,156 | 59.4% |"
+  ],
+  "options": [
+   "Firstenergy CORP",
+   "Vericel Corporation"
+  ],
+  "id": "test-0062"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Compass, INC.'s current ratio (total current assets divided by total current liabilities) as of December 31, 2025?",
+  "answer": 0.8635992376803703,
+  "unit": "x",
+  "companies": [
+   "0001563190-26-000057"
+  ],
+  "evidence": [
+   "| Total current assets | 317.2 | 330.0 |",
+   "| Total current liabilities | 367.3 | 353.2 |"
+  ],
+  "id": "test-0063"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, CVR Energy, INC or Axcelis Technologies INC?",
+  "answer": "Axcelis Technologies INC",
+  "unit": "name",
+  "companies": [
+   "0001376139-26-000014",
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "| Net income attributable to CVR Energy stockholders | $27 | $7 | $769 |",
+   "| Total assets | $3,706 | $4,263 |",
+   "| Net income | \u200b |  | $120,238 | \u200b |  | $200,992 | \u200b |  | $246,263 | \u200b |",
+   "| Total assets | \u200b |  | $1,361,351 | \u200b |  | $1,348,781 | \u200b |"
+  ],
+  "options": [
+   "CVR Energy, INC",
+   "Axcelis Technologies INC"
+  ],
+  "id": "test-0064"
+ },
+ {
+  "type": "lookup",
+  "question": "What was AGCO CORP's net income (loss) attributable to the company for the fiscal year ended December 31, 2024, in millions of US dollars?",
+  "answer": -424.8,
+  "unit": "usd_m",
+  "companies": [
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "| Net income (loss) attributable to AGCO Corporation | $726.5 | 7.2% | $(424.8) | (3.6)% |"
+  ],
+  "id": "test-0065"
+ },
+ {
+  "type": "ratio",
+  "question": "What was WEX Inc.'s ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2025?",
+  "answer": 1.4939164748438014,
+  "unit": "x",
+  "companies": [
+   "0001309108-26-000010"
+  ],
+  "evidence": [
+   "| Operating activities | $454.3 | $481.4 | $907.9 |",
+   "| Net income attributable to shareholders | $304.1 | $8.47 | $309.6 | 7.50 | $266.6 | $6.16 |"
+  ],
+  "id": "test-0066"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Hackett Group, Inc.'s net cash provided by (used in) operating activities for the fiscal year ended December 26, 2025. Give the answer in millions of US dollars.",
+  "answer": 40.304,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-082863"
+  ],
+  "evidence": [
+   "| Cash flows provided by operating activities | $40,304 | $47,729 |"
+  ],
+  "id": "test-0067"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Tenable Holdings, INC.'s net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": -4.033350332936676,
+  "unit": "%",
+  "companies": [
+   "0001660280-26-000005"
+  ],
+  "evidence": [
+   "| Net loss | (36,118) | (36,301) | (78,284) |",
+   "| Revenue | $999,405 | $900,021 | $798,710 |"
+  ],
+  "id": "test-0068"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in NCS Multistage Holdings, Inc.'s operating income (loss) between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 143.6994219653179,
+  "unit": "%",
+  "companies": [
+   "0001437749-26-007065"
+  ],
+  "evidence": [
+   "| Income from operations | 10,540 | 4,325 | 6,215 | 143.7% |",
+   "| Income from operations | 10,540 | 4,325 | 6,215 | 143.7% |"
+  ],
+  "id": "test-0069"
+ },
+ {
+  "type": "missing",
+  "question": "What was Bright Horizon Energy Corp's total assets as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001193125-26-046028"
+  ],
+  "evidence": [],
+  "id": "test-0070"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Allison Transmission Holdings, INC.'s net income (loss) attributable to the company for the fiscal year ended December 31, 2025. Give the answer in millions of US dollars.",
+  "answer": 623.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-065627"
+  ],
+  "evidence": [
+   "| Net income (GAAP) | $623 | $731 | $673 |"
+  ],
+  "id": "test-0071"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did WEX Inc.'s total current assets change from December 31, 2024 to December 31, 2025?",
+  "answer": 14.06259174446598,
+  "unit": "%",
+  "companies": [
+   "0001309108-26-000010"
+  ],
+  "evidence": [
+   "| Total current assets | 9,713.0 | 8,515.5 |",
+   "| Total current assets | 9,713.0 | 8,515.5 |"
+  ],
+  "id": "test-0072"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Atlas Energy Solutions Inc.'s total revenue change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 3.7267616010879134,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-067145"
+  ],
+  "evidence": [
+   "| Total revenue | 1,095,310 | 1,055,957 | 613,960 |",
+   "| Total revenue | 1,095,310 | 1,055,957 | 613,960 |"
+  ],
+  "id": "test-0073"
+ },
+ {
+  "type": "ratio",
+  "question": "What was AGCO CORP's goodwill as a percentage of total assets as of December 31, 2024?",
+  "answer": 16.267224277518633,
+  "unit": "%",
+  "companies": [
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "| Goodwill | 1,898.8 | 1,820.4 |",
+   "| Total assets | $11,927.8 | $11,190.6 |"
+  ],
+  "id": "test-0074"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Hubbell INC's total revenue for the fiscal year ended December 31, 2023?",
+  "answer": 5372.9,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-007500"
+  ],
+  "evidence": [
+   "| Net sales |  | $5,844.6 |  | $5,628.5 |  | $5,372.9 |"
+  ],
+  "id": "test-0075"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, Tootsie ROLL Industries INC or Whirlpool CORP?",
+  "answer": "Tootsie ROLL Industries INC",
+  "unit": "name",
+  "companies": [
+   "0001104659-26-021621",
+   "0000106640-26-000009"
+  ],
+  "evidence": [
+   "| Earnings from operations | \u200b |  | 100,939 | \u200b |  | 100,505 | \u200b |  | 101,828 | \u200b |",
+   "| Total revenue | \u200b |  | 732,524 | \u200b |  | 723,217 | \u200b |  | 769,365 | \u200b |",
+   "| Operating profit | 838 | 143 | 1,015 |",
+   "| Net sales | $15,524 | (6.5)% | $16,607 | (14.6)% | $19,455 |"
+  ],
+  "options": [
+   "Tootsie ROLL Industries INC",
+   "Whirlpool CORP"
+  ],
+  "id": "test-0076"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Tegna INC.'s operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": 16.3336772372251,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-084392"
+  ],
+  "evidence": [
+   "| Operating income | $442,969 | $784,784 | (44%) |",
+   "| Revenues: | $2,711,998 | $3,101,971 | (13%) |"
+  ],
+  "id": "test-0077"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Whirlpool CORP's net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": 2.0484411234217985,
+  "unit": "%",
+  "companies": [
+   "0000106640-26-000009"
+  ],
+  "evidence": [
+   "| Net earnings (loss) available to Whirlpool | 318 | nm | (323) | nm | 481 |",
+   "| Net sales | $15,524 | (6.5)% | $16,607 | (14.6)% | $19,455 |"
+  ],
+  "id": "test-0078"
+ },
+ {
+  "type": "lookup",
+  "question": "What was MKS INC.'s inventories as of December 31, 2024, in millions of US dollars?",
+  "answer": 893.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-066820"
+  ],
+  "evidence": [
+   "| Inventories | 921 | 893 |"
+  ],
+  "id": "test-0079"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Service Corporation International's net cash provided by (used in) operating activities for the fiscal year ended December 31, 2023?",
+  "answer": 869.043,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | 942,798 | 944,912 | 869,043 |"
+  ],
+  "id": "test-0080"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Firstenergy CORP's total assets as of December 31, 2024, in millions of US dollars?",
+  "answer": 52044.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001031296-26-000046"
+  ],
+  "evidence": [
+   "| TOTAL ASSETS(1) | $55,904 | $52,044 |"
+  ],
+  "id": "test-0081"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Bowman Consulting Group LTD.'s stockholders' equity attributable to the company change from December 31, 2024 to December 31, 2025?",
+  "answer": 6.090648680494892,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-015252"
+  ],
+  "evidence": [
+   "| Total shareholders' equity | $261,105 | $246,115 |",
+   "| Total shareholders' equity | $261,105 | $246,115 |"
+  ],
+  "id": "test-0082"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Douglas Dynamics, INC's goodwill as a percentage of total assets as of December 31, 2024?",
+  "answer": 19.175806760533778,
+  "unit": "%",
+  "companies": [
+   "0001437749-26-005316"
+  ],
+  "evidence": [
+   "| Goodwill | 116,779 | 113,134 |",
+   "| Total assets | $626,701 | $589,983 |"
+  ],
+  "id": "test-0083"
+ },
+ {
+  "type": "missing",
+  "question": "What was Compass, INC.'s net income (loss) attributable to the company for the fiscal year ended December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001563190-26-000057"
+  ],
+  "evidence": [],
+  "id": "test-0084"
+ },
+ {
+  "type": "ratio",
+  "question": "What was C.H. Robinson Worldwide, Inc.'s operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": 4.897262406898936,
+  "unit": "%",
+  "companies": [
+   "0001043277-26-000009"
+  ],
+  "evidence": [
+   "| Operating income | 794,961 | 669,141 | 514,607 |",
+   "| Total revenues | 16,232,763 |  | 17,724,956 |  | 17,596,443 |  |"
+  ],
+  "id": "test-0085"
+ },
+ {
+  "type": "ratio",
+  "question": "What was MKS INC.'s return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2024?",
+  "answer": 2.211874272409779,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-066820"
+  ],
+  "evidence": [
+   "| Net income (loss) | $295 | $190 | $(1,841) |",
+   "| Total assets | $8,796 | $8,590 |"
+  ],
+  "id": "test-0086"
+ },
+ {
+  "type": "missing",
+  "question": "What was MarketWise, Inc.'s inventories as of December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001805651-26-000016"
+  ],
+  "evidence": [],
+  "id": "test-0087"
+ },
+ {
+  "type": "ratio",
+  "question": "What was CARPARTS.COM, INC.'s operating margin (operating income divided by total revenue) for the fiscal year ended December 28, 2024?",
+  "answer": -6.900785604385527,
+  "unit": "%",
+  "companies": [
+   "0001378950-26-000035"
+  ],
+  "evidence": [
+   "| Loss from operations | \u200b |  | (48,875) | \u200b |  | (40,635) |",
+   "| Net sales | \u200b |  | $547,525 | \u200b |  | $588,846 | \u200b |  | $(41,321) | \u200b | (7.0)% |  |"
+  ],
+  "id": "test-0088"
+ },
+ {
+  "type": "missing",
+  "question": "What was Atlas Energy Solutions Inc.'s net income (loss) attributable to the company for the fiscal year ended December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001193125-26-067145"
+  ],
+  "evidence": [],
+  "id": "test-0089"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Jetblue Airways CORP or Axcelis Technologies INC?",
+  "answer": "Axcelis Technologies INC",
+  "unit": "name",
+  "companies": [
+   "0001158463-26-000007",
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "| Total current assets | 3,238 | 4,258 |",
+   "| Total current liabilities | 4,402 | 3,881 |",
+   "| Total current assets | \u200b |  | 943,202 | \u200b |  | 1,123,608 | \u200b |",
+   "| Total current liabilities | \u200b |  | 197,660 | \u200b |  | 207,522 | \u200b |"
+  ],
+  "options": [
+   "Jetblue Airways CORP",
+   "Axcelis Technologies INC"
+  ],
+  "id": "test-0090"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Avista CORP's cash and cash equivalents as of December 31, 2024. Give the answer in millions of US dollars.",
+  "answer": 30.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-067872"
+  ],
+  "evidence": [
+   "| Cash and cash equivalents | $19 | $30 |"
+  ],
+  "id": "test-0091"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher goodwill as a percentage of total assets in its latest annual report, Allison Transmission Holdings, INC. or Avista CORP?",
+  "answer": "Allison Transmission Holdings, INC.",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-065627",
+   "0001193125-26-067872"
+  ],
+  "evidence": [
+   "| Goodwill | 2,075 | 2,075 |",
+   "| TOTAL ASSETS | $6,082 | $5,336 |",
+   "| Goodwill | 52 | 52 |",
+   "| Total assets | $8,359 | $7,941 |"
+  ],
+  "options": [
+   "Allison Transmission Holdings, INC.",
+   "Avista CORP"
+  ],
+  "id": "test-0092"
+ },
+ {
+  "type": "ratio",
+  "question": "What was O Reilly Automotive Inc's goodwill as a percentage of total assets as of December 31, 2024?",
+  "answer": 6.245314726501555,
+  "unit": "%",
+  "companies": [
+   "0000898173-26-000009"
+  ],
+  "evidence": [
+   "| Goodwill | \u200b |  | 948,208 | \u200b |  | 930,161 |",
+   "| Total assets ($) |  | 16,538,253 |  | 14,893,741 |  | 13,872,995 |  | 12,627,979 |  | 11,718,707 |  | 11,596,642 |  | 10,717,160 |  | 7,980,789 |  | 7,571,885 |  | 7,204,189 |  |"
+  ],
+  "id": "test-0093"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Oscar Health, Inc.'s return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2025?",
+  "answer": -7.005884676900837,
+  "unit": "%",
+  "companies": [
+   "0001568651-26-000011"
+  ],
+  "evidence": [
+   "| Net income (loss) attributable to Oscar Health, Inc. | $(443,151) | $25,432 |",
+   "| Total assets | $6,325,411 | $4,840,496 |"
+  ],
+  "id": "test-0094"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, C.H. Robinson Worldwide, Inc. or Tenable Holdings, INC.?",
+  "answer": "C.H. Robinson Worldwide, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001043277-26-000009",
+   "0001660280-26-000005"
+  ],
+  "evidence": [
+   "| Net income | $587,081 | $465,690 | 26.1% | $325,129 | 43.2% |",
+   "| Total assets | $5,058,381 | $5,297,926 |",
+   "| Net loss | (36,118) | (36,301) | (78,284) |",
+   "| Total assets | $1,747,667 | $1,742,119 |"
+  ],
+  "options": [
+   "C.H. Robinson Worldwide, Inc.",
+   "Tenable Holdings, INC."
+  ],
+  "id": "test-0095"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, CVR Energy, INC or Primo Brands Corp?",
+  "answer": "Primo Brands Corp",
+  "unit": "name",
+  "companies": [
+   "0001376139-26-000014",
+   "0001628280-26-012779"
+  ],
+  "evidence": [
+   "| Operating income | $182 | $58 | $1,123 |",
+   "| Net sales | $7,162 | $7,610 | $9,247 |",
+   "| Operating income | 430.4 | 6.5% | 360.3 | 7.0% | 70.1 | 19.5% |",
+   "| Net sales | $6,664.0 | 100.0% | $5,152.5 | 100.0% | $1,511.5 | 29.3% |"
+  ],
+  "options": [
+   "CVR Energy, INC",
+   "Primo Brands Corp"
+  ],
+  "id": "test-0096"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Atlas Energy Solutions Inc.'s net cash provided by (used in) operating activities for the fiscal year ended December 31, 2024. Give the answer in millions of US dollars.",
+  "answer": 256.46,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-067145"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | $117,346 | $256,460 | $299,027 |"
+  ],
+  "id": "test-0097"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in MKS INC.'s goodwill between December 31, 2024 and December 31, 2025?",
+  "answer": 3.8321903993545847,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-066820"
+  ],
+  "evidence": [
+   "| Goodwill | 2,574 | 2,479 |",
+   "| Goodwill | 2,574 | 2,479 |"
+  ],
+  "id": "test-0098"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Axcelis Technologies INC's net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": 19.746430027557683,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "| Net income | \u200b |  | $120,238 | \u200b |  | $200,992 | \u200b |  | $246,263 | \u200b |",
+   "| Total revenue | \u200b |  | $839,048 | \u200b |  | $1,017,865 | \u200b |  | $(178,817) | \u200b | (17.6)% |  | \u200b |"
+  ],
+  "id": "test-0099"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Bright Horizon Energy Corp's ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2025?",
+  "answer": 2.309327846364883,
+  "unit": "x",
+  "companies": [
+   "0001193125-26-046028"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | $673.4 | $719.3 | $(45.9) | $944.4 | $(225.1) |",
+   "| Net income available for common stock | $291.6 | $273.1 | $18.5 | $262.2 | $10.9 |"
+  ],
+  "id": "test-0100"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Primo Brands Corp's selling, general and administrative expense between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 32.34342280601561,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012779"
+  ],
+  "evidence": [
+   "| Selling, general and administrative expenses | 1,390.4 | 20.9% | 1,050.6 | 20.4% | 339.8 | 32.3% |",
+   "| Selling, general and administrative expenses | 1,390.4 | 20.9% | 1,050.6 | 20.4% | 339.8 | 32.3% |"
+  ],
+  "id": "test-0101"
+ },
+ {
+  "type": "lookup",
+  "question": "What was AGCO CORP's cash paid for property, plant and equipment for the fiscal year ended December 31, 2023, in millions of US dollars?",
+  "answer": 518.1,
+  "unit": "usd_m",
+  "companies": [
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "| Purchases of property, plant and equipment | (247.9) | (393.3) | (518.1) |"
+  ],
+  "id": "test-0102"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Mohawk Industries, INC. or Tootsie ROLL Industries INC?",
+  "answer": "Tootsie ROLL Industries INC",
+  "unit": "name",
+  "companies": [
+   "0000851968-26-000011",
+   "0001104659-26-021621"
+  ],
+  "evidence": [
+   "| Net earnings (loss) including noncontrolling interests | 369.9 | 3.4% | 514.8 | 4.8% | (448.9) | (4.0)% |",
+   "| Net sales | $10,785.4 | 100.0% | 10,836.9 | 100.0% | 11,135.1 | 100.0% |",
+   "| Net earnings attributable to Tootsie Roll Industries, Inc. | \u200b |  | $100,052 | \u200b |  | $86,827 | \u200b |  | $91,912 | \u200b |",
+   "| Total revenue | \u200b |  | 732,524 | \u200b |  | 723,217 | \u200b |  | 769,365 | \u200b |"
+  ],
+  "options": [
+   "Mohawk Industries, INC.",
+   "Tootsie ROLL Industries INC"
+  ],
+  "id": "test-0103"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Williams Companies, INC. or Atlas Energy Solutions Inc.?",
+  "answer": "Atlas Energy Solutions Inc.",
+  "unit": "name",
+  "companies": [
+   "0000107263-26-000006",
+   "0001193125-26-067145"
+  ],
+  "evidence": [
+   "| Total current assets | 3,244 | 2,661 |",
+   "| Total current liabilities | 6,106 | 5,312 |",
+   "| Total current assets | 307,514 | 289,418 |",
+   "| Total current liabilities | 211,064 | 243,065 |"
+  ],
+  "options": [
+   "Williams Companies, INC.",
+   "Atlas Energy Solutions Inc."
+  ],
+  "id": "test-0104"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Bowman Consulting Group LTD.'s net income (loss) attributable to the company for the fiscal year ended December 31, 2024, in millions of US dollars?",
+  "answer": 3.034,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-015252"
+  ],
+  "evidence": [
+   "| Net income | $12,849 | $3,034 |"
+  ],
+  "id": "test-0105"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Douglas Dynamics, INC's inventories change from December 31, 2024 to December 31, 2025?",
+  "answer": 9.21085278106164,
+  "unit": "%",
+  "companies": [
+   "0001437749-26-005316"
+  ],
+  "evidence": [
+   "| Inventories | 140,390 | 137,034 | 149,656 |",
+   "| Inventories | 140,390 | 137,034 | 149,656 |"
+  ],
+  "id": "test-0106"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Primo Brands Corp's goodwill as of December 31, 2025, in millions of US dollars?",
+  "answer": 3581.9,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-012779"
+  ],
+  "evidence": [
+   "| Goodwill | 3,581.9 | 3,572.2 |"
+  ],
+  "id": "test-0107"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual report, Philip Morris International Inc. or NCS Multistage Holdings, Inc.?",
+  "answer": "Philip Morris International Inc.",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-005939",
+   "0001437749-26-007065"
+  ],
+  "evidence": [
+   "| Net cash provided by (used in) operating activities | $12,233 | $12,217 | $9,204 |",
+   "| Net earnings attributable to PMI | $11,348 | $7,057 | $7,813 |",
+   "| Net cash provided by operating activities | $22,175 | $12,725 |",
+   "| Net income attributable to NCS Multistage Holdings, Inc. | $23,748 | $6,593 | $17,155 | 260.2% |"
+  ],
+  "options": [
+   "Philip Morris International Inc.",
+   "NCS Multistage Holdings, Inc."
+  ],
+  "id": "test-0108"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was C.H. Robinson Worldwide, Inc.'s cash paid for property, plant and equipment for the fiscal year ended December 31, 2025?",
+  "answer": 19.628,
+  "unit": "usd_m",
+  "companies": [
+   "0001043277-26-000009"
+  ],
+  "evidence": [
+   "| Purchases of property and equipment | (19,628) | (22,653) | (29,989) |"
+  ],
+  "id": "test-0109"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Tegna INC. or MarketWise, Inc.?",
+  "answer": "Tegna INC.",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-084392",
+   "0001805651-26-000016"
+  ],
+  "evidence": [
+   "| Total current assets | 981,000 | 1,360,412 |",
+   "| Total current liabilities | 430,365 | 466,280 |",
+   "| Total current assets | 131,701 | 168,833 |",
+   "| Total current liabilities | 234,204 | 260,208 |"
+  ],
+  "options": [
+   "Tegna INC.",
+   "MarketWise, Inc."
+  ],
+  "id": "test-0110"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Tennant CO's selling, general and administrative expense change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": -4.36335799948967,
+  "unit": "%",
+  "companies": [
+   "0000097134-26-000008"
+  ],
+  "evidence": [
+   "| Selling and administrative expense | 374.8 | 31.1 | 391.9 | 30.5 |",
+   "| Selling and administrative expense | 374.8 | 31.1 | 391.9 | 30.5 |"
+  ],
+  "id": "test-0111"
+ },
+ {
+  "type": "missing",
+  "question": "What was Allison Transmission Holdings, INC.'s total revenue for the fiscal year ended December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001193125-26-065627"
+  ],
+  "evidence": [],
+  "id": "test-0112"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Whirlpool CORP's cash paid for property, plant and equipment for the fiscal year ended December 31, 2024, in millions of US dollars?",
+  "answer": 451.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000106640-26-000009"
+  ],
+  "evidence": [
+   "| Capital expenditures | (389) | (451) | (549) |"
+  ],
+  "id": "test-0113"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Perrigo Company plc's current ratio (total current assets divided by total current liabilities) as of December 31, 2025?",
+  "answer": 2.7617731266660086,
+  "unit": "x",
+  "companies": [
+   "0001585364-26-000009"
+  ],
+  "evidence": [
+   "| Total current assets | 2,797.4 | 2,481.9 |",
+   "| Total current liabilities | 1,012.9 | 1,044.2 |"
+  ],
+  "id": "test-0114"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Philip Morris International Inc.'s ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2024?",
+  "answer": 1.7311888904633697,
+  "unit": "x",
+  "companies": [
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "| Net cash provided by (used in) operating activities | $12,233 | $12,217 | $9,204 |",
+   "| Net earnings attributable to PMI | $11,348 | $7,057 | $7,813 |"
+  ],
+  "id": "test-0115"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Philip Morris International Inc.'s total revenue for the fiscal year ended December 31, 2023. Give the answer in millions of US dollars.",
+  "answer": 35174.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "| Net revenues | $14,537 | $10,629 | $6,201 | $3,807 | $35,174 |"
+  ],
+  "id": "test-0116"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Philip Morris International Inc.'s total current assets between December 31, 2024 and December 31, 2025?",
+  "answer": 20.788299454635606,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "| Total current assets | 24,363 | 20,170 |",
+   "| Total current assets | 24,363 | 20,170 |"
+  ],
+  "id": "test-0117"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Republic Services, INC.'s selling, general and administrative expense between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 2.1505376344086002,
+  "unit": "%",
+  "companies": [
+   "0001060391-26-000094"
+  ],
+  "evidence": [
+   "| Selling, general and administrative | 1,710 | 10.3 | 1,674 | 10.4 |",
+   "| Selling, general and administrative | 1,710 | 10.3 | 1,674 | 10.4 |"
+  ],
+  "id": "test-0118"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Diversified Energy Company's ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2025?",
+  "answer": 1.3620597159315773,
+  "unit": "x",
+  "companies": [
+   "0001922446-26-000020"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | $464,619 | $220,650 | $243,969 | 111% |",
+   "| Net income (loss) | \u2014 | \u2014 | \u2014 | \u2014 | 341,115 | 341,115 | 784 | 341,899 |"
+  ],
+  "id": "test-0119"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Zebra Technologies Corporation's stockholders' equity attributable to the company between December 31, 2024 and December 31, 2025?",
+  "answer": 0.0557724484104849,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007668"
+  ],
+  "evidence": [
+   "| Total Stockholders\u2019 Equity | 3,588 | 3,586 |",
+   "| Total Stockholders\u2019 Equity | 3,588 | 3,586 |"
+  ],
+  "id": "test-0120"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Compass, INC.'s total revenue for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": 6961.6,
+  "unit": "usd_m",
+  "companies": [
+   "0001563190-26-000057"
+  ],
+  "evidence": [
+   "| Revenue | $6,961.6 | 100.0% | $5,629.1 | 100.0% | $4,885.0 | 100.0% |"
+  ],
+  "id": "test-0121"
+ },
+ {
+  "type": "missing",
+  "question": "What was Firstenergy CORP's research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001031296-26-000046"
+  ],
+  "evidence": [],
+  "id": "test-0122"
+ },
+ {
+  "type": "missing",
+  "question": "What was Teradata Corporation's net income (loss) attributable to the company for the fiscal year ended December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-012671"
+  ],
+  "evidence": [],
+  "id": "test-0123"
+ },
+ {
+  "type": "missing",
+  "question": "What was Philip Morris International Inc.'s total assets as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-005939"
+  ],
+  "evidence": [],
+  "id": "test-0124"
+ },
+ {
+  "type": "missing",
+  "question": "What was NCS Multistage Holdings, Inc.'s cash paid to repurchase common stock for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001437749-26-007065"
+  ],
+  "evidence": [],
+  "id": "test-0125"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Diversified Energy Company's total current assets as of December 31, 2025?",
+  "answer": 650.162,
+  "unit": "usd_m",
+  "companies": [
+   "0001922446-26-000020"
+  ],
+  "evidence": [
+   "| Total current assets | $650,162 | $304,264 |"
+  ],
+  "id": "test-0126"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, Graftech International LTD. or Teradata Corporation?",
+  "answer": "Teradata Corporation",
+  "unit": "name",
+  "companies": [
+   "0000931148-26-000017",
+   "0001628280-26-012671"
+  ],
+  "evidence": [
+   "| Operating loss | (77,066) | (75,225) | (1,841) | 2% |",
+   "| Net sales | $504,134 | $538,782 |",
+   "| Income from operations | 205 | 209 | 186 |",
+   "| Total revenue | $1,663 | 100.0% | $1,750 | 100.0% |"
+  ],
+  "options": [
+   "Graftech International LTD.",
+   "Teradata Corporation"
+  ],
+  "id": "test-0127"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Allison Transmission Holdings, INC. or Quaker Chemical Corporation?",
+  "answer": "Allison Transmission Holdings, INC.",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-065627",
+   "0001628280-26-010694"
+  ],
+  "evidence": [
+   "| Total Current Assets | 2,233 | 1,538 |",
+   "| Total Current Liabilities | 460 | 506 |",
+   "| Total current assets | 921,190 | 876,417 |",
+   "| Total current liabilities | 380,156 | 379,768 |"
+  ],
+  "options": [
+   "Allison Transmission Holdings, INC.",
+   "Quaker Chemical Corporation"
+  ],
+  "id": "test-0128"
+ },
+ {
+  "type": "missing",
+  "question": "What was Quaker Chemical Corporation's cash and cash equivalents as of December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-010694"
+  ],
+  "evidence": [],
+  "id": "test-0129"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Bright Horizon Energy Corp's net cash provided by (used in) operating activities for the fiscal year ended December 31, 2024?",
+  "answer": 719.3,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-046028"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | $673.4 | $719.3 | $(45.9) | $944.4 | $(225.1) |"
+  ],
+  "id": "test-0130"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Vericel Corporation's cash and cash equivalents as of December 31, 2023. Give the answer in millions of US dollars.",
+  "answer": 69.088,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-012013"
+  ],
+  "evidence": [
+   "| Cash and cash equivalents | $100,092 | $74,520 | $69,088 |"
+  ],
+  "id": "test-0131"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in MarketWise, Inc.'s total assets between December 31, 2024 and December 31, 2025?",
+  "answer": -15.851106872435118,
+  "unit": "%",
+  "companies": [
+   "0001805651-26-000016"
+  ],
+  "evidence": [
+   "| Total assets | $218,379 | $259,515 |",
+   "| Total assets | $218,379 | $259,515 |"
+  ],
+  "id": "test-0132"
+ },
+ {
+  "type": "missing",
+  "question": "What was Mohawk Industries, INC.'s total assets as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000851968-26-000011"
+  ],
+  "evidence": [],
+  "id": "test-0133"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Bowman Consulting Group LTD.'s selling, general and administrative expense for the fiscal year ended December 31, 2024?",
+  "answer": 197.452,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-015252"
+  ],
+  "evidence": [
+   "| Selling, general and administrative | 215,062 | 197,452 |"
+  ],
+  "id": "test-0134"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Zebra Technologies Corporation's return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2024?",
+  "answer": 6.626506024096386,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007668"
+  ],
+  "evidence": [
+   "| Net income | $419 | $528 | $296 |",
+   "| Total Assets | $8,502 | $7,968 |"
+  ],
+  "id": "test-0135"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Firstenergy CORP's cash and cash equivalents between December 31, 2024 and December 31, 2025?",
+  "answer": -48.64864864864865,
+  "unit": "%",
+  "companies": [
+   "0001031296-26-000046"
+  ],
+  "evidence": [
+   "| Cash and cash equivalents | $57 | $111 |",
+   "| Cash and cash equivalents | $57 | $111 |"
+  ],
+  "id": "test-0136"
+ },
+ {
+  "type": "missing",
+  "question": "What was Hackett Group, Inc.'s cash and cash equivalents as of December 26, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001193125-26-082863"
+  ],
+  "evidence": [],
+  "id": "test-0137"
+ },
+ {
+  "type": "missing",
+  "question": "What was Diversified Energy Company's research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001922446-26-000020"
+  ],
+  "evidence": [],
+  "id": "test-0138"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Service Corporation International's operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": 22.159484365844566,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "| Operating income | 978,087 | 927,680 | 944,255 |",
+   "| Total revenue | 4,309,234 | 4,186,379 | 4,099,778 |"
+  ],
+  "id": "test-0139"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Service Corporation International's current ratio (total current assets divided by total current liabilities) as of December 31, 2024?",
+  "answer": 0.521289955363002,
+  "unit": "x",
+  "companies": [
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "| Total current assets | 411,793 | 377,330 |",
+   "| Total current liabilities | 745,704 | 723,839 |"
+  ],
+  "id": "test-0140"
+ },
+ {
+  "type": "missing",
+  "question": "What was C.H. Robinson Worldwide, Inc.'s research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001043277-26-000009"
+  ],
+  "evidence": [],
+  "id": "test-0141"
+ },
+ {
+  "type": "missing",
+  "question": "What was Carrier Global Corporation's total assets as of December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": [],
+  "id": "test-0142"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was C.H. Robinson Worldwide, Inc.'s total assets as of December 31, 2024?",
+  "answer": 5297.926,
+  "unit": "usd_m",
+  "companies": [
+   "0001043277-26-000009"
+  ],
+  "evidence": [
+   "| Total assets | $5,058,381 | $5,297,926 |"
+  ],
+  "id": "test-0143"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Quaker Chemical Corporation or AGCO CORP?",
+  "answer": "AGCO CORP",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-010694",
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "| Net income attributable to Quaker Chemical Corporation | $(2,488) | $116,644 | $112,748 |",
+   "| Total assets | $2,797,936 | $2,610,649 |",
+   "| Net income (loss) attributable to AGCO Corporation | $726.5 | 7.2% | $(424.8) | (3.6)% |",
+   "| Total assets | $11,927.8 | $11,190.6 |"
+  ],
+  "options": [
+   "Quaker Chemical Corporation",
+   "AGCO CORP"
+  ],
+  "id": "test-0144"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual report, Firstenergy CORP or C.H. Robinson Worldwide, Inc.?",
+  "answer": "Firstenergy CORP",
+  "unit": "name",
+  "companies": [
+   "0001031296-26-000046",
+   "0001043277-26-000009"
+  ],
+  "evidence": [
+   "| Net cash provided from operating activities | $3,700 | $2,891 | $1,387 |",
+   "| Net income | \u2014 | \u2014 | \u2014 |  | 1,020 | 1,020 | 251 | 1,271 |",
+   "| Cash provided by operating activities | $914,519 | $509,084 | 79.6% | $731,946 | (30.4)% |",
+   "| Net income | $587,081 | $465,690 | 26.1% | $325,129 | 43.2% |"
+  ],
+  "options": [
+   "Firstenergy CORP",
+   "C.H. Robinson Worldwide, Inc."
+  ],
+  "id": "test-0145"
+ },
+ {
+  "type": "missing",
+  "question": "What was Parsons Corporation's net income (loss) attributable to the company for the fiscal year ended December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001193125-26-045495"
+  ],
+  "evidence": [],
+  "id": "test-0146"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Graftech International LTD.'s net cash provided by (used in) operating activities for the fiscal year ended December 31, 2023. Give the answer in millions of US dollars.",
+  "answer": 76.561,
+  "unit": "usd_m",
+  "companies": [
+   "0000931148-26-000017"
+  ],
+  "evidence": [
+   "| Net cash (used in) provided by operating activities | (81,616) | (40,093) | 76,561 |"
+  ],
+  "id": "test-0147"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Mohawk Industries, INC.'s current ratio (total current assets divided by total current liabilities) as of December 31, 2024?",
+  "answer": 2.0412378849680053,
+  "unit": "x",
+  "companies": [
+   "0000851968-26-000011"
+  ],
+  "evidence": [
+   "| Total current assets | 5,967.1 | 5,454.8 |",
+   "| Total current liabilities | 2,722.1 | 2,672.3 |"
+  ],
+  "id": "test-0148"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Bowman Consulting Group LTD. or NCS Multistage Holdings, Inc.?",
+  "answer": "NCS Multistage Holdings, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-015252",
+   "0001437749-26-007065"
+  ],
+  "evidence": [
+   "| Total current assets | 212,955 | 176,621 |",
+   "| Total current liabilities | 214,734 | 134,979 |",
+   "| Total current assets | 121,918 | 105,570 |",
+   "| Total current liabilities | 28,526 | 25,419 |"
+  ],
+  "options": [
+   "Bowman Consulting Group LTD.",
+   "NCS Multistage Holdings, Inc."
+  ],
+  "id": "test-0149"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Republic Services, INC. or AGCO CORP?",
+  "answer": "AGCO CORP",
+  "unit": "name",
+  "companies": [
+   "0001060391-26-000094",
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "| Total current assets | 2,523 | 2,406 |",
+   "| Total current liabilities | 3,928 | 4,128 |",
+   "| Total current assets | 5,196.1 | 5,138.0 |",
+   "| Total current liabilities | 3,729.1 | 3,826.0 |"
+  ],
+  "options": [
+   "Republic Services, INC.",
+   "AGCO CORP"
+  ],
+  "id": "test-0150"
+ },
+ {
+  "type": "missing",
+  "question": "What was Harmony Biosciences Holdings, INC.'s goodwill as of December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001104659-26-018859"
+  ],
+  "evidence": [],
+  "id": "test-0151"
+ },
+ {
+  "type": "missing",
+  "question": "What was CVR Energy, INC's research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001376139-26-000014"
+  ],
+  "evidence": [],
+  "id": "test-0152"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, Harmony Biosciences Holdings, INC. or Firstenergy CORP?",
+  "answer": "Harmony Biosciences Holdings, INC.",
+  "unit": "name",
+  "companies": [
+   "0001104659-26-018859",
+   "0001031296-26-000046"
+  ],
+  "evidence": [
+   "| Operating income | \u200b |  | 208,469 | \u200b |  | 190,826 |",
+   "| Net product revenue | \u200b |  | $868,453 | \u200b |  | $714,734 |",
+   "| OPERATING INCOME | 2,206 | 2,375 | 2,266 |",
+   "| Revenues | $15,090 | $13,472 | $1,618 | 12% |"
+  ],
+  "options": [
+   "Harmony Biosciences Holdings, INC.",
+   "Firstenergy CORP"
+  ],
+  "id": "test-0153"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Graftech International LTD.'s total revenue between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -6.430801325953728,
+  "unit": "%",
+  "companies": [
+   "0000931148-26-000017"
+  ],
+  "evidence": [
+   "| Net sales | $504,134 | $538,782 |",
+   "| Net sales | $504,134 | $538,782 |"
+  ],
+  "id": "test-0154"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Mohawk Industries, INC.'s goodwill change from December 31, 2024 to December 31, 2025?",
+  "answer": 8.830141174354832,
+  "unit": "%",
+  "companies": [
+   "0000851968-26-000011"
+  ],
+  "evidence": [
+   "| Goodwill | 1,210.3 | 1,112.1 |",
+   "| Goodwill | 1,210.3 | 1,112.1 |"
+  ],
+  "id": "test-0155"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Harmony Biosciences Holdings, INC.'s total current assets as of December 31, 2025, in millions of US dollars?",
+  "answer": 907.014,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-018859"
+  ],
+  "evidence": [
+   "| Total current assets | \u200b |  | 907,014 | \u200b |  | 579,252 |"
+  ],
+  "id": "test-0156"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, a.k.a. Brands Holding Corp. or Jetblue Airways CORP?",
+  "answer": "Jetblue Airways CORP",
+  "unit": "name",
+  "companies": [
+   "0001865107-26-000008",
+   "0001158463-26-000007"
+  ],
+  "evidence": [
+   "| Net loss | $(31,434) | $(25,990) | $(98,886) |",
+   "| Total assets | $397,382 | $385,204 |",
+   "| Net loss | $(602) | $(795) | $(310) |",
+   "| TOTAL ASSETS | $16,570 | $16,841 |"
+  ],
+  "options": [
+   "a.k.a. Brands Holding Corp.",
+   "Jetblue Airways CORP"
+  ],
+  "id": "test-0157"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Allison Transmission Holdings, INC.'s operating income (loss) between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -11.290322580645162,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-065627"
+  ],
+  "evidence": [
+   "| Operating income | 880 | 29 | 992 | 31 |",
+   "| Operating income | 880 | 29 | 992 | 31 |"
+  ],
+  "id": "test-0158"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Quaker Chemical Corporation's net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": 6.34042983422171,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-010694"
+  ],
+  "evidence": [
+   "| Net income attributable to Quaker Chemical Corporation | $(2,488) | $116,644 | $112,748 |",
+   "| Net sales | $1,888,634 | $1,839,686 | $1,953,313 |"
+  ],
+  "id": "test-0159"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual report, Service Corporation International or Harmony Biosciences Holdings, INC.?",
+  "answer": "Harmony Biosciences Holdings, INC.",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-007695",
+   "0001104659-26-018859"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | 942,798 | 944,912 | 869,043 |",
+   "| Net income attributable to common stockholders | $542,614 | $518,648 | $537,317 |",
+   "| Operating activities | \u200b |  | $348,199 | \u200b |  | $219,821 |",
+   "| Net income | \u200b |  | $158,687 | \u200b |  | $145,493 |"
+  ],
+  "options": [
+   "Service Corporation International",
+   "Harmony Biosciences Holdings, INC."
+  ],
+  "id": "test-0160"
+ },
+ {
+  "type": "missing",
+  "question": "What was Avista CORP's total assets as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001193125-26-067872"
+  ],
+  "evidence": [],
+  "id": "test-0161"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher goodwill as a percentage of total assets in its latest annual report, Service Corporation International or Tootsie ROLL Industries INC?",
+  "answer": "Service Corporation International",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-007695",
+   "0001104659-26-021621"
+  ],
+  "evidence": [
+   "| Goodwill | 2,169,055 | 2,081,015 |",
+   "| Total assets | $18,654,512 | $17,379,438 |",
+   "| Goodwill | \u200b |  | 73,237 | \u200b |  | 73,237 | \u200b |",
+   "| Total assets | \u200b |  | $1,253,982 | \u200b |  | $1,147,181 | \u200b |"
+  ],
+  "options": [
+   "Service Corporation International",
+   "Tootsie ROLL Industries INC"
+  ],
+  "id": "test-0162"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Bright Horizon Energy Corp's total assets as of December 31, 2025, in millions of US dollars?",
+  "answer": 10869.8,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-046028"
+  ],
+  "evidence": [
+   "| TOTAL ASSETS | $10,869.8 | $10,022.6 |"
+  ],
+  "id": "test-0163"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was CARPARTS.COM, INC.'s operating income (loss) for the fiscal year ended December 28, 2024?",
+  "answer": -40.635,
+  "unit": "usd_m",
+  "companies": [
+   "0001378950-26-000035"
+  ],
+  "evidence": [
+   "| Loss from operations | \u200b |  | (48,875) | \u200b |  | (40,635) |"
+  ],
+  "id": "test-0164"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Jetblue Airways CORP's total current assets between December 31, 2024 and December 31, 2025?",
+  "answer": -23.954908407703147,
+  "unit": "%",
+  "companies": [
+   "0001158463-26-000007"
+  ],
+  "evidence": [
+   "| Total current assets | 3,238 | 4,258 |",
+   "| Total current assets | 3,238 | 4,258 |"
+  ],
+  "id": "test-0165"
+ },
+ {
+  "type": "lookup",
+  "question": "Find CVR Energy, INC's total current assets as of December 31, 2024. Give the answer in millions of US dollars.",
+  "answer": 1824.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001376139-26-000014"
+  ],
+  "evidence": [
+   "| Total current assets | 1,267 | 1,824 |"
+  ],
+  "id": "test-0166"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher goodwill as a percentage of total assets in its latest annual report, a.k.a. Brands Holding Corp. or Avista CORP?",
+  "answer": "a.k.a. Brands Holding Corp.",
+  "unit": "name",
+  "companies": [
+   "0001865107-26-000008",
+   "0001193125-26-067872"
+  ],
+  "evidence": [
+   "| Goodwill | 93,695 | 89,254 |",
+   "| Total assets | $397,382 | $385,204 |",
+   "| Goodwill | 52 | 52 |",
+   "| Total assets | $8,359 | $7,941 |"
+  ],
+  "options": [
+   "a.k.a. Brands Holding Corp.",
+   "Avista CORP"
+  ],
+  "id": "test-0167"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Compass, INC. or Service Corporation International?",
+  "answer": "Service Corporation International",
+  "unit": "name",
+  "companies": [
+   "0001563190-26-000057",
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "| Net loss attributable to Compass, Inc. | $(58.5) | (0.8%) | $(154.4) | (2.7%) | $(321.3) | (6.6%) |",
+   "| Revenue | $6,961.6 | 100.0% | $5,629.1 | 100.0% | $4,885.0 | 100.0% |",
+   "| Net income attributable to common stockholders | $542,614 | $518,648 | $537,317 |",
+   "| Total revenue | 4,309,234 | 4,186,379 | 4,099,778 |"
+  ],
+  "options": [
+   "Compass, INC.",
+   "Service Corporation International"
+  ],
+  "id": "test-0168"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, WEX Inc. or Diversified Energy Company?",
+  "answer": "WEX Inc.",
+  "unit": "name",
+  "companies": [
+   "0001309108-26-000010",
+   "0001922446-26-000020"
+  ],
+  "evidence": [
+   "| Total current assets | 9,713.0 | 8,515.5 |",
+   "| Total current liabilities | 9,286.6 | 8,327.3 |",
+   "| Total current assets | $650,162 | $304,264 |",
+   "| Total current liabilities | $1,075,694 | $777,112 |"
+  ],
+  "options": [
+   "WEX Inc.",
+   "Diversified Energy Company"
+  ],
+  "id": "test-0169"
+ },
+ {
+  "type": "lookup",
+  "question": "What was MKS INC.'s research and development expense for the fiscal year ended December 31, 2023, in millions of US dollars?",
+  "answer": 288.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-066820"
+  ],
+  "evidence": [
+   "| Research and development | 299 | 271 | 288 |"
+  ],
+  "id": "test-0170"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did ERIE Indemnity Company's net income (loss) attributable to the company change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": -6.8262609234500555,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-010666"
+  ],
+  "evidence": [
+   "| Net income | $559,335 | (6.8)% | $600,314 | 34.6% | $446,061 |",
+   "| Net income | $559,335 | (6.8)% | $600,314 | 34.6% | $446,061 |"
+  ],
+  "id": "test-0171"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Hackett Group, Inc.'s cash dividends paid for the fiscal year ended December 29, 2023. Give the answer in millions of US dollars.",
+  "answer": 11.972,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-082863"
+  ],
+  "evidence": [
+   "| Dividends paid | (12,903) | (12,112) | (11,972) |"
+  ],
+  "id": "test-0172"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Tegna INC.'s net income (loss) attributable to the company between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -63.34621501855563,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-084392"
+  ],
+  "evidence": [
+   "| Net income attributable to TEGNA Inc. | $219,856 | $599,818 | (63%) |",
+   "| Net income attributable to TEGNA Inc. | $219,856 | $599,818 | (63%) |"
+  ],
+  "id": "test-0173"
+ },
+ {
+  "type": "lookup",
+  "question": "What was CVS Health Corp's stockholders' equity attributable to the company as of December 31, 2025, in millions of US dollars?",
+  "answer": 75214.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000064803-26-000010"
+  ],
+  "evidence": [
+   "| Total CVS Health shareholders\u2019 equity | 75,214 | 75,560 |"
+  ],
+  "id": "test-0174"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Bright Horizon Energy Corp's net income (loss) attributable to the company change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 6.77407543024533,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-046028"
+  ],
+  "evidence": [
+   "| Net income available for common stock | $291.6 | $273.1 | $18.5 | $262.2 | $10.9 |",
+   "| Net income available for common stock | $291.6 | $273.1 | $18.5 | $262.2 | $10.9 |"
+  ],
+  "id": "test-0175"
+ },
+ {
+  "type": "missing",
+  "question": "What was Oscar Health, Inc.'s cash and cash equivalents as of December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001568651-26-000011"
+  ],
+  "evidence": [],
+  "id": "test-0176"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Republic Services, INC.'s ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2025?",
+  "answer": 2.008181375800573,
+  "unit": "x",
+  "companies": [
+   "0001060391-26-000094"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | $4,296 | $3,936 |",
+   "| Net income | 2,139 | 2,044 | 1,731 |"
+  ],
+  "id": "test-0177"
+ },
+ {
+  "type": "lookup",
+  "question": "Find MarketWise, Inc.'s net cash provided by (used in) operating activities for the fiscal year ended December 31, 2024. Give the answer in millions of US dollars.",
+  "answer": -22.15,
+  "unit": "usd_m",
+  "companies": [
+   "0001805651-26-000016"
+  ],
+  "evidence": [
+   "| Net cash provided by (used in) operating activities | $45,958 | $(22,150) | $62,428 |"
+  ],
+  "id": "test-0178"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Diversified Energy Company or Compass, INC.?",
+  "answer": "Diversified Energy Company",
+  "unit": "name",
+  "companies": [
+   "0001922446-26-000020",
+   "0001563190-26-000057"
+  ],
+  "evidence": [
+   "| Net income (loss) | \u2014 | \u2014 | \u2014 | \u2014 | 341,115 | 341,115 | 784 | 341,899 |",
+   "| Total revenue | $1,829,142 | $757,290 | $1,948,780 |",
+   "| Net loss attributable to Compass, Inc. | $(58.5) | (0.8%) | $(154.4) | (2.7%) | $(321.3) | (6.6%) |",
+   "| Revenue | $6,961.6 | 100.0% | $5,629.1 | 100.0% | $4,885.0 | 100.0% |"
+  ],
+  "options": [
+   "Diversified Energy Company",
+   "Compass, INC."
+  ],
+  "id": "test-0179"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Harmony Biosciences Holdings, INC.'s operating income (loss) between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 9.245595463930488,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-018859"
+  ],
+  "evidence": [
+   "| Operating income | \u200b |  | 208,469 | \u200b |  | 190,826 |",
+   "| Operating income | \u200b |  | 208,469 | \u200b |  | 190,826 |"
+  ],
+  "id": "test-0180"
+ },
+ {
+  "type": "missing",
+  "question": "What was Hackett Group, Inc.'s inventories as of December 26, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001193125-26-082863"
+  ],
+  "evidence": [],
+  "id": "test-0181"
+ },
+ {
+  "type": "ratio",
+  "question": "What was MarketWise, Inc.'s goodwill as a percentage of total assets as of December 31, 2024?",
+  "answer": 11.576594801841896,
+  "unit": "%",
+  "companies": [
+   "0001805651-26-000016"
+  ],
+  "evidence": [
+   "| Goodwill | 30,043 | 30,043 |",
+   "| Total assets | $218,379 | $259,515 |"
+  ],
+  "id": "test-0182"
+ },
+ {
+  "type": "missing",
+  "question": "What was ERIE Indemnity Company's inventories as of December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-010666"
+  ],
+  "evidence": [],
+  "id": "test-0183"
+ },
+ {
+  "type": "missing",
+  "question": "What was Graftech International LTD.'s total assets as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000931148-26-000017"
+  ],
+  "evidence": [],
+  "id": "test-0184"
+ },
+ {
+  "type": "lookup",
+  "question": "What was WEX Inc.'s net cash provided by (used in) operating activities for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": 454.3,
+  "unit": "usd_m",
+  "companies": [
+   "0001309108-26-000010"
+  ],
+  "evidence": [
+   "| Operating activities | $454.3 | $481.4 | $907.9 |"
+  ],
+  "id": "test-0185"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, CVS Health Corp or Philip Morris International Inc.?",
+  "answer": "Philip Morris International Inc.",
+  "unit": "name",
+  "companies": [
+   "0000064803-26-000010",
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "| Net income attributable to CVS Health | $1,768 | $4,614 | $8,344 | $(2,846) | (61.7)% | $(3,730) | (44.7)% |",
+   "| Total assets | $253,538 | $253,215 |",
+   "| Net earnings attributable to PMI | $11,348 | $7,057 | $7,813 |",
+   "| Total Assets | $69,185 | $61,784 |"
+  ],
+  "options": [
+   "CVS Health Corp",
+   "Philip Morris International Inc."
+  ],
+  "id": "test-0186"
+ },
+ {
+  "type": "ratio",
+  "question": "What was AGCO CORP's operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": -1.04699920253132,
+  "unit": "%",
+  "companies": [
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "| Income (loss) from operations | 595.7 | 5.9 | (122.1) | (1.0) |",
+   "| Net sales | $10,082.0 | 100.0% | $11,661.9 | 100.0% |"
+  ],
+  "id": "test-0187"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Allison Transmission Holdings, INC.'s ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2024?",
+  "answer": 1.0957592339261286,
+  "unit": "x",
+  "companies": [
+   "0001193125-26-065627"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities (GAAP) (h) | $836 | $801 | $784 |",
+   "| Net income (GAAP) | $623 | $731 | $673 |"
+  ],
+  "id": "test-0188"
+ },
+ {
+  "type": "missing",
+  "question": "What was Republic Services, INC.'s cash and cash equivalents as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001060391-26-000094"
+  ],
+  "evidence": [],
+  "id": "test-0189"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Service Corporation International's cash dividends paid for the fiscal year ended December 31, 2023, in millions of US dollars?",
+  "answer": 167.983,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "| Payments of dividends | (183,571) | (174,282) | (167,983) |"
+  ],
+  "id": "test-0190"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Harmony Biosciences Holdings, INC.'s net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": 18.272376282884622,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-018859"
+  ],
+  "evidence": [
+   "| Net income | \u200b |  | $158,687 | \u200b |  | $145,493 |",
+   "| Net product revenue | \u200b |  | $868,453 | \u200b |  | $714,734 |"
+  ],
+  "id": "test-0191"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Primo Brands Corp's goodwill as a percentage of total assets as of December 31, 2024?",
+  "answer": 31.910313100183124,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012779"
+  ],
+  "evidence": [
+   "| Goodwill | 3,581.9 | 3,572.2 |",
+   "| Total assets | $10,602.8 | $11,194.5 |"
+  ],
+  "id": "test-0192"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Graftech International LTD. or NCS Multistage Holdings, Inc.?",
+  "answer": "NCS Multistage Holdings, Inc.",
+  "unit": "name",
+  "companies": [
+   "0000931148-26-000017",
+   "0001437749-26-007065"
+  ],
+  "evidence": [
+   "| Net loss | (219,835) | (131,165) |",
+   "| Net sales | $504,134 | $538,782 |",
+   "| Net income attributable to NCS Multistage Holdings, Inc. | $23,748 | $6,593 | $17,155 | 260.2% |",
+   "| Total revenues | 183,627 | 162,557 | 21,070 | 13.0% |"
+  ],
+  "options": [
+   "Graftech International LTD.",
+   "NCS Multistage Holdings, Inc."
+  ],
+  "id": "test-0193"
+ },
+ {
+  "type": "lookup",
+  "question": "What was CVS Health Corp's stockholders' equity attributable to the company as of December 31, 2024, in millions of US dollars?",
+  "answer": 75560.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000064803-26-000010"
+  ],
+  "evidence": [
+   "| Total CVS Health shareholders\u2019 equity | 75,214 | 75,560 |"
+  ],
+  "id": "test-0194"
+ },
+ {
+  "type": "missing",
+  "question": "What was Tootsie ROLL Industries INC's total revenue for the fiscal year ended December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001104659-26-021621"
+  ],
+  "evidence": [],
+  "id": "test-0195"
+ },
+ {
+  "type": "missing",
+  "question": "What was Service Corporation International's cash and cash equivalents as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-007695"
+  ],
+  "evidence": [],
+  "id": "test-0196"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Parsons Corporation's total current liabilities change from December 31, 2024 to December 31, 2025?",
+  "answer": -20.04443414329593,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-045495"
+  ],
+  "evidence": [
+   "| Total current liabilities | 1,531,664 | 1,915,644 |",
+   "| Total current liabilities | 1,531,664 | 1,915,644 |"
+  ],
+  "id": "test-0197"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Tootsie ROLL Industries INC's net cash provided by (used in) operating activities between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -5.957995233603808,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-021621"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | \u200b |  | 130,614 | \u200b |  | 138,889 | \u200b |  | 94,611 | \u200b |",
+   "| Net cash provided by operating activities | \u200b |  | 130,614 | \u200b |  | 138,889 | \u200b |  | 94,611 | \u200b |"
+  ],
+  "id": "test-0198"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Axcelis Technologies INC's cash paid to repurchase common stock for the fiscal year ended December 31, 2024?",
+  "answer": 60.489,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "| Repurchase of common stock | \u200b | \u200b | (544) | \u200b | \u200b | (1) | \u200b | \u200b | (10,308) | \u200b | \u200b | (50,180) | \u200b | \u200b | \u2014 | \u200b |  | (60,489) | \u200b |"
+  ],
+  "id": "test-0199"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Whirlpool CORP's cash paid for property, plant and equipment between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -13.747228381374722,
+  "unit": "%",
+  "companies": [
+   "0000106640-26-000009"
+  ],
+  "evidence": [
+   "| Capital expenditures | (389) | (451) | (549) |",
+   "| Capital expenditures | (389) | (451) | (549) |"
+  ],
+  "id": "test-0200"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Primo Brands Corp's cash and cash equivalents between December 31, 2024 and December 31, 2025?",
+  "answer": -38.61821737005051,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012779"
+  ],
+  "evidence": [
+   "| Cash and cash equivalents | $376.7 | $613.7 |",
+   "| Cash and cash equivalents | $376.7 | $613.7 |"
+  ],
+  "id": "test-0201"
+ },
+ {
+  "type": "missing",
+  "question": "What was Douglas Dynamics, INC's net income (loss) attributable to the company for the fiscal year ended December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001437749-26-005316"
+  ],
+  "evidence": [],
+  "id": "test-0202"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Zebra Technologies Corporation's research and development expense as a percentage of total revenue for the fiscal year ended December 31, 2025?",
+  "answer": 10.989621942179392,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007668"
+  ],
+  "evidence": [
+   "| Research and development | 593 | 563 | 519 | 11.0% | 11.3% | 11.3% |",
+   "| Total Net sales | 5,396 | 4,981 | 4,584 | 8.3% | 8.7% |"
+  ],
+  "id": "test-0203"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Douglas Dynamics, INC's selling, general and administrative expense for the fiscal year ended December 31, 2025. Give the answer in millions of US dollars.",
+  "answer": 94.891,
+  "unit": "usd_m",
+  "companies": [
+   "0001437749-26-005316"
+  ],
+  "evidence": [
+   "| Selling, general, and administrative expense | 78,841 | 91,682 | 94,891 |"
+  ],
+  "id": "test-0204"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did MKS INC.'s operating income (loss) change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 6.024096385542177,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-066820"
+  ],
+  "evidence": [
+   "| Income (loss) from operations | 528 | 498 | (1,554) |",
+   "| Income (loss) from operations | 528 | 498 | (1,554) |"
+  ],
+  "id": "test-0205"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Tootsie ROLL Industries INC or ERIE Indemnity Company?",
+  "answer": "ERIE Indemnity Company",
+  "unit": "name",
+  "companies": [
+   "0001104659-26-021621",
+   "0001628280-26-010666"
+  ],
+  "evidence": [
+   "| Net earnings attributable to Tootsie Roll Industries, Inc. | \u200b |  | $100,052 | \u200b |  | $86,827 | \u200b |  | $91,912 | \u200b |",
+   "| Total assets | \u200b |  | $1,253,982 | \u200b |  | $1,147,181 | \u200b |",
+   "| Net income | $559,335 | (6.8)% | $600,314 | 34.6% | $446,061 |",
+   "| Total assets | $3,355,481 | $2,888,614 |"
+  ],
+  "options": [
+   "Tootsie ROLL Industries INC",
+   "ERIE Indemnity Company"
+  ],
+  "id": "test-0206"
+ },
+ {
+  "type": "missing",
+  "question": "What was a.k.a. Brands Holding Corp.'s research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001865107-26-000008"
+  ],
+  "evidence": [],
+  "id": "test-0207"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in CARPARTS.COM, INC.'s inventories between December 28, 2024 and January 3, 2026?",
+  "answer": 5.3423793343884585,
+  "unit": "%",
+  "companies": [
+   "0001378950-26-000035"
+  ],
+  "evidence": [
+   "| Inventory, net | \u200b |  | 95,180 | \u200b |  | 90,353 |",
+   "| Inventory, net | \u200b |  | 95,180 | \u200b |  | 90,353 |"
+  ],
+  "id": "test-0208"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Teradata Corporation's stockholders' equity attributable to the company as of December 31, 2025. Give the answer in millions of US dollars.",
+  "answer": 230.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-012671"
+  ],
+  "evidence": [
+   "| Total stockholders\u2019 equity | 230 | 133 |"
+  ],
+  "id": "test-0209"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Vericel Corporation or Atlas Energy Solutions Inc.?",
+  "answer": "Vericel Corporation",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-012013",
+   "0001193125-26-067145"
+  ],
+  "evidence": [
+   "| Net income (loss) | $16,518 | $10,362 | $(3,182) | $6,156 | 59.4% |",
+   "| Total assets | $487,969 | $432,722 |",
+   "| Net income (loss) (1) | $(50,304) | $59,944 | $226,493 |",
+   "| Total assets | $2,228,428 | $1,972,652 |"
+  ],
+  "options": [
+   "Vericel Corporation",
+   "Atlas Energy Solutions Inc."
+  ],
+  "id": "test-0210"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Service Corporation International's income tax expense (benefit) change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 19.323397057415505,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "| Provision for income taxes | (186,938) | (156,665) | (170,945) |",
+   "| Provision for income taxes | (186,938) | (156,665) | (170,945) |"
+  ],
+  "id": "test-0211"
+ },
+ {
+  "type": "missing",
+  "question": "What was O Reilly Automotive Inc's research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000898173-26-000009"
+  ],
+  "evidence": [],
+  "id": "test-0212"
+ },
+ {
+  "type": "missing",
+  "question": "What was Tennant CO's total assets as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000097134-26-000008"
+  ],
+  "evidence": [],
+  "id": "test-0213"
+ },
+ {
+  "type": "lookup",
+  "question": "Find MarketWise, Inc.'s operating income (loss) for the fiscal year ended December 31, 2023. Give the answer in millions of US dollars.",
+  "answer": 51.805,
+  "unit": "usd_m",
+  "companies": [
+   "0001805651-26-000016"
+  ],
+  "evidence": [
+   "| Income from operations | 62,596 | 88,988 | 51,805 |"
+  ],
+  "id": "test-0214"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Hubbell INC's operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": 19.420804832548637,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007500"
+  ],
+  "evidence": [
+   "| Operating income | 1,208.8 | 20.7% | 1,093.1 | 19.4% | 1,027.4 | 19.1% |",
+   "| Net sales |  | $5,844.6 |  | $5,628.5 |  | $5,372.9 |"
+  ],
+  "id": "test-0215"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in AGCO CORP's total current assets between December 31, 2024 and December 31, 2025?",
+  "answer": 1.1307901907356976,
+  "unit": "%",
+  "companies": [
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "| Total current assets | 5,196.1 | 5,138.0 |",
+   "| Total current assets | 5,196.1 | 5,138.0 |"
+  ],
+  "id": "test-0216"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, O Reilly Automotive Inc or Philip Morris International Inc.?",
+  "answer": "Philip Morris International Inc.",
+  "unit": "name",
+  "companies": [
+   "0000898173-26-000009",
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "| Net income ($) (c)(d) |  | 2,538,209 |  | 2,386,680 |  | 2,346,581 |  | 2,172,650 |  | 2,164,685 |  | 1,752,302 |  | 1,391,042 |  | 1,324,487 |  | 1,133,804 |  | 1,037,691 |  |",
+   "| Total assets ($) |  | 16,538,253 |  | 14,893,741 |  | 13,872,995 |  | 12,627,979 |  | 11,718,707 |  | 11,596,642 |  | 10,717,160 |  | 7,980,789 |  | 7,571,885 |  | 7,204,189 |  |",
+   "| Net earnings attributable to PMI | $11,348 | $7,057 | $7,813 |",
+   "| Total Assets | $69,185 | $61,784 |"
+  ],
+  "options": [
+   "O Reilly Automotive Inc",
+   "Philip Morris International Inc."
+  ],
+  "id": "test-0217"
+ },
+ {
+  "type": "missing",
+  "question": "What was Tenable Holdings, INC.'s net income (loss) attributable to the company for the fiscal year ended December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001660280-26-000005"
+  ],
+  "evidence": [],
+  "id": "test-0218"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Parsons Corporation's selling, general and administrative expense for the fiscal year ended December 31, 2024?",
+  "answer": 954.995,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-045495"
+  ],
+  "evidence": [
+   "| Selling, general and administrative expenses | $1,016,043 | $954,995 | $61,048 | 6.4% |"
+  ],
+  "id": "test-0219"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, C.H. Robinson Worldwide, Inc. or Atlas Energy Solutions Inc.?",
+  "answer": "C.H. Robinson Worldwide, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001043277-26-000009",
+   "0001193125-26-067145"
+  ],
+  "evidence": [
+   "| Operating income | 794,961 | 669,141 | 514,607 |",
+   "| Total revenues | 16,232,763 |  | 17,724,956 |  | 17,596,443 |  |",
+   "| Operating income (loss) | (10,910) | 113,876 | 265,130 |",
+   "| Total revenue | 1,095,310 | 1,055,957 | 613,960 |"
+  ],
+  "options": [
+   "C.H. Robinson Worldwide, Inc.",
+   "Atlas Energy Solutions Inc."
+  ],
+  "id": "test-0220"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Mohawk Industries, INC.'s total revenue for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": 10785.4,
+  "unit": "usd_m",
+  "companies": [
+   "0000851968-26-000011"
+  ],
+  "evidence": [
+   "| Net sales | $10,785.4 | 100.0% | 10,836.9 | 100.0% | 11,135.1 | 100.0% |"
+  ],
+  "id": "test-0221"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Compass, INC.'s return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2024?",
+  "answer": -13.106960950764007,
+  "unit": "%",
+  "companies": [
+   "0001563190-26-000057"
+  ],
+  "evidence": [
+   "| Net loss attributable to Compass, Inc. | $(58.5) | (0.8%) | $(154.4) | (2.7%) | $(321.3) | (6.6%) |",
+   "| Total assets | $1,539.5 | $1,178.0 |"
+  ],
+  "id": "test-0222"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Quaker Chemical Corporation's return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2024?",
+  "answer": 4.468007763586756,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-010694"
+  ],
+  "evidence": [
+   "| Net income attributable to Quaker Chemical Corporation | $(2,488) | $116,644 | $112,748 |",
+   "| Total assets | $2,797,936 | $2,610,649 |"
+  ],
+  "id": "test-0223"
+ },
+ {
+  "type": "missing",
+  "question": "What was Zebra Technologies Corporation's total revenue for the fiscal year ended December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-007668"
+  ],
+  "evidence": [],
+  "id": "test-0224"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Tegna INC.'s cash paid for property, plant and equipment between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -17.181540808543094,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-084392"
+  ],
+  "evidence": [
+   "| Purchase of property and equipment | (43,430) | (52,440) | (54,694) |",
+   "| Purchase of property and equipment | (43,430) | (52,440) | (54,694) |"
+  ],
+  "id": "test-0225"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Hackett Group, Inc.'s operating margin (operating income divided by total revenue) for the fiscal year ended December 26, 2025?",
+  "answer": 7.700261103440152,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-082863"
+  ],
+  "evidence": [
+   "| Operating income | 23,534 | 44,588 |",
+   "| Total revenue | 305,626 | 313,855 |"
+  ],
+  "id": "test-0226"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Bowman Consulting Group LTD.'s operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": -0.46886282011609043,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-015252"
+  ],
+  "evidence": [
+   "| Income (loss) from operations | 19,660 | (2,000) |",
+   "| Gross contract revenue | $490,017 | $426,564 |"
+  ],
+  "id": "test-0227"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Jetblue Airways CORP or CVR Energy, INC?",
+  "answer": "CVR Energy, INC",
+  "unit": "name",
+  "companies": [
+   "0001158463-26-000007",
+   "0001376139-26-000014"
+  ],
+  "evidence": [
+   "| Net loss | $(602) | $(795) | $(310) |",
+   "| Total operating revenues | $9,062 | $9,279 | (217) | (2.3)% |  |",
+   "| Net income attributable to CVR Energy stockholders | $27 | $7 | $769 |",
+   "| Net sales | $7,162 | $7,610 | $9,247 |"
+  ],
+  "options": [
+   "Jetblue Airways CORP",
+   "CVR Energy, INC"
+  ],
+  "id": "test-0228"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Primo Brands Corp or Whirlpool CORP?",
+  "answer": "Whirlpool CORP",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-012779",
+   "0000106640-26-000009"
+  ],
+  "evidence": [
+   "| Net income (loss) | $60.1 | $(16.4) | $92.8 |",
+   "| Net sales | $6,664.0 | 100.0% | $5,152.5 | 100.0% | $1,511.5 | 29.3% |",
+   "| Net earnings (loss) available to Whirlpool | 318 | nm | (323) | nm | 481 |",
+   "| Net sales | $15,524 | (6.5)% | $16,607 | (14.6)% | $19,455 |"
+  ],
+  "options": [
+   "Primo Brands Corp",
+   "Whirlpool CORP"
+  ],
+  "id": "test-0229"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Perrigo Company plc's total current liabilities as of December 31, 2024, in millions of US dollars?",
+  "answer": 1044.2,
+  "unit": "usd_m",
+  "companies": [
+   "0001585364-26-000009"
+  ],
+  "evidence": [
+   "| Total current liabilities | 1,012.9 | 1,044.2 |"
+  ],
+  "id": "test-0230"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did C.H. Robinson Worldwide, Inc.'s total current assets change from December 31, 2024 to December 31, 2025?",
+  "answer": -5.760365947906165,
+  "unit": "%",
+  "companies": [
+   "0001043277-26-000009"
+  ],
+  "evidence": [
+   "| Total current assets | 2,798,543 | 2,969,603 |",
+   "| Total current assets | 2,798,543 | 2,969,603 |"
+  ],
+  "id": "test-0231"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did AGCO CORP's cash paid for property, plant and equipment change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": -36.96923468090516,
+  "unit": "%",
+  "companies": [
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "| Purchases of property, plant and equipment | (247.9) | (393.3) | (518.1) |",
+   "| Purchases of property, plant and equipment | (247.9) | (393.3) | (518.1) |"
+  ],
+  "id": "test-0232"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, Oscar Health, Inc. or Service Corporation International?",
+  "answer": "Oscar Health, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001568651-26-000011",
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "| Total current assets | 4,613,404 | 2,845,174 |",
+   "| Total current liabilities | 4,862,587 | 3,463,234 |",
+   "| Total current assets | 411,793 | 377,330 |",
+   "| Total current liabilities | 745,704 | 723,839 |"
+  ],
+  "options": [
+   "Oscar Health, Inc.",
+   "Service Corporation International"
+  ],
+  "id": "test-0233"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Firstenergy CORP's goodwill as a percentage of total assets as of December 31, 2024?",
+  "answer": 10.794712166628237,
+  "unit": "%",
+  "companies": [
+   "0001031296-26-000046"
+  ],
+  "evidence": [
+   "| Goodwill | 5,618 | 5,618 |",
+   "| TOTAL ASSETS(1) | $55,904 | $52,044 |"
+  ],
+  "id": "test-0234"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Primo Brands Corp's goodwill as a percentage of total assets as of December 31, 2025?",
+  "answer": 33.78258573207077,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012779"
+  ],
+  "evidence": [
+   "| Goodwill | 3,581.9 | 3,572.2 |",
+   "| Total assets | $10,602.8 | $11,194.5 |"
+  ],
+  "id": "test-0235"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Vericel Corporation's selling, general and administrative expense between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 16.94854717734311,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012013"
+  ],
+  "evidence": [
+   "| Selling, general and administrative | 166,992 | 142,791 | 120,998 | 24,201 | 16.9% |",
+   "| Selling, general and administrative | 166,992 | 142,791 | 120,998 | 24,201 | 16.9% |"
+  ],
+  "id": "test-0236"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Republic Services, INC. or Williams Companies, INC.?",
+  "answer": "Republic Services, INC.",
+  "unit": "name",
+  "companies": [
+   "0001060391-26-000094",
+   "0000107263-26-000006"
+  ],
+  "evidence": [
+   "| Net income | 2,139 | 2,044 | 1,731 |",
+   "| Total assets | $14,441 | $11,616 | $26,057 | $5,217 | $3,092 | $34,366 |",
+   "| Net income (loss) attributable to The Williams Companies, Inc. | $2,618 | +393 | +18% | $2,225 | -954 | -30% | $3,179 |",
+   "| Total assets | $58,573 | $54,532 |"
+  ],
+  "options": [
+   "Republic Services, INC.",
+   "Williams Companies, INC."
+  ],
+  "id": "test-0237"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, MKS INC. or MarketWise, Inc.?",
+  "answer": "MarketWise, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-066820",
+   "0001805651-26-000016"
+  ],
+  "evidence": [
+   "| Income (loss) from operations | 528 | 498 | (1,554) |",
+   "| Total net revenues | $3,931 | 100% | $3,586 | 100% |",
+   "| Income from operations | 62,596 | 88,988 | 51,805 |",
+   "| Total net revenue | 328,122 | 408,701 | 448,182 |"
+  ],
+  "options": [
+   "MKS INC.",
+   "MarketWise, Inc."
+  ],
+  "id": "test-0238"
+ },
+ {
+  "type": "missing",
+  "question": "What was Bowman Consulting Group LTD.'s total revenue for the fiscal year ended December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-015252"
+  ],
+  "evidence": [],
+  "id": "test-0239"
+ },
+ {
+  "type": "missing",
+  "question": "What was Primo Brands Corp's cash and cash equivalents as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-012779"
+  ],
+  "evidence": [],
+  "id": "test-0240"
+ },
+ {
+  "type": "missing",
+  "question": "What was Hubbell INC's cash and cash equivalents as of December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-007500"
+  ],
+  "evidence": [],
+  "id": "test-0241"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Tenable Holdings, INC. or Republic Services, INC.?",
+  "answer": "Republic Services, INC.",
+  "unit": "name",
+  "companies": [
+   "0001660280-26-000005",
+   "0001060391-26-000094"
+  ],
+  "evidence": [
+   "| Net loss | (36,118) | (36,301) | (78,284) |",
+   "| Total assets | $1,747,667 | $1,742,119 |",
+   "| Net income | 2,139 | 2,044 | 1,731 |",
+   "| Total assets | $14,441 | $11,616 | $26,057 | $5,217 | $3,092 | $34,366 |"
+  ],
+  "options": [
+   "Tenable Holdings, INC.",
+   "Republic Services, INC."
+  ],
+  "id": "test-0242"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Zebra Technologies Corporation's net income (loss) attributable to the company for the fiscal year ended December 31, 2023, in millions of US dollars?",
+  "answer": 296.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-007668"
+  ],
+  "evidence": [
+   "| Net income | $419 | $528 | $296 |"
+  ],
+  "id": "test-0243"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Axcelis Technologies INC's ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2025?",
+  "answer": 0.9839235516226151,
+  "unit": "x",
+  "companies": [
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | \u200b |  | 118,305 | \u200b |  | 140,818 | \u200b |  | 156,869 | \u200b |",
+   "| Net income | \u200b |  | $120,238 | \u200b |  | $200,992 | \u200b |  | $246,263 | \u200b |"
+  ],
+  "id": "test-0244"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher research and development expense as a percentage of total revenue in its latest annual report, Axcelis Technologies INC or Graftech International LTD.?",
+  "answer": "Axcelis Technologies INC",
+  "unit": "name",
+  "companies": [
+   "0001104659-26-020461",
+   "0000931148-26-000017"
+  ],
+  "evidence": [
+   "| Research and development | \u200b \u200b \u200b |  | $108,958 | \u200b \u200b \u200b |  | $105,497 | \u200b \u200b \u200b |  | $3,461 | \u200b \u200b \u200b | 3.3% |  | \u200b \u200b \u200b |",
+   "| Total revenue | \u200b |  | $839,048 | \u200b |  | $1,017,865 | \u200b |  | $(178,817) | \u200b | (17.6)% |  | \u200b |",
+   "| Research and development | 6,475 | 5,706 | 769 | 13% |",
+   "| Net sales | $504,134 | $538,782 |"
+  ],
+  "options": [
+   "Axcelis Technologies INC",
+   "Graftech International LTD."
+  ],
+  "id": "test-0245"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, Zebra Technologies Corporation or Avista CORP?",
+  "answer": "Avista CORP",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-007668",
+   "0001193125-26-067872"
+  ],
+  "evidence": [
+   "| Operating income | $700 | $742 | $481 | (5.7)% | 54.3% |",
+   "| Total Net sales | 5,396 | 4,981 | 4,584 | 8.3% | 8.7% |",
+   "| Income from operations | 354 | 306 | 258 |",
+   "| Total operating revenues | 1,964 | 1,938 | 1,752 |"
+  ],
+  "options": [
+   "Zebra Technologies Corporation",
+   "Avista CORP"
+  ],
+  "id": "test-0246"
+ },
+ {
+  "type": "missing",
+  "question": "What was MKS INC.'s net income (loss) attributable to the company for the fiscal year ended December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001193125-26-066820"
+  ],
+  "evidence": [],
+  "id": "test-0247"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher goodwill as a percentage of total assets in its latest annual report, Quaker Chemical Corporation or Philip Morris International Inc.?",
+  "answer": "Philip Morris International Inc.",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-010694",
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "| Goodwill | 501,720 | 518,894 |",
+   "| Total assets | $2,797,936 | $2,610,649 |",
+   "| Goodwill (Note 4) | 17,264 | 16,600 |",
+   "| Total Assets | $69,185 | $61,784 |"
+  ],
+  "options": [
+   "Quaker Chemical Corporation",
+   "Philip Morris International Inc."
+  ],
+  "id": "test-0248"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Whirlpool CORP or Teradata Corporation?",
+  "answer": "Teradata Corporation",
+  "unit": "name",
+  "companies": [
+   "0000106640-26-000009",
+   "0001628280-26-012671"
+  ],
+  "evidence": [
+   "| Net earnings (loss) available to Whirlpool | 318 | nm | (323) | nm | 481 |",
+   "| Net sales | $15,524 | (6.5)% | $16,607 | (14.6)% | $19,455 |",
+   "| Net income | $130 | $114 | $62 |",
+   "| Total revenue | $1,663 | 100.0% | $1,750 | 100.0% |"
+  ],
+  "options": [
+   "Whirlpool CORP",
+   "Teradata Corporation"
+  ],
+  "id": "test-0249"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Avista CORP's total revenue between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 1.3415892672858698,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-067872"
+  ],
+  "evidence": [
+   "| Total operating revenues | 1,964 | 1,938 | 1,752 |",
+   "| Total operating revenues | 1,964 | 1,938 | 1,752 |"
+  ],
+  "id": "test-0250"
+ },
+ {
+  "type": "missing",
+  "question": "What was Jetblue Airways CORP's total assets as of December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001158463-26-000007"
+  ],
+  "evidence": [],
+  "id": "test-0251"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Axcelis Technologies INC's income tax expense (benefit) change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": -38.49122327709856,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "| Income tax provision |  |  | $18,011 | \u200b |  |  | $29,282 |  |  | $(11,271) |  | (38.5)% |  | \u200b |",
+   "| Income tax provision |  |  | $18,011 | \u200b |  |  | $29,282 |  |  | $(11,271) |  | (38.5)% |  | \u200b |"
+  ],
+  "id": "test-0252"
+ },
+ {
+  "type": "ratio",
+  "question": "What was CVR Energy, INC's return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2025?",
+  "answer": 0.7285483000539665,
+  "unit": "%",
+  "companies": [
+   "0001376139-26-000014"
+  ],
+  "evidence": [
+   "| Net income attributable to CVR Energy stockholders | $27 | $7 | $769 |",
+   "| Total assets | $3,706 | $4,263 |"
+  ],
+  "id": "test-0253"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Tenable Holdings, INC.'s research and development expense for the fiscal year ended December 31, 2023. Give the answer in millions of US dollars.",
+  "answer": 153.163,
+  "unit": "usd_m",
+  "companies": [
+   "0001660280-26-000005"
+  ],
+  "evidence": [
+   "| Research and development(1) | 223,669 | 181,624 | 153,163 |"
+  ],
+  "id": "test-0254"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Philip Morris International Inc.'s goodwill change from December 31, 2024 to December 31, 2025?",
+  "answer": 4.0000000000000036,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "| Goodwill (Note 4) | 17,264 | 16,600 |",
+   "| Goodwill (Note 4) | 17,264 | 16,600 |"
+  ],
+  "id": "test-0255"
+ },
+ {
+  "type": "ratio",
+  "question": "What was a.k.a. Brands Holding Corp.'s net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2024?",
+  "answer": -4.5223830992679614,
+  "unit": "%",
+  "companies": [
+   "0001865107-26-000008"
+  ],
+  "evidence": [
+   "| Net loss | $(31,434) | $(25,990) | $(98,886) |",
+   "| Net sales | $600,208 | $574,697 | $546,258 |"
+  ],
+  "id": "test-0256"
+ },
+ {
+  "type": "missing",
+  "question": "What was CVR Energy, INC's goodwill as of December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001376139-26-000014"
+  ],
+  "evidence": [],
+  "id": "test-0257"
+ },
+ {
+  "type": "missing",
+  "question": "What was Vericel Corporation's cash and cash equivalents as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-012013"
+  ],
+  "evidence": [],
+  "id": "test-0258"
+ },
+ {
+  "type": "missing",
+  "question": "What was CVS Health Corp's cash and cash equivalents as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000064803-26-000010"
+  ],
+  "evidence": [],
+  "id": "test-0259"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher return on assets (net income attributable to the company divided by year-end total assets) in its latest annual report, Oscar Health, Inc. or AGCO CORP?",
+  "answer": "AGCO CORP",
+  "unit": "name",
+  "companies": [
+   "0001568651-26-000011",
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "| Net income (loss) attributable to Oscar Health, Inc. | $(443,151) | $25,432 |",
+   "| Total assets | $6,325,411 | $4,840,496 |",
+   "| Net income (loss) attributable to AGCO Corporation | $726.5 | 7.2% | $(424.8) | (3.6)% |",
+   "| Total assets | $11,927.8 | $11,190.6 |"
+  ],
+  "options": [
+   "Oscar Health, Inc.",
+   "AGCO CORP"
+  ],
+  "id": "test-0260"
+ },
+ {
+  "type": "missing",
+  "question": "What was Diversified Energy Company's net income (loss) attributable to the company for the fiscal year ended December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001922446-26-000020"
+  ],
+  "evidence": [],
+  "id": "test-0261"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Oscar Health, Inc.'s income tax expense (benefit) between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -23.258042436687198,
+  "unit": "%",
+  "companies": [
+   "0001568651-26-000011"
+  ],
+  "evidence": [
+   "| Income tax expense | 5,606 | 7,305 |",
+   "| Income tax expense | 5,606 | 7,305 |"
+  ],
+  "id": "test-0262"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Quaker Chemical Corporation's net income (loss) attributable to the company for the fiscal year ended December 31, 2023, in millions of US dollars?",
+  "answer": 112.748,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-010694"
+  ],
+  "evidence": [
+   "| Net income attributable to Quaker Chemical Corporation | $(2,488) | $116,644 | $112,748 |"
+  ],
+  "id": "test-0263"
+ },
+ {
+  "type": "missing",
+  "question": "What was a.k.a. Brands Holding Corp.'s cash and cash equivalents as of December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001865107-26-000008"
+  ],
+  "evidence": [],
+  "id": "test-0264"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did CVS Health Corp's total revenue change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 7.847986502471782,
+  "unit": "%",
+  "companies": [
+   "0000064803-26-000010"
+  ],
+  "evidence": [
+   "| Total revenues | 402,067 | 372,809 | 357,776 | 29,258 | 7.8% | 15,033 | 4.2% |",
+   "| Total revenues | 402,067 | 372,809 | 357,776 | 29,258 | 7.8% | 15,033 | 4.2% |"
+  ],
+  "id": "test-0265"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual report, Tennant CO or NCS Multistage Holdings, Inc.?",
+  "answer": "Tennant CO",
+  "unit": "name",
+  "companies": [
+   "0000097134-26-000008",
+   "0001437749-26-007065"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | 65.0 | 89.7 | 188.4 |",
+   "| Net income | 43.8 | 3.6 | 83.7 | 6.5 |",
+   "| Net cash provided by operating activities | $22,175 | $12,725 |",
+   "| Net income attributable to NCS Multistage Holdings, Inc. | $23,748 | $6,593 | $17,155 | 260.2% |"
+  ],
+  "options": [
+   "Tennant CO",
+   "NCS Multistage Holdings, Inc."
+  ],
+  "id": "test-0266"
+ },
+ {
+  "type": "missing",
+  "question": "What was Illumina, Inc.'s total assets as of December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": [],
+  "id": "test-0267"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Avista CORP or CVS Health Corp?",
+  "answer": "Avista CORP",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-067872",
+   "0000064803-26-000010"
+  ],
+  "evidence": [
+   "| Net income | $193 | $180 | $171 |",
+   "| Total operating revenues | 1,964 | 1,938 | 1,752 |",
+   "| Net income attributable to CVS Health | $1,768 | $4,614 | $8,344 | $(2,846) | (61.7)% | $(3,730) | (44.7)% |",
+   "| Total revenues | 402,067 | 372,809 | 357,776 | 29,258 | 7.8% | 15,033 | 4.2% |"
+  ],
+  "options": [
+   "Avista CORP",
+   "CVS Health Corp"
+  ],
+  "id": "test-0268"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, AGCO CORP or Teradata Corporation?",
+  "answer": "AGCO CORP",
+  "unit": "name",
+  "companies": [
+   "0000880266-26-000010",
+   "0001628280-26-012671"
+  ],
+  "evidence": [
+   "| Total current assets | 5,196.1 | 5,138.0 |",
+   "| Total current liabilities | 3,729.1 | 3,826.0 |",
+   "| Total current assets | 837 | 749 |",
+   "| Total current liabilities | 914 | 930 |"
+  ],
+  "options": [
+   "AGCO CORP",
+   "Teradata Corporation"
+  ],
+  "id": "test-0269"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Hubbell INC's cash and cash equivalents between December 31, 2024 and December 31, 2025?",
+  "answer": 46.61197204497114,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007500"
+  ],
+  "evidence": [
+   "| Cash and cash equivalents | $482.5 | $329.1 |",
+   "| Cash and cash equivalents | $482.5 | $329.1 |"
+  ],
+  "id": "test-0270"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Perrigo Company plc's inventories change from December 31, 2024 to December 31, 2025?",
+  "answer": 6.21186910704381,
+  "unit": "%",
+  "companies": [
+   "0001585364-26-000009"
+  ],
+  "evidence": [
+   "| Inventories | 1,149.0 | 1,081.8 |",
+   "| Inventories | 1,149.0 | 1,081.8 |"
+  ],
+  "id": "test-0271"
+ },
+ {
+  "type": "missing",
+  "question": "What was AGCO CORP's net income (loss) attributable to the company for the fiscal year ended December 31, 2017, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000880266-26-000010"
+  ],
+  "evidence": [],
+  "id": "test-0272"
+ },
+ {
+  "type": "lookup",
+  "question": "What was O Reilly Automotive Inc's stockholders' equity attributable to the company as of December 31, 2024, in millions of US dollars?",
+  "answer": -1370.961,
+  "unit": "usd_m",
+  "companies": [
+   "0000898173-26-000009"
+  ],
+  "evidence": [
+   "| Shareholders\u2019 (deficit) equity ($) (c) |  | (763,352) |  | (1,370,961) |  | (1,739,278) |  | (1,060,752) |  | (66,423) |  | 140,258 |  | 397,340 |  | 353,667 |  | 653,046 |  | 1,627,136 |  |"
+  ],
+  "id": "test-0273"
+ },
+ {
+  "type": "lookup",
+  "question": "Find ERIE Indemnity Company's operating income (loss) for the fiscal year ended December 31, 2023. Give the answer in millions of US dollars.",
+  "answer": 520.256,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-010666"
+  ],
+  "evidence": [
+   "| Operating income | $717,184 | 6.0% | $676,455 | 30.0% | $520,256 |"
+  ],
+  "id": "test-0274"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was Tegna INC.'s net cash provided by (used in) operating activities for the fiscal year ended December 31, 2023?",
+  "answer": 587.249,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-084392"
+  ],
+  "evidence": [
+   "| Net cash flow from operating activities | 325,995 | 684,967 | 587,249 |"
+  ],
+  "id": "test-0275"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Atlas Energy Solutions Inc. or Diversified Energy Company?",
+  "answer": "Diversified Energy Company",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-067145",
+   "0001922446-26-000020"
+  ],
+  "evidence": [
+   "| Net income (loss) (1) | $(50,304) | $59,944 | $226,493 |",
+   "| Total revenue | 1,095,310 | 1,055,957 | 613,960 |",
+   "| Net income (loss) | \u2014 | \u2014 | \u2014 | \u2014 | 341,115 | 341,115 | 784 | 341,899 |",
+   "| Total revenue | $1,829,142 | $757,290 | $1,948,780 |"
+  ],
+  "options": [
+   "Atlas Energy Solutions Inc.",
+   "Diversified Energy Company"
+  ],
+  "id": "test-0276"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Mohawk Industries, INC.'s inventories as of December 31, 2025. Give the answer in millions of US dollars.",
+  "answer": 2661.7,
+  "unit": "usd_m",
+  "companies": [
+   "0000851968-26-000011"
+  ],
+  "evidence": [
+   "| Inventories | 2,661.7 | 2,513.6 |"
+  ],
+  "id": "test-0277"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, NCS Multistage Holdings, Inc. or CVS Health Corp?",
+  "answer": "NCS Multistage Holdings, Inc.",
+  "unit": "name",
+  "companies": [
+   "0001437749-26-007065",
+   "0000064803-26-000010"
+  ],
+  "evidence": [
+   "| Total current assets | 121,918 | 105,570 |",
+   "| Total current liabilities | 28,526 | 25,419 |",
+   "| Total current assets | 74,714 | 68,645 |",
+   "| Total current liabilities | 88,692 | 84,609 |"
+  ],
+  "options": [
+   "NCS Multistage Holdings, Inc.",
+   "CVS Health Corp"
+  ],
+  "id": "test-0278"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did MarketWise, Inc.'s research and development expense change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": -11.041582559547836,
+  "unit": "%",
+  "companies": [
+   "0001805651-26-000016"
+  ],
+  "evidence": [
+   "| Research and development(1) | 8,814 | 9,908 | 8,831 |",
+   "| Research and development(1) | 8,814 | 9,908 | 8,831 |"
+  ],
+  "id": "test-0279"
+ },
+ {
+  "type": "missing",
+  "question": "What was NCS Multistage Holdings, Inc.'s net income (loss) attributable to the company for the fiscal year ended December 31, 2016, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001437749-26-007065"
+  ],
+  "evidence": [],
+  "id": "test-0280"
+ },
+ {
+  "type": "missing",
+  "question": "What was ERIE Indemnity Company's research and development expense for the fiscal year ended December 31, 2025, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001628280-26-010666"
+  ],
+  "evidence": [],
+  "id": "test-0281"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in a.k.a. Brands Holding Corp.'s cash paid for property, plant and equipment between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 47.24810213940649,
+  "unit": "%",
+  "companies": [
+   "0001865107-26-000008"
+  ],
+  "evidence": [
+   "| Less: purchases of property and equipment | (17,069) | (11,592) | (5,970) |",
+   "| Less: purchases of property and equipment | (17,069) | (11,592) | (5,970) |"
+  ],
+  "id": "test-0282"
+ },
+ {
+  "type": "missing",
+  "question": "What was CARPARTS.COM, INC.'s research and development expense for the fiscal year ended January 3, 2026, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0001378950-26-000035"
+  ],
+  "evidence": [],
+  "id": "test-0283"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Vericel Corporation's ratio of operating cash flow to net income attributable to the company for the fiscal year ended December 31, 2025?",
+  "answer": 3.1426322799370383,
+  "unit": "x",
+  "companies": [
+   "0001628280-26-012013"
+  ],
+  "evidence": [
+   "| Net cash provided by operating activities | $51,910 | $58,163 | $35,311 |",
+   "| Net income (loss) | $16,518 | $10,362 | $(3,182) | $6,156 | 59.4% |"
+  ],
+  "id": "test-0284"
+ },
+ {
+  "type": "lookup",
+  "question": "In millions of US dollars, how much was a.k.a. Brands Holding Corp.'s income tax expense (benefit) for the fiscal year ended December 31, 2024?",
+  "answer": 4.329,
+  "unit": "usd_m",
+  "companies": [
+   "0001865107-26-000008"
+  ],
+  "evidence": [
+   "| Provision for income tax | 2,119 | 4,329 | 1,921 |"
+  ],
+  "id": "test-0285"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did Quaker Chemical Corporation's total revenue change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 2.6606714406697707,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-010694"
+  ],
+  "evidence": [
+   "| Net sales | $1,888,634 | $1,839,686 | $1,953,313 |",
+   "| Net sales | $1,888,634 | $1,839,686 | $1,953,313 |"
+  ],
+  "id": "test-0286"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Teradata Corporation's operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": 12.32711966325917,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012671"
+  ],
+  "evidence": [
+   "| Income from operations | 205 | 209 | 186 |",
+   "| Total revenue | $1,663 | 100.0% | $1,750 | 100.0% |"
+  ],
+  "id": "test-0287"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Tennant CO's net profit margin (net income attributable to the company divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": 3.639385126713752,
+  "unit": "%",
+  "companies": [
+   "0000097134-26-000008"
+  ],
+  "evidence": [
+   "| Net income | 43.8 | 3.6 | 83.7 | 6.5 |",
+   "| Net sales | $1,203.5 | 100.0 | $1,286.7 | 100.0 |"
+  ],
+  "id": "test-0288"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher operating margin (operating income divided by total revenue) in its latest annual report, Hubbell INC or Tennant CO?",
+  "answer": "Hubbell INC",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-007500",
+   "0000097134-26-000008"
+  ],
+  "evidence": [
+   "| Operating income | 1,208.8 | 20.7% | 1,093.1 | 19.4% | 1,027.4 | 19.1% |",
+   "| Net sales |  | $5,844.6 |  | $5,628.5 |  | $5,372.9 |",
+   "| Operating income | 68.3 | 5.7 | 114.3 | 8.9 |",
+   "| Net sales | $1,203.5 | 100.0 | $1,286.7 | 100.0 |"
+  ],
+  "options": [
+   "Hubbell INC",
+   "Tennant CO"
+  ],
+  "id": "test-0289"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Tenable Holdings, INC.'s cash paid to repurchase common stock between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": 147.52493073406882,
+  "unit": "%",
+  "companies": [
+   "0001660280-26-000005"
+  ],
+  "evidence": [
+   "| Purchase of treasury stock | \u2014 | \u2014 | \u2014 | (99,977) | \u2014 | \u2014 | (99,977) |",
+   "| Purchase of treasury stock | (247,468) | (99,977) | (14,934) |"
+  ],
+  "id": "test-0290"
+ },
+ {
+  "type": "missing",
+  "question": "What was Williams Companies, INC.'s total assets as of December 31, 2015, in millions of US dollars?",
+  "answer": null,
+  "unit": "none",
+  "companies": [
+   "0000107263-26-000006"
+  ],
+  "evidence": [],
+  "id": "test-0291"
+ },
+ {
+  "type": "change",
+  "question": "By what percentage did O Reilly Automotive Inc's income tax expense (benefit) change from the fiscal year ended December 31, 2024 to the fiscal year ended December 31, 2025?",
+  "answer": 6.618933631436974,
+  "unit": "%",
+  "companies": [
+   "0000898173-26-000009"
+  ],
+  "evidence": [
+   "| Provision for income taxes | \u200b |  | 701,962 | \u200b |  | 658,384 | \u200b |  | 658,169 |",
+   "| Provision for income taxes | \u200b |  | 701,962 | \u200b |  | 658,384 | \u200b |  | 658,169 |"
+  ],
+  "id": "test-0292"
+ },
+ {
+  "type": "lookup",
+  "question": "What was Republic Services, INC.'s cash paid to repurchase common stock for the fiscal year ended December 31, 2024, in millions of US dollars?",
+  "answer": 482.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001060391-26-000094"
+  ],
+  "evidence": [
+   "| Purchases of common stock for treasury | (870) | (482) | (262) |"
+  ],
+  "id": "test-0293"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Firstenergy CORP's operating margin (operating income divided by total revenue) for the fiscal year ended December 31, 2025?",
+  "answer": 14.61895294897283,
+  "unit": "%",
+  "companies": [
+   "0001031296-26-000046"
+  ],
+  "evidence": [
+   "| OPERATING INCOME | 2,206 | 2,375 | 2,266 |",
+   "| Revenues | $15,090 | $13,472 | $1,618 | 12% |"
+  ],
+  "id": "test-0294"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher current ratio (total current assets divided by total current liabilities) in its latest annual report, ERIE Indemnity Company or CVR Energy, INC?",
+  "answer": "CVR Energy, INC",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-010666",
+   "0001376139-26-000014"
+  ],
+  "evidence": [
+   "| Total current assets | 1,199,173 | 1,145,032 |",
+   "| Total current liabilities | 945,587 | 802,512 |",
+   "| Total current assets | 1,267 | 1,824 |",
+   "| Total current liabilities | 706 | 1,098 |"
+  ],
+  "options": [
+   "ERIE Indemnity Company",
+   "CVR Energy, INC"
+  ],
+  "id": "test-0295"
+ },
+ {
+  "type": "lookup",
+  "question": "Find Oscar Health, Inc.'s total assets as of December 31, 2024. Give the answer in millions of US dollars.",
+  "answer": 4840.496,
+  "unit": "usd_m",
+  "companies": [
+   "0001568651-26-000011"
+  ],
+  "evidence": [
+   "| Total assets | $6,325,411 | $4,840,496 |"
+  ],
+  "id": "test-0296"
+ },
+ {
+  "type": "compare",
+  "question": "Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its latest annual report, Douglas Dynamics, INC or a.k.a. Brands Holding Corp.?",
+  "answer": "Douglas Dynamics, INC",
+  "unit": "name",
+  "companies": [
+   "0001437749-26-005316",
+   "0001865107-26-000008"
+  ],
+  "evidence": [
+   "| Net income | $23,723 | $56,151 | $46,897 |",
+   "| Net sales | $568,178 | $568,504 | $656,053 |",
+   "| Net loss | $(31,434) | $(25,990) | $(98,886) |",
+   "| Net sales | $600,208 | $574,697 | $546,258 |"
+  ],
+  "options": [
+   "Douglas Dynamics, INC",
+   "a.k.a. Brands Holding Corp."
+  ],
+  "id": "test-0297"
+ },
+ {
+  "type": "ratio",
+  "question": "What was Atlas Energy Solutions Inc.'s return on assets (net income attributable to the company divided by year-end total assets) for the fiscal year ended December 31, 2025?",
+  "answer": -2.2573760516381953,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-067145"
+  ],
+  "evidence": [
+   "| Net income (loss) (1) | $(50,304) | $59,944 | $226,493 |",
+   "| Total assets | $2,228,428 | $1,972,652 |"
+  ],
+  "id": "test-0298"
+ },
+ {
+  "type": "change",
+  "question": "What was the percentage change in Teradata Corporation's income tax expense (benefit) between the fiscal year ended December 31, 2024 and the fiscal year ended December 31, 2025?",
+  "answer": -4.0000000000000036,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012671"
+  ],
+  "evidence": [
+   "| Income tax expense | 48 | 50 | 55 |",
+   "| Income tax expense | 48 | 50 | 55 |"
+  ],
+  "id": "test-0299"
+ }
+]
