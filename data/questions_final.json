@@ -1,0 +1,1482 @@
+[
+ {
+  "id": "final-000",
+  "type": "figure",
+  "question": "What revenue did Vericel book in 2025?",
+  "answer": 276.259,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-012013"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Total revenue | $276,259 | $237,224 | $197,516 | $39,035 | 16.5% |"
+  ]
+ },
+ {
+  "id": "final-001",
+  "type": "figure",
+  "question": "After everything was paid, what profit was left for Allison Transmission in 2025?",
+  "answer": 623.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-065627"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net income (GAAP) | $623 | $731 | $673 |"
+  ]
+ },
+ {
+  "id": "final-002",
+  "type": "figure",
+  "question": "How deep in the red was JetBlue Airways in 2025? Give the net loss.",
+  "answer": -602.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001158463-26-000007"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net loss | $(602) | $(795) | $(310) |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-003",
+  "type": "figure",
+  "question": "What does O'Reilly Automotive have lying in its stores and distribution centers in inventory at the end of 2025?",
+  "answer": 5731.385,
+  "unit": "usd_m",
+  "companies": [
+   "0000898173-26-000009"
+  ],
+  "evidence": [
+   "inventory 2025-12-31: | Inventory | ​ |  | 5,731,385 | ​ |  | 5,095,804 |"
+  ]
+ },
+ {
+  "id": "final-004",
+  "type": "figure",
+  "question": "What did Philip Morris International transfer to its shareholders as dividends in 2025?",
+  "answer": 8624.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Dividends paid | (8,624) | (8,197) | (7,964) |"
+  ]
+ },
+ {
+  "id": "final-005",
+  "type": "figure",
+  "question": "How much money did Tenable put into research and development in 2025?",
+  "answer": 223.669,
+  "unit": "usd_m",
+  "companies": [
+   "0001660280-26-000005"
+  ],
+  "evidence": [
+   "rnd 2025-12-31: | Research and development(1) | 223,669 | 181,624 | 153,163 |"
+  ]
+ },
+ {
+  "id": "final-006",
+  "type": "figure",
+  "question": "Harmony Biosciences: how much cash and cash equivalents were in the bank when 2025 ended?",
+  "answer": 752.502,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-018859"
+  ],
+  "evidence": [
+   "cash 2025-12-31: | Cash and cash equivalents | ​ |  | $752,502 | ​ |  | $453,001 |"
+  ]
+ },
+ {
+  "id": "final-007",
+  "type": "figure",
+  "question": "Which amount did Williams Companies spend on property, plant and equipment during 2025?",
+  "answer": 4893.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000107263-26-000006"
+  ],
+  "evidence": [
+   "capex 2025-12-31: | Capital expenditures | Investing | (4,893) | (2,573) | (2,516) |"
+  ]
+ },
+ {
+  "id": "final-008",
+  "type": "figure",
+  "question": "What did the income tax line at Hubbell come to for 2025?",
+  "answer": 227.2,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-007500"
+  ],
+  "evidence": [
+   "tax 2025-12-31: | Provision for income taxes | 227.2 | 222.1 | 214.6 |"
+  ]
+ },
+ {
+  "id": "final-009",
+  "type": "figure",
+  "question": "How much operating profit did CVS Health make in 2024?",
+  "answer": 8516.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000064803-26-000010"
+  ],
+  "evidence": [
+   "operating_income 2024-12-31: | Operating income | 4,660 | 8,516 | 13,743 | (3,856) | (45.3)% | (5,227) | (38.0)% |"
+  ]
+ },
+ {
+  "id": "final-010",
+  "type": "figure",
+  "question": "Going back to 2023, what were Whirlpool's net sales?",
+  "answer": 19455.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000106640-26-000009"
+  ],
+  "evidence": [
+   "revenue 2023-12-31: | Net sales | $15,524 | (6.5)% | $16,607 | (14.6)% | $19,455 |"
+  ]
+ },
+ {
+  "id": "final-011",
+  "type": "figure",
+  "question": "What was Zebra Technologies's goodwill worth in the books at the end of 2025?",
+  "answer": 4727.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-007668"
+  ],
+  "evidence": [
+   "goodwill 2025-12-31: | Goodwill | 4,727 | 3,891 |"
+  ]
+ },
+ {
+  "id": "final-012",
+  "type": "figure",
+  "question": "How much cash came in from running the business at Republic Services in 2025?",
+  "answer": 4296.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001060391-26-000094"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided by operating activities | $4,296 | $3,936 |"
+  ]
+ },
+ {
+  "id": "final-013",
+  "type": "figure",
+  "question": "What part of its own stock did WEX buy back in 2025, in dollars spent?",
+  "answer": 799.8,
+  "unit": "usd_m",
+  "companies": [
+   "0001309108-26-000010"
+  ],
+  "evidence": [
+   "buybacks 2025-12-31: | Repurchases of common stock | (799.8) | (652.0) | (303.4) |"
+  ]
+ },
+ {
+  "id": "final-014",
+  "type": "figure",
+  "question": "If you add up all the assets of FirstEnergy at the end of 2025, what do you get?",
+  "answer": 55904.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001031296-26-000046"
+  ],
+  "evidence": [
+   "assets 2025-12-31: | TOTAL ASSETS(1) | $55,904 | $52,044 |"
+  ]
+ },
+ {
+  "id": "final-015",
+  "type": "figure",
+  "question": "How much did Tennant spend on selling and administration (S&A) in 2025?",
+  "answer": 374.8,
+  "unit": "usd_m",
+  "companies": [
+   "0000097134-26-000008"
+  ],
+  "evidence": [
+   "sga 2025-12-31: | Selling and administrative expense | 374.8 | 31.1 | 391.9 | 30.5 |"
+  ]
+ },
+ {
+  "id": "final-016",
+  "type": "figure",
+  "question": "What does Mohawk Industries owe within the next twelve months, going by total current liabilities at the end of 2025?",
+  "answer": 2722.1,
+  "unit": "usd_m",
+  "companies": [
+   "0000851968-26-000011"
+  ],
+  "evidence": [
+   "current_liabilities 2025-12-31: | Total current liabilities | 2,722.1 | 2,672.3 |"
+  ]
+ },
+ {
+  "id": "final-017",
+  "type": "figure",
+  "question": "How large was the shareholders' equity of Axcelis Technologies at the end of 2024?",
+  "answer": 1012.79,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "equity 2024-12-31: | Total stockholders’ equity | ​ |  | 1,034,677 | ​ |  | 1,012,790 | ​ |"
+  ]
+ },
+ {
+  "id": "final-018",
+  "type": "growth",
+  "question": "By how many percent did Compass's revenue climb in 2025?",
+  "answer": 23.671634897230454,
+  "unit": "%",
+  "companies": [
+   "0001563190-26-000057"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Revenue | $6,961.6 | 100.0% | $5,629.1 | 100.0% | $4,885.0 | 100.0% |",
+   "revenue 2024-12-31: | Revenue | $6,961.6 | 100.0% | $5,629.1 | 100.0% | $4,885.0 | 100.0% |"
+  ]
+ },
+ {
+  "id": "final-019",
+  "type": "growth",
+  "question": "Whirlpool sold less in 2025 than the year before. What was the decline in percent?",
+  "answer": -6.52134642018426,
+  "unit": "%",
+  "companies": [
+   "0000106640-26-000009"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Net sales | $15,524 | (6.5)% | $16,607 | (14.6)% | $19,455 |",
+   "revenue 2024-12-31: | Net sales | $15,524 | (6.5)% | $16,607 | (14.6)% | $19,455 |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-020",
+  "type": "growth",
+  "question": "In percent, how much did C.H. Robinson Worldwide's net income gain in 2025?",
+  "answer": 26.066911464708276,
+  "unit": "%",
+  "companies": [
+   "0001043277-26-000009"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net income | $587,081 | $465,690 | 26.1% | $325,129 | 43.2% |",
+   "net_income 2024-12-31: | Net income | $587,081 | $465,690 | 26.1% | $325,129 | 43.2% |"
+  ]
+ },
+ {
+  "id": "final-021",
+  "type": "growth",
+  "question": "Harmony Biosciences spent more on R&D in 2025 than in 2024. What is the increase in percent?",
+  "answer": 30.01474369963999,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-018859"
+  ],
+  "evidence": [
+   "rnd 2025-12-31: | Research and development | ​ |  | 189,594 | ​ |  | 145,825 |",
+   "rnd 2024-12-31: | Research and development | ​ |  | 189,594 | ​ |  | 145,825 |"
+  ]
+ },
+ {
+  "id": "final-022",
+  "type": "growth",
+  "question": "What percentage did Allison Transmission's cash and cash equivalents gain between the end of 2024 and the end of 2025?",
+  "answer": 91.42125480153649,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-065627"
+  ],
+  "evidence": [
+   "cash 2025-12-31: | Cash and cash equivalents | $1,495 | $781 |",
+   "cash 2024-12-31: | Cash and cash equivalents | $1,495 | $781 |"
+  ]
+ },
+ {
+  "id": "final-023",
+  "type": "growth",
+  "question": "How many percent more did Service Corporation International pay in dividends in 2025 than in 2023?",
+  "answer": 9.279510426650317,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Payments of dividends | (183,571) | (174,282) | (167,983) |",
+   "dividends 2023-12-31: | Payments of dividends | (183,571) | (174,282) | (167,983) |"
+  ]
+ },
+ {
+  "id": "final-024",
+  "type": "growth",
+  "question": "Tegna's net income fell sharply in 2025. By what percentage?",
+  "answer": -63.34621501855563,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-084392"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net income attributable to TEGNA Inc. | $219,856 | $599,818 | (63%) |",
+   "net_income 2024-12-31: | Net income attributable to TEGNA Inc. | $219,856 | $599,818 | (63%) |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-025",
+  "type": "growth",
+  "question": "In percentage terms, how much did inventories build up at O'Reilly Automotive during 2025?",
+  "answer": 12.47263434778889,
+  "unit": "%",
+  "companies": [
+   "0000898173-26-000009"
+  ],
+  "evidence": [
+   "inventory 2025-12-31: | Inventory | ​ |  | 5,731,385 | ​ |  | 5,095,804 |",
+   "inventory 2024-12-31: | Inventory | ​ |  | 5,731,385 | ​ |  | 5,095,804 |"
+  ]
+ },
+ {
+  "id": "final-026",
+  "type": "growth",
+  "question": "How much higher was Philip Morris International's operating income in 2025 than two years earlier, in percent?",
+  "answer": 28.8681204569055,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "operating_income 2025-12-31: | Operating income | $7,165 | $4,096 | $3,126 | $505 | $14,892 |",
+   "operating_income 2023-12-31: | Operating income | $5,299 | $3,136 | $2,539 | $582 | $11,556 |"
+  ]
+ },
+ {
+  "id": "final-027",
+  "type": "growth",
+  "question": "Atlas Energy Solutions slashed its capital spending in 2025. By how many percent?",
+  "answer": -60.35354548201389,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-067145"
+  ],
+  "evidence": [
+   "capex 2025-12-31: | Capital expenditures | $148,271 | $373,983 | $365,486 |",
+   "capex 2024-12-31: | Capital expenditures | $148,271 | $373,983 | $365,486 |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-028",
+  "type": "growth",
+  "question": "What was the percentage rise in Erie Indemnity's revenue in 2025?",
+  "answer": 7.170876244856883,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-010666"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Total operating revenue | 4,067,258 | 3,795,115 | 3,268,940 |",
+   "revenue 2024-12-31: | Total operating revenue | 4,067,258 | 3,795,115 | 3,268,940 |"
+  ]
+ },
+ {
+  "id": "final-029",
+  "type": "growth",
+  "question": "By what percentage did operating cash flow at FirstEnergy go up in 2025?",
+  "answer": 27.98339674852992,
+  "unit": "%",
+  "companies": [
+   "0001031296-26-000046"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided from operating activities | $3,700 | $2,891 | $1,387 |",
+   "cfo 2024-12-31: | Net cash provided from operating activities | $3,700 | $2,891 | $1,387 |"
+  ]
+ },
+ {
+  "id": "final-030",
+  "type": "growth",
+  "question": "How strongly did Bowman Consulting's total assets expand in 2025, in percent?",
+  "answer": 14.58860878348862,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-015252"
+  ],
+  "evidence": [
+   "assets 2025-12-31: | Total Assets | $579,682 | $505,881 |",
+   "assets 2024-12-31: | Total Assets | $579,682 | $505,881 |"
+  ]
+ },
+ {
+  "id": "final-031",
+  "type": "growth",
+  "question": "Teradata trimmed its SG&A in 2025. How many percent lower was it than in 2024?",
+  "answer": -11.15044247787611,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012671"
+  ],
+  "evidence": [
+   "sga 2025-12-31: | Selling, general and administrative expenses | $502 | 30.2% | $565 | 32.3% |",
+   "sga 2024-12-31: | Selling, general and administrative expenses | $502 | 30.2% | $565 | 32.3% |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-032",
+  "type": "new calculation",
+  "question": "How much free cash flow did Republic Services have in 2025, i.e. cash from operating activities less purchases of property and equipment?",
+  "answer": 2409.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001060391-26-000094"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided by operating activities | $4,296 | $3,936 |",
+   "capex 2025-12-31: | Capital expenditures | $876 | $633 | $1,509 | $181 | $197 | $1,887 |"
+  ]
+ },
+ {
+  "id": "final-033",
+  "type": "new calculation",
+  "question": "How many dollars was Avista's 2025 operating cash flow short of its capital expenditures?",
+  "answer": -101.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-067872"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided by operating activities | 469 | 534 | 447 |",
+   "capex 2025-12-31: | Utility property capital expenditures (excluding equity-related AFUDC) | (570) | (533) | (499) |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-034",
+  "type": "new calculation",
+  "question": "What did Primo Brands's shareholders receive in 2025 when dividends and repurchased shares are taken together?",
+  "answer": 572.8,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-012779"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Dividends paid to common stockholders | (151.3) | (35.7) | — |",
+   "buybacks 2025-12-31: | Common stock repurchased and cancelled | (421.5) | (10.4) | — |"
+  ]
+ },
+ {
+  "id": "final-035",
+  "type": "new calculation",
+  "question": "Tennant paid dividends and bought back shares in 2025. What did both cost in total?",
+  "answer": 110.4,
+  "unit": "usd_m",
+  "companies": [
+   "0000097134-26-000008"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Dividends paid | (21.9) | (21.4) | (20.1) |",
+   "buybacks 2025-12-31: | Repurchases of common stock | (88.5) | (19.6) | (21.7) |"
+  ]
+ },
+ {
+  "id": "final-036",
+  "type": "new calculation",
+  "question": "Out of every 100 dollars Erie Indemnity earned in net income in 2025, how many were paid as dividends?",
+  "answer": 45.460234027908136,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-010666"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Dividends paid to shareholders | (254,275) | (237,508) | (221,675) |",
+   "net_income 2025-12-31: | Net income | $559,335 | (6.8)% | $600,314 | 34.6% | $446,061 |"
+  ]
+ },
+ {
+  "id": "final-037",
+  "type": "new calculation",
+  "question": "Which part of its 2025 net income did Tootsie Roll Industries hand out in cash dividends, in percent?",
+  "answer": 26.052452724583215,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-021621"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Dividends paid in cash | ​ | ​ | (26,066) | ​ |  | (25,515) | ​ |  | (25,076) | ​ |",
+   "net_income 2025-12-31: | Net earnings attributable to Tootsie Roll Industries, Inc. | ​ |  | $100,052 | ​ |  | $86,827 | ​ |  | $91,912 | ​ |"
+  ]
+ },
+ {
+  "id": "final-038",
+  "type": "new calculation",
+  "question": "Take Douglas Dynamics's current assets at the end of 2025 and deduct its current liabilities. What remains?",
+  "answer": 170.18600000000004,
+  "unit": "usd_m",
+  "companies": [
+   "0001437749-26-005316"
+  ],
+  "evidence": [
+   "current_assets 2025-12-31: | Total current assets | 266,033 | 238,225 |",
+   "current_liabilities 2025-12-31: | Total current liabilities | 95,847 | 70,192 |"
+  ]
+ },
+ {
+  "id": "final-039",
+  "type": "new calculation",
+  "question": "How much working capital did Axcelis Technologies have at the end of 2025?",
+  "answer": 745.542,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "current_assets 2025-12-31: | Total current assets | ​ |  | 943,202 | ​ |  | 1,123,608 | ​ |",
+   "current_liabilities 2025-12-31: | Total current liabilities | ​ |  | 197,660 | ​ |  | 207,522 | ​ |"
+  ]
+ },
+ {
+  "id": "final-040",
+  "type": "new calculation",
+  "question": "What percentage of Vericel's 2025 revenue went into selling, general and administrative expenses?",
+  "answer": 60.44762342584313,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012013"
+  ],
+  "evidence": [
+   "sga 2025-12-31: | Selling, general and administrative | 166,992 | 142,791 | 120,998 | 24,201 | 16.9% |",
+   "revenue 2025-12-31: | Total revenue | $276,259 | $237,224 | $197,516 | $39,035 | 16.5% |"
+  ]
+ },
+ {
+  "id": "final-041",
+  "type": "new calculation",
+  "question": "How heavy was SG&A at Hubbell in 2025, measured as a percentage of sales?",
+  "answer": 14.634021147726104,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-007500"
+  ],
+  "evidence": [
+   "sga 2025-12-31: | Selling & administrative expenses | 855.3 | 14.6% | 812.5 | 14.5% | 849.6 | 15.8% |",
+   "revenue 2025-12-31: | Net sales |  | $5,844.6 |  | $5,628.5 |  | $5,372.9 |"
+  ]
+ },
+ {
+  "id": "final-042",
+  "type": "new calculation",
+  "question": "How many percent of Harmony Biosciences's total assets were cash and cash equivalents at the end of 2025?",
+  "answer": 59.176128924192625,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-018859"
+  ],
+  "evidence": [
+   "cash 2025-12-31: | Cash and cash equivalents | ​ |  | $752,502 | ​ |  | $453,001 |",
+   "assets 2025-12-31: | TOTAL ASSETS | ​ |  | $1,271,631 | ​ |  | $999,200 |"
+  ]
+ },
+ {
+  "id": "final-043",
+  "type": "new calculation",
+  "question": "At the end of 2025, what share of Douglas Dynamics's total assets sat in inventories, in percent?",
+  "answer": 23.87996827833369,
+  "unit": "%",
+  "companies": [
+   "0001437749-26-005316"
+  ],
+  "evidence": [
+   "inventory 2025-12-31: | Inventories | 140,390 | 137,034 | 149,656 |",
+   "assets 2025-12-31: | Total assets | $626,701 | $589,983 |"
+  ]
+ },
+ {
+  "id": "final-044",
+  "type": "new calculation",
+  "question": "For each dollar of operating cash flow in 2025, how many dollars did Williams Companies put into capital expenditures?",
+  "answer": 0.8296032553407935,
+  "unit": "x",
+  "companies": [
+   "0000107263-26-000006"
+  ],
+  "evidence": [
+   "capex 2025-12-31: | Capital expenditures | Investing | (4,893) | (2,573) | (2,516) |",
+   "cfo 2025-12-31: | Net cash provided (used) by operating activities | Operating | $5,898 | $4,974 | $5,938 |"
+  ]
+ },
+ {
+  "id": "final-045",
+  "type": "new calculation",
+  "question": "How many dollars of revenue did Parsons generate in 2025 per dollar of total assets at year-end?",
+  "answer": 1.1030778222296636,
+  "unit": "x",
+  "companies": [
+   "0001193125-26-045495"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Revenue | $6,364,245 | $6,750,576 | $(386,331) | (5.7)% |",
+   "assets 2025-12-31: | Total assets | $5,769,534 | $5,487,962 |"
+  ]
+ },
+ {
+  "id": "final-046",
+  "type": "new calculation",
+  "question": "What percentage of MKS's 2025 revenue was spent on capital expenditures?",
+  "answer": 3.7649453065377765,
+  "unit": "%",
+  "companies": [
+   "0001193125-26-066820"
+  ],
+  "evidence": [
+   "capex 2025-12-31: | Purchases of property, plant and equipment | (148) | (118) | (87) |",
+   "revenue 2025-12-31: | Total net revenues | $3,931 | 100% | $3,586 | 100% |"
+  ]
+ },
+ {
+  "id": "final-047",
+  "type": "new calculation",
+  "question": "How often could Republic Services have paid its 2025 dividends out of its 2025 operating cash flow?",
+  "answer": 5.821138211382114,
+  "unit": "x",
+  "companies": [
+   "0001060391-26-000094"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided by operating activities | $4,296 | $3,936 |",
+   "dividends 2025-12-31: | Cash dividends paid | (738) | (687) | (638) |"
+  ]
+ },
+ {
+  "id": "final-048",
+  "type": "new calculation",
+  "question": "What did JetBlue Airways lose in total over 2023, 2024 and 2025? Add the three net losses.",
+  "answer": -1707.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001158463-26-000007"
+  ],
+  "evidence": [
+   "net_income 2023-12-31: | Net loss | $(602) | $(795) | $(310) |",
+   "net_income 2024-12-31: | Net loss | $(602) | $(795) | $(310) |",
+   "net_income 2025-12-31: | Net loss | $(602) | $(795) | $(310) |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-049",
+  "type": "new calculation",
+  "question": "What was Hubbell's average yearly net income over 2023, 2024 and 2025?",
+  "answer": 805.8333333333334,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-007500"
+  ],
+  "evidence": [
+   "net_income 2023-12-31: | Net income attributable to Hubbell Incorporated | 887.1 | 15.2% | 779.0 | 13.8% | 751.4 | 14.0% |",
+   "net_income 2024-12-31: | Net income attributable to Hubbell Incorporated | 887.1 | 15.2% | 779.0 | 13.8% | 751.4 | 14.0% |",
+   "net_income 2025-12-31: | Net income attributable to Hubbell Incorporated | 887.1 | 15.2% | 779.0 | 13.8% | 751.4 | 14.0% |"
+  ]
+ },
+ {
+  "id": "final-050",
+  "type": "new calculation",
+  "question": "How much of Erie Indemnity's 2025 operating cash flow was still there after paying the dividends?",
+  "answer": 432.38200000000006,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-010666"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided by operating activities | $686,657 | $611,249 | $381,205 |",
+   "dividends 2025-12-31: | Dividends paid to shareholders | (254,275) | (237,508) | (221,675) |"
+  ]
+ },
+ {
+  "id": "final-051",
+  "type": "difference",
+  "question": "How many dollars more did CVS Health take in during 2025 than during 2024?",
+  "answer": 29258.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000064803-26-000010"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Total revenues | 402,067 | 372,809 | 357,776 | 29,258 | 7.8% | 15,033 | 4.2% |",
+   "revenue 2024-12-31: | Total revenues | 402,067 | 372,809 | 357,776 | 29,258 | 7.8% | 15,033 | 4.2% |"
+  ]
+ },
+ {
+  "id": "final-052",
+  "type": "difference",
+  "question": "Whirlpool had less cash and cash equivalents at the end of 2025 than a year before. How much less, in dollars?",
+  "answer": -606.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000106640-26-000009"
+  ],
+  "evidence": [
+   "cash 2025-12-31: | Cash and cash equivalents | $669 | $1,275 |",
+   "cash 2024-12-31: | Cash and cash equivalents | $669 | $1,275 |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-053",
+  "type": "difference",
+  "question": "By how many dollars did Zebra Technologies's goodwill go up during 2025?",
+  "answer": 836.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-007668"
+  ],
+  "evidence": [
+   "goodwill 2025-12-31: | Goodwill | 4,727 | 3,891 |",
+   "goodwill 2024-12-31: | Goodwill | 4,727 | 3,891 |"
+  ]
+ },
+ {
+  "id": "final-054",
+  "type": "difference",
+  "question": "What is the dollar gap between Philip Morris International's net income in 2025 and in 2024?",
+  "answer": 4291.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net earnings attributable to PMI | $11,348 | $7,057 | $7,813 |",
+   "net_income 2024-12-31: | Net earnings attributable to PMI | $11,348 | $7,057 | $7,813 |"
+  ]
+ },
+ {
+  "id": "final-055",
+  "type": "difference",
+  "question": "How many dollars did Service Corporation International add to its share repurchases in 2025 compared with 2024?",
+  "answer": 207.28199999999998,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-007695"
+  ],
+  "evidence": [
+   "buybacks 2025-12-31: | Purchase of Company common stock | (461,015) | (253,733) | (544,844) |",
+   "buybacks 2024-12-31: | Purchase of Company common stock | (461,015) | (253,733) | (544,844) |"
+  ]
+ },
+ {
+  "id": "final-056",
+  "type": "difference",
+  "question": "C.H. Robinson Worldwide reached a higher operating income in 2025. How many dollars more than in 2023 was it?",
+  "answer": 280.35400000000004,
+  "unit": "usd_m",
+  "companies": [
+   "0001043277-26-000009"
+  ],
+  "evidence": [
+   "operating_income 2025-12-31: | Operating income | 794,961 | 669,141 | 514,607 |",
+   "operating_income 2023-12-31: | Operating income | 794,961 | 669,141 | 514,607 |"
+  ]
+ },
+ {
+  "id": "final-057",
+  "type": "difference",
+  "question": "In dollars, by how much did CVR Energy's operating cash flow shrink in 2025?",
+  "answer": -260.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001376139-26-000014"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Operating activities | $144 | $404 | $948 |",
+   "cfo 2024-12-31: | Operating activities | $144 | $404 | $948 |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-058",
+  "type": "difference",
+  "question": "How many dollars did Tenable spend on R&D in 2025 beyond what it spent in 2024?",
+  "answer": 42.045000000000016,
+  "unit": "usd_m",
+  "companies": [
+   "0001660280-26-000005"
+  ],
+  "evidence": [
+   "rnd 2025-12-31: | Research and development(1) | 223,669 | 181,624 | 153,163 |",
+   "rnd 2024-12-31: | Research and development(1) | 223,669 | 181,624 | 153,163 |"
+  ]
+ },
+ {
+  "id": "final-059",
+  "type": "difference",
+  "question": "Perrigo's total assets got smaller during 2025. How many dollars were lost?",
+  "answer": -1112.5,
+  "unit": "usd_m",
+  "companies": [
+   "0001585364-26-000009"
+  ],
+  "evidence": [
+   "assets 2025-12-31: | Total assets | $8,535.2 | $9,647.7 |",
+   "assets 2024-12-31: | Total assets | $8,535.2 | $9,647.7 |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-060",
+  "type": "difference",
+  "question": "AGCO went from a net loss in 2024 to a net profit in 2025. How many dollars lie between the two?",
+  "answer": 1151.3,
+  "unit": "usd_m",
+  "companies": [
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net income (loss) attributable to AGCO Corporation | $726.5 | 7.2% | $(424.8) | (3.6)% |",
+   "net_income 2024-12-31: | Net income (loss) attributable to AGCO Corporation | $726.5 | 7.2% | $(424.8) | (3.6)% |"
+  ]
+ },
+ {
+  "id": "final-061",
+  "type": "difference",
+  "question": "How many dollars of extra dividends did Williams Companies pay in 2025 compared to 2023?",
+  "answer": 263.0,
+  "unit": "usd_m",
+  "companies": [
+   "0000107263-26-000006"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Common dividends paid | Financing | (2,442) | (2,316) | (2,179) |",
+   "dividends 2023-12-31: | Common dividends paid | Financing | (2,442) | (2,316) | (2,179) |"
+  ]
+ },
+ {
+  "id": "final-062",
+  "type": "difference",
+  "question": "How far apart, in dollars, are Axcelis Technologies's sales in 2025 and 2024?",
+  "answer": -178.817,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Total revenue | ​ |  | $839,048 | ​ |  | $1,017,865 | ​ |  | $(178,817) | ​ | (17.6)% |  | ​ |",
+   "revenue 2024-12-31: | Total revenue | ​ |  | $839,048 | ​ |  | $1,017,865 | ​ |  | $(178,817) | ​ | (17.6)% |  | ​ |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "final-063",
+  "type": "difference",
+  "question": "By how many dollars did the inventories of Quaker Chemical rise in 2025?",
+  "answer": 38.304,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-010694"
+  ],
+  "evidence": [
+   "inventory 2025-12-31: | Inventories | 265,776 | 227,472 |",
+   "inventory 2024-12-31: | Inventories | 265,776 | 227,472 |"
+  ]
+ },
+ {
+  "id": "final-064",
+  "type": "companies",
+  "question": "Which had more revenue in 2025, Hubbell or Zebra Technologies?",
+  "answer": "Hubbell",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-007500",
+   "0001628280-26-007668"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Net sales |  | $5,844.6 |  | $5,628.5 |  | $5,372.9 |",
+   "revenue 2025-12-31: | Total Net sales | 5,396 | 4,981 | 4,584 | 8.3% | 8.7% |"
+  ],
+  "options": [
+   "Hubbell",
+   "Zebra Technologies"
+  ]
+ },
+ {
+  "id": "final-065",
+  "type": "companies",
+  "question": "Teradata, Tenable or Axcelis Technologies: which one invested the most in R&D in 2025?",
+  "answer": "Teradata",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-012671",
+   "0001660280-26-000005",
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "rnd 2025-12-31: | Research and development expenses | 280 | 16.8% | 284 | 16.2% |",
+   "rnd 2025-12-31: | Research and development(1) | 223,669 | 181,624 | 153,163 |",
+   "rnd 2025-12-31: | Research and development | ​ ​ ​ |  | $108,958 | ​ ​ ​ |  | $105,497 | ​ ​ ​ |  | $3,461 | ​ ​ ​ | 3.3% |  | ​ ​ ​ |"
+  ],
+  "options": [
+   "Teradata",
+   "Tenable",
+   "Axcelis Technologies"
+  ]
+ },
+ {
+  "id": "final-066",
+  "type": "companies",
+  "question": "Who earned a higher net income in 2025, Republic Services or O'Reilly Automotive?",
+  "answer": "O'Reilly Automotive",
+  "unit": "name",
+  "companies": [
+   "0001060391-26-000094",
+   "0000898173-26-000009"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net income | 2,139 | 2,044 | 1,731 |",
+   "net_income 2025-12-31: | Net income ($) (c)(d) |  | 2,538,209 |  | 2,386,680 |  | 2,346,581 |  | 2,172,650 |  | 2,164,685 |  | 1,752,302 |  | 1,391,042 |  | 1,324,487 |  | 1,133,804 |  | 1,037,691 |  |"
+  ],
+  "options": [
+   "Republic Services",
+   "O'Reilly Automotive"
+  ]
+ },
+ {
+  "id": "final-067",
+  "type": "companies",
+  "question": "Whose goodwill is larger at the end of 2025, CVS Health's or Philip Morris International's?",
+  "answer": "CVS Health",
+  "unit": "name",
+  "companies": [
+   "0000064803-26-000010",
+   "0001628280-26-005939"
+  ],
+  "evidence": [
+   "goodwill 2025-12-31: | Goodwill | 85,478 | 91,272 |",
+   "goodwill 2025-12-31: | Goodwill (Note 4) | 17,264 | 16,600 |"
+  ],
+  "options": [
+   "CVS Health",
+   "Philip Morris International"
+  ]
+ },
+ {
+  "id": "final-068",
+  "type": "companies",
+  "question": "Of FirstEnergy and Avista, who distributed less money as dividends in 2025?",
+  "answer": "Avista",
+  "unit": "name",
+  "companies": [
+   "0001031296-26-000046",
+   "0001193125-26-067872"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Common stock dividend payments | (1,016) | (970) | (906) |",
+   "dividends 2025-12-31: | Cash dividends paid | (159) | (150) | (141) |"
+  ],
+  "options": [
+   "FirstEnergy",
+   "Avista"
+  ]
+ },
+ {
+  "id": "final-069",
+  "type": "companies",
+  "question": "Who had the stronger revenue growth in 2025, Vericel or Compass?",
+  "answer": "Compass",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-012013",
+   "0001563190-26-000057"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Total revenue | $276,259 | $237,224 | $197,516 | $39,035 | 16.5% |",
+   "revenue 2024-12-31: | Total revenue | $276,259 | $237,224 | $197,516 | $39,035 | 16.5% |",
+   "revenue 2025-12-31: | Revenue | $6,961.6 | 100.0% | $5,629.1 | 100.0% | $4,885.0 | 100.0% |",
+   "revenue 2024-12-31: | Revenue | $6,961.6 | 100.0% | $5,629.1 | 100.0% | $4,885.0 | 100.0% |"
+  ],
+  "options": [
+   "Vericel",
+   "Compass"
+  ]
+ },
+ {
+  "id": "final-070",
+  "type": "companies",
+  "question": "In 2025, did Zebra Technologies or Hubbell increase its sales by the larger percentage?",
+  "answer": "Zebra Technologies",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-007668",
+   "0001628280-26-007500"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Total Net sales | 5,396 | 4,981 | 4,584 | 8.3% | 8.7% |",
+   "revenue 2024-12-31: | Total Net sales | 5,396 | 4,981 | 4,584 | 8.3% | 8.7% |",
+   "revenue 2025-12-31: | Net sales |  | $5,844.6 |  | $5,628.5 |  | $5,372.9 |",
+   "revenue 2024-12-31: | Net sales |  | $5,844.6 |  | $5,628.5 |  | $5,372.9 |"
+  ],
+  "options": [
+   "Zebra Technologies",
+   "Hubbell"
+  ]
+ },
+ {
+  "id": "final-071",
+  "type": "companies",
+  "question": "Among Williams Companies, Republic Services and FirstEnergy, who brought in the most cash from operations in 2025?",
+  "answer": "Williams Companies",
+  "unit": "name",
+  "companies": [
+   "0000107263-26-000006",
+   "0001060391-26-000094",
+   "0001031296-26-000046"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided (used) by operating activities | Operating | $5,898 | $4,974 | $5,938 |",
+   "cfo 2025-12-31: | Net cash provided by operating activities | $4,296 | $3,936 |",
+   "cfo 2025-12-31: | Net cash provided from operating activities | $3,700 | $2,891 | $1,387 |"
+  ],
+  "options": [
+   "Williams Companies",
+   "Republic Services",
+   "FirstEnergy"
+  ]
+ },
+ {
+  "id": "final-072",
+  "type": "companies",
+  "question": "Who made the biggest net loss in 2025: JetBlue Airways, Perrigo or GrafTech International?",
+  "answer": "Perrigo",
+  "unit": "name",
+  "companies": [
+   "0001158463-26-000007",
+   "0001585364-26-000009",
+   "0000931148-26-000017"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net loss | $(602) | $(795) | $(310) |",
+   "net_income 2025-12-31: | Net income (loss) | $(1,425.4) | $(171.8) | $(12.7) |",
+   "net_income 2025-12-31: | Net loss | (219,835) | (131,165) |"
+  ],
+  "options": [
+   "JetBlue Airways",
+   "Perrigo",
+   "GrafTech International"
+  ]
+ },
+ {
+  "id": "final-073",
+  "type": "companies",
+  "question": "Who has fewer total assets at the end of 2025, Douglas Dynamics or Axcelis Technologies?",
+  "answer": "Douglas Dynamics",
+  "unit": "name",
+  "companies": [
+   "0001437749-26-005316",
+   "0001104659-26-020461"
+  ],
+  "evidence": [
+   "assets 2025-12-31: | Total assets | $626,701 | $589,983 |",
+   "assets 2025-12-31: | Total assets | ​ |  | $1,361,351 | ​ |  | $1,348,781 | ​ |"
+  ],
+  "options": [
+   "Douglas Dynamics",
+   "Axcelis Technologies"
+  ]
+ },
+ {
+  "id": "final-074",
+  "type": "companies",
+  "question": "Did Service Corporation International or WEX spend more on repurchasing shares in 2025?",
+  "answer": "WEX",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-007695",
+   "0001309108-26-000010"
+  ],
+  "evidence": [
+   "buybacks 2025-12-31: | Purchase of Company common stock | (461,015) | (253,733) | (544,844) |",
+   "buybacks 2025-12-31: | Repurchases of common stock | (799.8) | (652.0) | (303.4) |"
+  ],
+  "options": [
+   "Service Corporation International",
+   "WEX"
+  ]
+ },
+ {
+  "id": "final-075",
+  "type": "companies",
+  "question": "Which one turns more of its sales into operating profit in 2025, in percent of revenue: Hubbell or Allison Transmission?",
+  "answer": "Allison Transmission",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-007500",
+   "0001193125-26-065627"
+  ],
+  "evidence": [
+   "operating_income 2025-12-31: | Operating income | 1,208.8 | 20.7% | 1,093.1 | 19.4% | 1,027.4 | 19.1% |",
+   "revenue 2025-12-31: | Net sales |  | $5,844.6 |  | $5,628.5 |  | $5,372.9 |",
+   "operating_income 2025-12-31: | Operating income | 880 | 29 | 992 | 31 |",
+   "revenue 2025-12-31: | Total Net Sales | $3,010 | $3,225 | (7)% |"
+  ],
+  "options": [
+   "Hubbell",
+   "Allison Transmission"
+  ]
+ },
+ {
+  "id": "final-076",
+  "type": "companies",
+  "question": "Who paid more income tax expense in 2025, Mohawk Industries or C.H. Robinson Worldwide?",
+  "answer": "C.H. Robinson Worldwide",
+  "unit": "name",
+  "companies": [
+   "0000851968-26-000011",
+   "0001043277-26-000009"
+  ],
+  "evidence": [
+   "tax 2025-12-31: | Income tax expense (4) | 98.8 | 0.9% | 128.2 | 1.2% | 84.9 | 0.8% |",
+   "tax 2025-12-31: | Provision for income taxes | 135,376 | 113,514 | 19.3% | 84,057 | 35.0% |"
+  ],
+  "options": [
+   "Mohawk Industries",
+   "C.H. Robinson Worldwide"
+  ]
+ },
+ {
+  "id": "final-077",
+  "type": "companies",
+  "question": "Who is sitting on more inventory at the end of 2025, Whirlpool or AGCO?",
+  "answer": "AGCO",
+  "unit": "name",
+  "companies": [
+   "0000106640-26-000009",
+   "0000880266-26-000010"
+  ],
+  "evidence": [
+   "inventory 2025-12-31: | Inventories | 2,307 | 2,035 |",
+   "inventory 2025-12-31: | Inventories, net | 2,709.3 | 2,731.3 |"
+  ],
+  "options": [
+   "Whirlpool",
+   "AGCO"
+  ]
+ },
+ {
+  "id": "final-078",
+  "type": "year",
+  "question": "2023, 2024 or 2025: in which of them did Tegna have the most revenue?",
+  "answer": "2024",
+  "unit": "year",
+  "companies": [
+   "0001193125-26-084392"
+  ],
+  "evidence": [
+   "revenue 2023-12-31: | Revenues | $2,711,998 | $3,101,971 | $2,910,930 |",
+   "revenue 2024-12-31: | Revenues: | $2,711,998 | $3,101,971 | (13%) |",
+   "revenue 2025-12-31: | Revenues: | $2,711,998 | $3,101,971 | (13%) |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "final-079",
+  "type": "year",
+  "question": "When did C.H. Robinson Worldwide make the largest net income: 2023, 2024 or 2025?",
+  "answer": "2025",
+  "unit": "year",
+  "companies": [
+   "0001043277-26-000009"
+  ],
+  "evidence": [
+   "net_income 2023-12-31: | Net income | $587,081 | $465,690 | 26.1% | $325,129 | 43.2% |",
+   "net_income 2024-12-31: | Net income | $587,081 | $465,690 | 26.1% | $325,129 | 43.2% |",
+   "net_income 2025-12-31: | Net income | $587,081 | $465,690 | 26.1% | $325,129 | 43.2% |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "final-080",
+  "type": "year",
+  "question": "Of the three years 2023 to 2025, which was Mohawk Industries's best by cash from operations?",
+  "answer": "2023",
+  "unit": "year",
+  "companies": [
+   "0000851968-26-000011"
+  ],
+  "evidence": [
+   "cfo 2023-12-31: | Net cash provided by operating activities | 1,056.2 | 1,133.9 | 1,329.2 |",
+   "cfo 2024-12-31: | Net cash provided by operating activities | 1,056.2 | 1,133.9 | 1,329.2 |",
+   "cfo 2025-12-31: | Net cash provided by operating activities | 1,056.2 | 1,133.9 | 1,329.2 |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "final-081",
+  "type": "year",
+  "question": "In what year did Atlas Energy Solutions have the highest operating income: 2023, 2024 or 2025?",
+  "answer": "2023",
+  "unit": "year",
+  "companies": [
+   "0001193125-26-067145"
+  ],
+  "evidence": [
+   "operating_income 2023-12-31: | Operating income (loss) | (10,910) | 113,876 | 265,130 |",
+   "operating_income 2024-12-31: | Operating income (loss) | (10,910) | 113,876 | 265,130 |",
+   "operating_income 2025-12-31: | Operating income (loss) | (10,910) | 113,876 | 265,130 |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "final-082",
+  "type": "year",
+  "question": "Which year was the weakest for Williams Companies's operating income: 2023, 2024 or 2025?",
+  "answer": "2024",
+  "unit": "year",
+  "companies": [
+   "0000107263-26-000006"
+  ],
+  "evidence": [
+   "operating_income 2023-12-31: | Operating income (loss) | 4,196 |  |  | 3,339 |  |  | 4,311 |",
+   "operating_income 2024-12-31: | Operating income (loss) | 4,196 |  |  | 3,339 |  |  | 4,311 |",
+   "operating_income 2025-12-31: | Operating income (loss) | 4,196 |  |  | 3,339 |  |  | 4,311 |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "final-083",
+  "type": "year",
+  "question": "O'Reilly Automotive bought back shares in 2023, 2024 and 2025. In which year did it spend the most on that?",
+  "answer": "2023",
+  "unit": "year",
+  "companies": [
+   "0000898173-26-000009"
+  ],
+  "evidence": [
+   "buybacks 2023-12-31: | Share repurchases, including fees |  | (53,522) | ​ |  | (536) | ​ |  | (77,196) | ​ |  | (3,073,423) | ​ |  | — | ​ |  | (3,151,155) |",
+   "buybacks 2024-12-31: | Share repurchases, including fees |  | (29,043) | ​ |  | (290) | ​ |  | (46,814) | ​ |  | (2,029,425) | ​ |  | — | ​ |  | (2,076,529) |",
+   "buybacks 2025-12-31: | Share repurchases, including fees |  | (22,728) | ​ |  | (228) | ​ |  | (39,716) | ​ |  | (2,057,018) | ​ |  | — | ​ |  | (2,096,962) |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "final-084",
+  "type": "year",
+  "question": "When did Douglas Dynamics bring in the most cash from operations: 2023, 2024 or 2025?",
+  "answer": "2025",
+  "unit": "year",
+  "companies": [
+   "0001437749-26-005316"
+  ],
+  "evidence": [
+   "cfo 2023-12-31: | Net cash provided by operating activities | $12,469 | $41,131 | $74,690 |",
+   "cfo 2024-12-31: | Net cash provided by operating activities | $12,469 | $41,131 | $74,690 |",
+   "cfo 2025-12-31: | Net cash provided by operating activities | $12,469 | $41,131 | $74,690 |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "final-085",
+  "type": "year",
+  "question": "Looking at 2023 to 2025, in which year did JetBlue Airways lose the most money?",
+  "answer": "2024",
+  "unit": "year",
+  "companies": [
+   "0001158463-26-000007"
+  ],
+  "evidence": [
+   "net_income 2023-12-31: | Net loss | $(602) | $(795) | $(310) |",
+   "net_income 2024-12-31: | Net loss | $(602) | $(795) | $(310) |",
+   "net_income 2025-12-31: | Net loss | $(602) | $(795) | $(310) |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "final-086",
+  "type": "year",
+  "question": "In which year was Tennant's net income the lowest: 2023, 2024 or 2025?",
+  "answer": "2025",
+  "unit": "year",
+  "companies": [
+   "0000097134-26-000008"
+  ],
+  "evidence": [
+   "net_income 2023-12-31: | Net income | $43.8 | $83.7 | $109.5 |",
+   "net_income 2024-12-31: | Net income | 43.8 | 3.6 | 83.7 | 6.5 |",
+   "net_income 2025-12-31: | Net income | 43.8 | 3.6 | 83.7 | 6.5 |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "final-087",
+  "type": "year",
+  "question": "Which of 2023, 2024 and 2025 saw the highest net income at Tootsie Roll Industries?",
+  "answer": "2025",
+  "unit": "year",
+  "companies": [
+   "0001104659-26-021621"
+  ],
+  "evidence": [
+   "net_income 2023-12-31: | Net earnings attributable to Tootsie Roll Industries, Inc. | ​ |  | $100,052 | ​ |  | $86,827 | ​ |  | $91,912 | ​ |",
+   "net_income 2024-12-31: | Net earnings attributable to Tootsie Roll Industries, Inc. | ​ |  | $100,052 | ​ |  | $86,827 | ​ |  | $91,912 | ​ |",
+   "net_income 2025-12-31: | Net earnings attributable to Tootsie Roll Industries, Inc. | ​ |  | $100,052 | ​ |  | $86,827 | ​ |  | $91,912 | ​ |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "final-088",
+  "type": "not available",
+  "question": "What did Hubbell earn in net income in 2010?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-089",
+  "type": "not available",
+  "question": "How much revenue did Adobe make in 2025?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-090",
+  "type": "not available",
+  "question": "What was Pfizer's net income in 2025?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-091",
+  "type": "not available",
+  "question": "How much cash and cash equivalents did Tenable hold at the end of 2013?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-092",
+  "type": "not available",
+  "question": "How much did Intel spend on R&D in its latest fiscal year?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-093",
+  "type": "not available",
+  "question": "How much will Zebra Technologies sell in 2030?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-094",
+  "type": "not available",
+  "question": "What revenue did O'Reilly Automotive make with its stores in Japan in 2025?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-095",
+  "type": "not available",
+  "question": "How much did CVS Health pay in dividends in 2009?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-096",
+  "type": "not available",
+  "question": "How much inventory did Erie Indemnity have at the end of 2025?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-097",
+  "type": "not available",
+  "question": "What were Whirlpool's total assets in 2011?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-098",
+  "type": "not available",
+  "question": "Who had more sales in 2025, Boeing or Airbus? Tell me the sales of the larger one.",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "final-099",
+  "type": "not available",
+  "question": "What did Republic Services spend on research and development in 2025?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ }
+]

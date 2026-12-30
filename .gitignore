@@ -5,3 +5,10 @@ data/filings_meta.json
 kaggle/data/
 __pycache__/
 .pytest_cache/
+data/training_*.jsonl
+results/*
+!results/final/
+results/final/*
+!results/final/summary.txt
+!results/final/frozen.txt
+.DS_Store

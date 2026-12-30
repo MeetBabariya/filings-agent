@@ -25,6 +25,7 @@ def test_marking():
     assert mark(m(7323), "x\nANSWER: $7,323 million") == "correct" and mark(m(7323), "7323") == "no answer" and mark(m(7323), "ANSWER: 7,323,000") == "wrong"
     assert mark(m(5), "ANSWER: NOT AVAILABLE") == "declined" and mark({"unit": "none", "answer": None}, "ANSWER: not available") == "correct"
     assert mark({"unit": "none", "answer": None}, "ANSWER: 12") == "wrong"
+    assert mark({"unit": "none", "answer": None}, "NOT AVAILABLE") == "correct" and mark(m(5), "NOT AVAILABLE.") == "declined"
     c = {"unit": "name", "answer": "Avista Corp", "options": ["Avista Corp", "Whirlpool Corp"]}
     assert mark(c, "ANSWER: Avista") == "correct" and mark(c, "ANSWER: Whirlpool Corp") == "wrong" and mark(c, "ANSWER: Avista Corp or Whirlpool Corp") == "wrong"
     assert mark({"unit": "%", "answer": 6.62}, "ANSWER: 6.6%") == "correct"
@@ -49,3 +50,7 @@ def test_agent_loop():
     r = solve([{"id": "a", "question": "q"}, {"id": "b", "question": "q"}], fake, Lib())
     assert r[0]["tools"] == ["search_report", "calculator"] and r[0]["output"] == "ANSWER: 250" and "ANSWER: 1" not in r[0]["messages"][2]["content"]
     assert r[1]["tools"] == ["error"] and r[1]["output"] == "ANSWER: NOT AVAILABLE"
+def test_broken_calls():
+    from agent import run_tool
+    assert run_tool(None, '<tool>{"name": "calculator", "expression": "6 / 2"}></tool>') == ("calculator", "3")
+    assert run_tool(None, '<tool>{"name": "calculator"')[0] == "error" and run_tool(None, "ANSWER: 5") is None

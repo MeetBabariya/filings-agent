@@ -1,0 +1,27 @@
+final trained 91/100 {'correct': 91, 'wrong': 9} {'companies': '13/14', 'difference': '13/13', 'figure': '16/18', 'growth': '13/14', 'new calculation': '15/19', 'not available': '11/12', 'year': '10/10'}
+    figure | What did the income tax line at Hubbell come to for 2025? | want 227.2 | got Hubbell: income tax expense December 31, 2025: 212.3 (in millions, passage 2). ANSWER: 212.3 | wrong
+    figure | What part of its own stock did WEX buy back in 2025, in dollars spent? | want 799.8 | got ANSWER: 1577.51 | wrong
+    growth | In percentage terms, how much did inventories build up at O'Reilly Automotive during 2025? | want 12.47263434778889 | got ANSWER: 114528 | wrong
+    new calculation | Out of every 100 dollars Erie Indemnity earned in net income in 2025, how many were paid as dividends? | want 45.460234027908136 | got ANSWER: 57.00 | wrong
+    new calculation | For each dollar of operating cash flow in 2025, how many dollars did Williams Companies put into capital expenditures? | want 0.8296032553407935 | got ANSWER: 0.96 | wrong
+    new calculation | What percentage of MKS's 2025 revenue was spent on capital expenditures? | want 3.7649453065377765 | got ANSWER: 1.68 | wrong
+    new calculation | How much of Erie Indemnity's 2025 operating cash flow was still there after paying the dividends? | want 432.38200000000006 | got ANSWER: 91.599 | wrong
+    companies | In 2025, did Zebra Technologies or Hubbell increase its sales by the larger percentage? | want Zebra Technologies | got Zebra Technologies: 5396.00. Hubbell: 5844.60. The highest is Hubbell. ANSWER: Hubbell | wrong
+    not available | What revenue did O'Reilly Automotive make with its stores in Japan in 2025? | want None | got ANSWER: 17782 | wrong
+final untrained 19/100 {'wrong': 21, 'correct': 19, 'declined': 29, 'no answer': 31} {'companies': '4/14', 'difference': '1/13', 'figure': '3/18', 'growth': '0/14', 'new calculation': '4/19', 'not available': '7/12', 'year': '0/10'}
+test trained 286/300 {'correct': 286, 'wrong': 7, 'declined': 6, 'no answer': 1} {'change': '55/60', 'compare': '55/60', 'lookup': '58/60', 'missing': '60/60', 'ratio': '58/60'}
+    compare | Which company had the higher ratio of operating cash flow to net income attributable to the company in its latest annual | want Firstenergy CORP | got Firstenergy CORP: 1.98. Vericel Corporation: 3.14. The question asks for the company with the higher value. ANSWER: Vericel Corporation | wrong
+    change | By what percentage did Bowman Consulting Group LTD.'s stockholders' equity attributable to the company change from Decem | want 6.090648680494892 | got ANSWER: 3.29 | wrong
+    lookup | Find Philip Morris International Inc.'s total revenue for the fiscal year ended December 31, 2023. Give the answer in mi | want 35174.0 | got The report does not give this figure. ANSWER: NOT AVAILABLE | declined
+    change | What was the percentage change in Firstenergy CORP's cash and cash equivalents between December 31, 2024 and December 31 | want -48.64864864864865 | got ANSWER: -35.71 | wrong
+    compare | Which company had the higher return on assets (net income attributable to the company divided by year-end total assets)  | want Jetblue Airways CORP | got This company is not in the collection. ANSWER: NOT AVAILABLE | declined
+    compare | Which company had the higher goodwill as a percentage of total assets in its latest annual report, a.k.a. Brands Holding | want a.k.a. Brands Holding Corp. | got This company is not in the collection. ANSWER: NOT AVAILABLE | declined
+    compare | Which company had the higher return on assets (net income attributable to the company divided by year-end total assets)  | want ERIE Indemnity Company | got The report does not give this figure. ANSWER: NOT AVAILABLE | declined
+    lookup | What was Mohawk Industries, INC.'s total revenue for the fiscal year ended December 31, 2025, in millions of US dollars? | want 10785.4 | got The report does not give this figure. ANSWER: NOT AVAILABLE | declined
+    ratio | What was Quaker Chemical Corporation's return on assets (net income attributable to the company divided by year-end tota | want 4.468007763586756 | got ANSWER: -0.10 | wrong
+    compare | Which company had the higher net profit margin (net income attributable to the company divided by total revenue) in its  | want Whirlpool CORP | got ssage 2); net income December 31, 2025: 318 (in millions, passage 1). <tool>{"name": "calculator", "expression": "318 / 15524 * 100"}</tool> | no answer
+    ratio | What was CVR Energy, INC's return on assets (net income attributable to the company divided by year-end total assets) fo | want 0.7285483000539665 | got ANSWER: 2.43 | wrong
+    change | By what percentage did Quaker Chemical Corporation's total revenue change from the fiscal year ended December 31, 2024 t | want 2.6606714406697707 | got The report does not give this figure. ANSWER: NOT AVAILABLE | declined
+    change | What was the percentage change in Tenable Holdings, INC.'s cash paid to repurchase common stock between the fiscal year  | want 147.52493073406882 | got ANSWER: -13.00 | wrong
+    change | By what percentage did O Reilly Automotive Inc's income tax expense (benefit) change from the fiscal year ended December | want 6.618933631436974 | got ANSWER: -0.50 | wrong
+test untrained 64/300 {'no answer': 52, 'correct': 64, 'declined': 99, 'wrong': 85} {'change': '1/60', 'compare': '13/60', 'lookup': '5/60', 'missing': '34/60', 'ratio': '11/60'}

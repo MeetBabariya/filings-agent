@@ -16,7 +16,7 @@ def worker(model, limit):
     from vllm import LLM, SamplingParams
     qs = json.load(open(tools.DATA / "questions_val.json"))[:limit]
     lib = tools.Library()
-    LEN = 24576
+    LEN = 20480  # the 4B model fits up to 22464 on one T4
     llm = LLM(model, dtype="half", max_model_len=LEN, gpu_memory_utilization=0.88, enable_prefix_caching=True)
     tok, sp = llm.get_tokenizer(), SamplingParams(temperature=0, max_tokens=700)
 

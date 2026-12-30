@@ -1,0 +1,1482 @@
+[
+ {
+  "id": "hard-000",
+  "type": "figure",
+  "question": "How much cash and cash equivalents was First Solar sitting on when it closed out 2025?",
+  "answer": 2803.514,
+  "unit": "usd_m",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "cash 2025-12-31: | Cash and cash equivalents | $2,803,514 | $1,621,376 |"
+  ]
+ },
+ {
+  "id": "hard-001",
+  "type": "figure",
+  "question": "What did Rollins bring in from customers over the whole of 2025?",
+  "answer": 3761.05,
+  "unit": "usd_m",
+  "companies": [
+   "0000084839-26-000008"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Revenues | $3,761,050 | $3,388,708 | 372,342 | 11.0 |"
+  ]
+ },
+ {
+  "id": "hard-002",
+  "type": "figure",
+  "question": "How much did PC Connection hand back to shareholders as dividends last year (2025)?",
+  "answer": 15.298,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-019108"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Dividend declaration |  | — | ​ |  | — | ​ |  | — | ​ |  | (15,298) |  |  | — |  | — | ​ |  | — | ​ |  | (15,298) |"
+  ]
+ },
+ {
+  "id": "hard-003",
+  "type": "figure",
+  "question": "I need the size of Aon's balance sheet at the end of 2025, meaning everything it owns.",
+  "answer": 50784.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-008116"
+  ],
+  "evidence": [
+   "assets 2025-12-31: | Total assets | $50,784 | $48,965 |"
+  ]
+ },
+ {
+  "id": "hard-004",
+  "type": "figure",
+  "question": "How much stock did Cadre Holdings have in its warehouses at year-end 2025, going by the balance sheet?",
+  "answer": 100.263,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-025862"
+  ],
+  "evidence": [
+   "inventory 2025-12-31: | Inventories | ​ |  | 100,263 | ​ |  | 82,351 |"
+  ]
+ },
+ {
+  "id": "hard-005",
+  "type": "figure",
+  "question": "What was the bottom line at Sensient Technologies in 2025?",
+  "answer": 134.489,
+  "unit": "usd_m",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net Earnings (GAAP) | $134,489 | $124,666 | 7.9% |"
+  ]
+ },
+ {
+  "id": "hard-006",
+  "type": "figure",
+  "question": "How much cash did the day-to-day business of Noble Corporation generate in 2025?",
+  "answer": 951.678,
+  "unit": "usd_m",
+  "companies": [
+   "0001895262-26-000076"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided by (used in) operating activities | $751,855 | $186,144 | $13,679 | $— | $951,678 |"
+  ]
+ },
+ {
+  "id": "hard-007",
+  "type": "figure",
+  "question": "How big was Mayville Engineering's loss for 2025?",
+  "answer": -8.11,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-023496"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net income (loss) and comprehensive income (loss) | ​ |  | $(8,110) | ​ |  | $25,968 | ​ |  | $7,844 |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "hard-008",
+  "type": "figure",
+  "question": "What was Mueller Industries's tax bill in its 2025 income statement?",
+  "answer": 247.351,
+  "unit": "usd_m",
+  "companies": [
+   "0000089439-26-000008"
+  ],
+  "evidence": [
+   "tax 2025-12-27: | Income tax expense | (247,351) | (205,076) | (220,762) |"
+  ]
+ },
+ {
+  "id": "hard-009",
+  "type": "figure",
+  "question": "What did Las Vegas Sands spend on buying back its own shares in 2025?",
+  "answer": 2217.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [
+   "buybacks 2025-12-31: | Repurchase of common stock | (2,217) | (1,750) |"
+  ]
+ },
+ {
+  "id": "hard-010",
+  "type": "figure",
+  "question": "How much did Las Vegas Sands put into building and upgrading its resorts, i.e. capital expenditures, in 2025?",
+  "answer": 1168.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [
+   "capex 2025-12-31: | Capital expenditures | (1,168) | (1,567) |"
+  ]
+ },
+ {
+  "id": "hard-011",
+  "type": "figure",
+  "question": "How much did engineers and scientists cost First Solar in 2025? I mean the R&D line.",
+  "answer": 233.421,
+  "unit": "usd_m",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "rnd 2025-12-31: | Research and development | $233,421 | $191,375 | $152,307 | $42,046 | 22% | $39,068 | 26% |"
+  ]
+ },
+ {
+  "id": "hard-012",
+  "type": "figure",
+  "question": "What bills does Zurn Elkay Water Solutions have to settle within a year, as of the end of 2025?",
+  "answer": 259.4,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-006372"
+  ],
+  "evidence": [
+   "current_liabilities 2025-12-31: | Total current liabilities | 259.4 | 247.8 |"
+  ]
+ },
+ {
+  "id": "hard-013",
+  "type": "figure",
+  "question": "How much goodwill is Aon carrying from past acquisitions at the end of 2025?",
+  "answer": 15797.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-008116"
+  ],
+  "evidence": [
+   "goodwill 2025-12-31: | Goodwill | 15,797 | 15,234 |"
+  ]
+ },
+ {
+  "id": "hard-014",
+  "type": "figure",
+  "question": "What were Cross Country Healthcare's sales two years before 2025?",
+  "answer": 2019.728,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-015791"
+  ],
+  "evidence": [
+   "revenue 2023-12-31: | Revenue from services | $1,054,293 | $1,344,004 | $2,019,728 |"
+  ]
+ },
+ {
+  "id": "hard-015",
+  "type": "figure",
+  "question": "Before interest and taxes, what did Willis Towers Watson's operations earn in 2025?",
+  "answer": 2234.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001193125-26-069307"
+  ],
+  "evidence": [
+   "operating_income 2025-12-31: | Income from operations | 2,234 | 23% | 627 | 6% |"
+  ]
+ },
+ {
+  "id": "hard-016",
+  "type": "figure",
+  "question": "What did Sensient Technologies pay its shareholders in dividends during 2024?",
+  "answer": 69.399,
+  "unit": "usd_m",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "dividends 2024-12-31: | Dividends paid | (69,614) | (69,399) | (69,222) |"
+  ]
+ },
+ {
+  "id": "hard-017",
+  "type": "figure",
+  "question": "What were all of Zurn Elkay Water Solutions's assets worth on the books when 2024 ended?",
+  "answer": 2648.5,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-006372"
+  ],
+  "evidence": [
+   "assets 2024-12-31: | Total assets | $2,679.4 | $2,648.5 |"
+  ]
+ },
+ {
+  "id": "hard-018",
+  "type": "growth",
+  "question": "How fast did First Solar's sales grow in 2025?",
+  "answer": 24.085054545705265,
+  "unit": "%",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Net sales | $5,219,376 | $4,206,289 | $3,318,602 | $1,013,087 | 24% | $887,687 | 27% |",
+   "revenue 2024-12-31: | Net sales | $5,219,376 | $4,206,289 | $3,318,602 | $1,013,087 | 24% | $887,687 | 27% |"
+  ]
+ },
+ {
+  "id": "hard-019",
+  "type": "growth",
+  "question": "Cross Country Healthcare's sales shrank in 2025. By how many percent?",
+  "answer": -21.55581382198267,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-015791"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Revenue from services | $1,054,293 | $1,344,004 | $(289,711) | (21.6)% |",
+   "revenue 2024-12-31: | Revenue from services | $1,054,293 | $1,344,004 | $(289,711) | (21.6)% |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "hard-020",
+  "type": "growth",
+  "question": "How much bigger, in percent, was Rollins's profit in 2025 than in 2023?",
+  "answer": 21.09357936531657,
+  "unit": "%",
+  "companies": [
+   "0000084839-26-000008"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net income | $526,705 | $466,379 | 60,326 | 12.9 |",
+   "net_income 2023-12-31: | NET INCOME | $526,705 | $466,379 | $434,957 |"
+  ]
+ },
+ {
+  "id": "hard-021",
+  "type": "growth",
+  "question": "By what percent did PC Connection raise its total dividend payments in 2025?",
+  "answer": 45.321554098983576,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-019108"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Dividend declaration |  | — | ​ |  | — | ​ |  | — | ​ |  | (15,298) |  |  | — |  | — | ​ |  | — | ​ |  | (15,298) |",
+   "dividends 2024-12-31: | Dividend declaration |  | — | ​ |  | — | ​ |  | — | ​ |  | (10,527) |  |  | — |  | — | ​ |  | — | ​ |  | (10,527) |"
+  ]
+ },
+ {
+  "id": "hard-022",
+  "type": "growth",
+  "question": "Did Solaris Energy Infrastructure pile on assets in 2025? Tell me the percentage increase.",
+  "answer": 89.57856019418679,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "assets 2025-12-31: | Total assets | $2,143,106 | $1,130,458 |",
+   "assets 2024-12-31: | Total assets | $2,143,106 | $1,130,458 |"
+  ]
+ },
+ {
+  "id": "hard-023",
+  "type": "growth",
+  "question": "Sensient Technologies's inventories went up during 2025. What is that in percent?",
+  "answer": 12.979800167249156,
+  "unit": "%",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "inventory 2025-12-31: | Inventories | 678,220 | 600,302 |",
+   "inventory 2024-12-31: | Inventories | 678,220 | 600,302 |"
+  ]
+ },
+ {
+  "id": "hard-024",
+  "type": "growth",
+  "question": "How much more did Las Vegas Sands take in during 2025 compared with 2023, in percent?",
+  "answer": 25.50134978789047,
+  "unit": "%",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Net revenues | $13,017 | $11,298 | $1,719 | 15.2% |",
+   "revenue 2023-12-31: | Net revenues | 13,017 | 11,298 | 10,372 |"
+  ]
+ },
+ {
+  "id": "hard-025",
+  "type": "growth",
+  "question": "By how many percent did Noble Corporation's cash pile grow over 2025?",
+  "answer": 90.61596503075175,
+  "unit": "%",
+  "companies": [
+   "0001895262-26-000076"
+  ],
+  "evidence": [
+   "cash 2025-12-31: | Cash and cash equivalents | $259,233 | $204,771 | $7,395 | $— | $471,399 |",
+   "cash 2024-12-31: | Cash and cash equivalents | $471,399 | $247,303 |"
+  ]
+ },
+ {
+  "id": "hard-026",
+  "type": "growth",
+  "question": "Year over year, how did Mueller Industries's operating profit develop in 2025, in percent?",
+  "answer": 24.423116114067046,
+  "unit": "%",
+  "companies": [
+   "0000089439-26-000008"
+  ],
+  "evidence": [
+   "operating_income 2025-12-27: | Operating income | 958,542 | 770,389 | 24.4 |",
+   "operating_income 2024-12-28: | Operating income | 958,542 | 770,389 | 24.4 |"
+  ]
+ },
+ {
+  "id": "hard-027",
+  "type": "growth",
+  "question": "How much did overhead costs (SG&A) at Cadre Holdings rise in 2025, in percent?",
+  "answer": 15.667338289446242,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-025862"
+  ],
+  "evidence": [
+   "sga 2025-12-31: | Selling, general and administrative | ​ |  | 183,128 | ​ |  | 158,323 | ​ | 15.7% |  |",
+   "sga 2024-12-31: | Selling, general and administrative | ​ |  | 183,128 | ​ |  | 158,323 | ​ | 15.7% |  |"
+  ]
+ },
+ {
+  "id": "hard-028",
+  "type": "growth",
+  "question": "First Solar cut back on capital spending in 2025. How large was the cut in percent?",
+  "answer": -42.99923463837973,
+  "unit": "%",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "capex 2025-12-31: | Purchases of property, plant and equipment | (869,875) | (1,526,076) | (1,386,775) |",
+   "capex 2024-12-31: | Purchases of property, plant and equipment | (869,875) | (1,526,076) | (1,386,775) |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "hard-029",
+  "type": "growth",
+  "question": "What was the percentage jump in Clearwater Analytics's goodwill during 2025?",
+  "answer": 1689.542207380479,
+  "unit": "%",
+  "companies": [
+   "0001866368-26-000011"
+  ],
+  "evidence": [
+   "goodwill 2025-12-31: | Goodwill | 1,270,056 | 70,971 |",
+   "goodwill 2024-12-31: | Goodwill | 1,270,056 | 70,971 |"
+  ]
+ },
+ {
+  "id": "hard-030",
+  "type": "growth",
+  "question": "How strongly did Information Services Group's net income rise in 2025, in percent?",
+  "answer": 229.02430433251143,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-024573"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net income | ​ ​ ​ |  | $9,341 | ​ ​ ​ |  | $2,839 | ​ |",
+   "net_income 2024-12-31: | Net income | ​ ​ ​ |  | $9,341 | ​ ​ ​ |  | $2,839 | ​ |"
+  ]
+ },
+ {
+  "id": "hard-031",
+  "type": "growth",
+  "question": "By how many percent did Zurn Elkay Water Solutions increase its net income in 2025?",
+  "answer": 23.59550561797754,
+  "unit": "%",
+  "companies": [
+   "0001628280-26-006372"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net income | $198.0 |",
+   "net_income 2024-12-31: | Net income | $198.0 | $160.2 | $112.7 |"
+  ]
+ },
+ {
+  "id": "hard-032",
+  "type": "new calculation",
+  "question": "What was First Solar's free cash flow in 2025? Take operating cash flow minus capital expenditures.",
+  "answer": 1187.23,
+  "unit": "usd_m",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided by operating activities | $2,057,105 | $1,217,999 | $602,260 |",
+   "capex 2025-12-31: | Purchases of property, plant and equipment | (869,875) | (1,526,076) | (1,386,775) |"
+  ]
+ },
+ {
+  "id": "hard-033",
+  "type": "new calculation",
+  "question": "Did Shenandoah Telecommunications burn cash in 2025? Work out operating cash flow less capital expenditures.",
+  "answer": -257.921,
+  "unit": "usd_m",
+  "companies": [
+   "0000354963-26-000125"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided by operating activities | 100,998 | 62,567 | 113,774 |",
+   "capex 2025-12-31: | Capital expenditures | (358,919) | (319,070) | (255,070) |"
+  ]
+ },
+ {
+  "id": "hard-034",
+  "type": "new calculation",
+  "question": "How much did Zurn Elkay Water Solutions return to its owners in 2025, counting both dividends and share buybacks?",
+  "answer": 223.8,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-006372"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Payment of common stock dividends | (63.9) | (56.6) | (50.4) |",
+   "buybacks 2025-12-31: | Repurchase of common stock | (159.9) | (150.2) | (125.1) |"
+  ]
+ },
+ {
+  "id": "hard-035",
+  "type": "new calculation",
+  "question": "Add up what PC Connection spent on dividends and buybacks in 2025.",
+  "answer": 91.563,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-019108"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Dividend declaration |  | — | ​ |  | — | ​ |  | — | ​ |  | (15,298) |  |  | — |  | — | ​ |  | — | ​ |  | (15,298) |",
+   "buybacks 2025-12-31: | Purchase of treasury shares | ​ |  | (76,265) | ​ | ​ | (12,375) | ​ | ​ | (5,392) |"
+  ]
+ },
+ {
+  "id": "hard-036",
+  "type": "new calculation",
+  "question": "What share of its 2025 profit did Rollins pay out as dividends?",
+  "answer": 62.25515231486316,
+  "unit": "%",
+  "companies": [
+   "0000084839-26-000008"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Cash dividends | — | — | — | — | (327,901) | (327,901) |",
+   "net_income 2025-12-31: | Net income | $526,705 | $466,379 | 60,326 | 12.9 |"
+  ]
+ },
+ {
+  "id": "hard-037",
+  "type": "new calculation",
+  "question": "How many percent of Sensient Technologies's 2025 earnings went to dividends?",
+  "answer": 51.761854129334,
+  "unit": "%",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Dividends paid | (69,614) | (69,399) | (69,222) |",
+   "net_income 2025-12-31: | Net Earnings (GAAP) | $134,489 | $124,666 | 7.9% |"
+  ]
+ },
+ {
+  "id": "hard-038",
+  "type": "new calculation",
+  "question": "What was Mueller Industries's working capital at the end of 2025, so current assets minus current liabilities?",
+  "answer": 2032.6109999999999,
+  "unit": "usd_m",
+  "companies": [
+   "0000089439-26-000008"
+  ],
+  "evidence": [
+   "current_assets 2025-12-27: | Total current assets | 2,445,745 | 2,012,229 |",
+   "current_liabilities 2025-12-27: | Total current liabilities | 413,134 | 397,987 |"
+  ]
+ },
+ {
+  "id": "hard-039",
+  "type": "new calculation",
+  "question": "How much would Cadre Holdings have left over at year-end 2025 if it used its current assets to pay all current liabilities?",
+  "answer": 261.371,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-025862"
+  ],
+  "evidence": [
+   "current_assets 2025-12-31: | Total current assets | ​ |  | 365,866 | ​ |  | 327,571 |",
+   "current_liabilities 2025-12-31: | Total current liabilities | ​ |  | 104,495 | ​ |  | 94,125 |"
+  ]
+ },
+ {
+  "id": "hard-040",
+  "type": "new calculation",
+  "question": "For every 100 dollars of sales in 2025, how many dollars did PC Connection spend on SG&A?",
+  "answer": 15.108714797618724,
+  "unit": "%",
+  "companies": [
+   "0001104659-26-019108"
+  ],
+  "evidence": [
+   "sga 2025-12-31: | Total SG&A expense | ​ |  | $434.0 | ​ |  | $422.3 | ​ |  | $405.9 | ​ |",
+   "revenue 2025-12-31: | Net sales | ​ |  | $2,872.7 | ​ |  | $2,802.1 | ​ |  | $2,850.6 | ​ |"
+  ]
+ },
+ {
+  "id": "hard-041",
+  "type": "new calculation",
+  "question": "How much of Rollins's 2025 revenue was eaten up by selling, general and administrative costs, in percent?",
+  "answer": 30.13073476821632,
+  "unit": "%",
+  "companies": [
+   "0000084839-26-000008"
+  ],
+  "evidence": [
+   "sga 2025-12-31: | Total sales, general and administrative | 1,133,232 | 30.1% | 1,015,067 | 30.0% |",
+   "revenue 2025-12-31: | Revenues | $3,761,050 | $3,388,708 | 372,342 | 11.0 |"
+  ]
+ },
+ {
+  "id": "hard-042",
+  "type": "new calculation",
+  "question": "What portion of First Solar's total assets was held in cash and cash equivalents at the end of 2025, in percent?",
+  "answer": 21.04533262869793,
+  "unit": "%",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "cash 2025-12-31: | Cash and cash equivalents | $2,803,514 | $1,621,376 |",
+   "assets 2025-12-31: | Total assets | $13,321,310 | $12,124,361 |"
+  ]
+ },
+ {
+  "id": "hard-043",
+  "type": "new calculation",
+  "question": "How many percent of everything Sensient Technologies owned at the end of 2025 was inventory?",
+  "answer": 30.221862568996453,
+  "unit": "%",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "inventory 2025-12-31: | Inventories | 678,220 | 600,302 |",
+   "assets 2025-12-31: | Total assets | $2,244,137 | $2,023,794 |"
+  ]
+ },
+ {
+  "id": "hard-044",
+  "type": "new calculation",
+  "question": "Solaris Energy Infrastructure invested heavily in 2025. How many times its operating cash flow did it spend on property, plant and equipment?",
+  "answer": 3.092992003978881,
+  "unit": "x",
+  "companies": [
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "capex 2025-12-31: | Investment in property, plant and equipment and equipment held for lease | (646,757) | (188,419) | (64,388) |",
+   "cfo 2025-12-31: | Net cash provided by operating activities | $209,104 | $59,367 | $149,737 |"
+  ]
+ },
+ {
+  "id": "hard-045",
+  "type": "new calculation",
+  "question": "How much revenue did Rollins make in 2025 for each dollar of assets it had at year-end?",
+  "answer": 1.197587153477303,
+  "unit": "x",
+  "companies": [
+   "0000084839-26-000008"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Revenues | $3,761,050 | $3,388,708 | 372,342 | 11.0 |",
+   "assets 2025-12-31: | Total assets | $3,140,523 | $2,819,695 |"
+  ]
+ },
+ {
+  "id": "hard-046",
+  "type": "new calculation",
+  "question": "What percentage of sales did Las Vegas Sands plough back into capital expenditures in 2025?",
+  "answer": 8.972881616347852,
+  "unit": "%",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [
+   "capex 2025-12-31: | Capital expenditures | (1,168) | (1,567) |",
+   "revenue 2025-12-31: | Net revenues | $13,017 | $11,298 | $1,719 | 15.2% |"
+  ]
+ },
+ {
+  "id": "hard-047",
+  "type": "new calculation",
+  "question": "How many times over did Noble Corporation's 2025 operating cash flow cover its dividends?",
+  "answer": 2.970577585776357,
+  "unit": "x",
+  "companies": [
+   "0001895262-26-000076"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided by (used in) operating activities | $751,855 | $186,144 | $13,679 | $— | $951,678 |",
+   "dividends 2025-12-31: | Dividend payments | — | — | (320,368) | — | (320,368) |"
+  ]
+ },
+ {
+  "id": "hard-048",
+  "type": "new calculation",
+  "question": "If you add 2023, 2024 and 2025 together, how much profit did First Solar make?",
+  "answer": 3651.05,
+  "unit": "usd_m",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "net_income 2023-12-31: | Net income | $1,528,229 | $1,292,044 | $830,777 |",
+   "net_income 2024-12-31: | Net income | $1,528,229 | $1,292,044 | $830,777 |",
+   "net_income 2025-12-31: | Net income | $1,528,229 | $1,292,044 | $830,777 |"
+  ]
+ },
+ {
+  "id": "hard-049",
+  "type": "new calculation",
+  "question": "On average, how much operating cash flow did Rollins generate per year from 2023 to 2025?",
+  "answer": 604.7086666666667,
+  "unit": "usd_m",
+  "companies": [
+   "0000084839-26-000008"
+  ],
+  "evidence": [
+   "cfo 2023-12-31: | Net cash provided by operating activities | 678,107 | 607,653 | 528,366 |",
+   "cfo 2024-12-31: | Net cash provided by operating activities | $678,107 | $607,653 | 70,454 | 11.6 |",
+   "cfo 2025-12-31: | Net cash provided by operating activities | $678,107 | $607,653 | 70,454 | 11.6 |"
+  ]
+ },
+ {
+  "id": "hard-050",
+  "type": "new calculation",
+  "question": "After paying for property, plant and equipment, how much of its 2025 operating cash flow did Cadre Holdings have left?",
+  "answer": 56.849,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-025862"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Net cash provided by operating activities | ​ ​ ​ |  | $63,705 | ​ |  | $31,777 |",
+   "capex 2025-12-31: | Purchase of property and equipment | ​ |  | (6,856) | ​ |  | (5,668) | ​ |  | (6,727) |"
+  ]
+ },
+ {
+  "id": "hard-051",
+  "type": "difference",
+  "question": "How many more dollars did First Solar sell in 2025 than in 2024?",
+  "answer": 1013.0870000000004,
+  "unit": "usd_m",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Net sales | $5,219,376 | $4,206,289 | $3,318,602 | $1,013,087 | 24% | $887,687 | 27% |",
+   "revenue 2024-12-31: | Net sales | $5,219,376 | $4,206,289 | $3,318,602 | $1,013,087 | 24% | $887,687 | 27% |"
+  ]
+ },
+ {
+  "id": "hard-052",
+  "type": "difference",
+  "question": "By how much did Cigna's share buybacks fall in 2025, in dollars?",
+  "answer": -3413.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001739940-26-000006"
+  ],
+  "evidence": [
+   "buybacks 2025-12-31: | Repurchase of common stock | (3,621) | (7,034) | (2,284) |",
+   "buybacks 2024-12-31: | Repurchase of common stock | (3,621) | (7,034) | (2,284) |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "hard-053",
+  "type": "difference",
+  "question": "How much cash and cash equivalents did Mueller Industries add during 2025?",
+  "answer": 329.7739999999999,
+  "unit": "usd_m",
+  "companies": [
+   "0000089439-26-000008"
+  ],
+  "evidence": [
+   "cash 2025-12-27: | Cash and cash equivalents | $1,367,003 | $1,037,229 |",
+   "cash 2024-12-28: | Cash and cash equivalents | $1,367,003 | $1,037,229 |"
+  ]
+ },
+ {
+  "id": "hard-054",
+  "type": "difference",
+  "question": "In dollars, how much lower were Cross Country Healthcare's total assets at the end of 2025 than a year earlier?",
+  "answer": -140.29999999999995,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-015791"
+  ],
+  "evidence": [
+   "assets 2025-12-31: | Total assets | $448,951 | $589,251 |",
+   "assets 2024-12-31: | Total assets | $448,951 | $589,251 |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "hard-055",
+  "type": "difference",
+  "question": "How much more did Las Vegas Sands earn from operations in 2025 than in 2023, in dollars?",
+  "answer": 505.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001300514-26-000013"
+  ],
+  "evidence": [
+   "operating_income 2025-12-31: | Operating income | 2,818 | 2,402 | 416 | 17.3% |",
+   "operating_income 2023-12-31: | Operating income | 2,818 | 2,402 | 2,313 |"
+  ]
+ },
+ {
+  "id": "hard-056",
+  "type": "difference",
+  "question": "Seadrill went from a profit in 2024 to a loss in 2025. How big was the swing in dollars?",
+  "answer": -523.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001737706-26-000010"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net (loss)/income | (77) | 446 | (523) | (117)% |",
+   "net_income 2024-12-31: | Net (loss)/income | (77) | 446 | (523) | (117)% |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "hard-057",
+  "type": "difference",
+  "question": "What did Aon add in goodwill during 2025, in dollars?",
+  "answer": 563.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-008116"
+  ],
+  "evidence": [
+   "goodwill 2025-12-31: | Goodwill | 15,797 | 15,234 |",
+   "goodwill 2024-12-31: | Goodwill | 15,797 | 15,234 |"
+  ]
+ },
+ {
+  "id": "hard-058",
+  "type": "difference",
+  "question": "How many extra dollars went into inventory at PC Connection between the end of 2024 and the end of 2025?",
+  "answer": 48.513000000000005,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-019108"
+  ],
+  "evidence": [
+   "inventory 2025-12-31: | Inventories, net | ​ |  | 143,567 | ​ |  | 95,054 |",
+   "inventory 2024-12-31: | Inventories, net | ​ |  | 143,567 | ​ |  | 95,054 |"
+  ]
+ },
+ {
+  "id": "hard-059",
+  "type": "difference",
+  "question": "Clearwater Analytics spent more on R&D in 2025. How much more, in dollars?",
+  "answer": 45.670000000000016,
+  "unit": "usd_m",
+  "companies": [
+   "0001866368-26-000011"
+  ],
+  "evidence": [
+   "rnd 2025-12-31: | Research and development(1) | 196,228 | 150,558 | 123,925 |",
+   "rnd 2024-12-31: | Research and development(1) | 196,228 | 150,558 | 123,925 |"
+  ]
+ },
+ {
+  "id": "hard-060",
+  "type": "difference",
+  "question": "By how many dollars did Aon's cash from operations improve in 2025?",
+  "answer": 446.0,
+  "unit": "usd_m",
+  "companies": [
+   "0001628280-26-008116"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Cash provided by operating activities | $3,481 | $3,035 |",
+   "cfo 2024-12-31: | Cash provided by operating activities | $3,481 | $3,035 |"
+  ]
+ },
+ {
+  "id": "hard-061",
+  "type": "difference",
+  "question": "How much more in dividends did Mueller Industries pay in 2025 than two years before?",
+  "answer": 42.182,
+  "unit": "usd_m",
+  "companies": [
+   "0000089439-26-000008"
+  ],
+  "evidence": [
+   "dividends 2025-12-27: | Dividends paid to stockholders of Mueller Industries, Inc. | $(109,050) | $(89,107) | $(66,868) |",
+   "dividends 2023-12-30: | Dividends paid to stockholders of Mueller Industries, Inc. | $(109,050) | $(89,107) | $(66,868) |"
+  ]
+ },
+ {
+  "id": "hard-062",
+  "type": "difference",
+  "question": "How far did Mayville Engineering's sales drop in 2025, in dollars?",
+  "answer": -35.117000000000075,
+  "unit": "usd_m",
+  "companies": [
+   "0001104659-26-023496"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Net sales | ​ |  | $546,487 | ​ |  | $581,604 | ​ |  | $588,425 |",
+   "revenue 2024-12-31: | Net sales | ​ |  | $546,487 | ​ |  | $581,604 | ​ |  | $588,425 |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "hard-063",
+  "type": "difference",
+  "question": "Nine Energy Service lost more in 2025 than in 2024. How much more, in dollars?",
+  "answer": -10.240000000000002,
+  "unit": "usd_m",
+  "companies": [
+   "0001532286-26-000005"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net loss | $(51,322) | $(41,082) | $(10,240) | 25% |",
+   "net_income 2024-12-31: | Net loss | $(51,322) | $(41,082) | $(10,240) | 25% |"
+  ],
+  "either_sign": true
+ },
+ {
+  "id": "hard-064",
+  "type": "companies",
+  "question": "Who sold more in 2025, Rollins or Mueller Industries?",
+  "answer": "Mueller Industries",
+  "unit": "name",
+  "companies": [
+   "0000084839-26-000008",
+   "0000089439-26-000008"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Revenues | $3,761,050 | $3,388,708 | 372,342 | 11.0 |",
+   "revenue 2025-12-27: | Net sales | $4,178,547 | $3,768,766 | 10.9% |"
+  ],
+  "options": [
+   "Rollins",
+   "Mueller Industries"
+  ]
+ },
+ {
+  "id": "hard-065",
+  "type": "companies",
+  "question": "Which one had the bigger pile of cash and cash equivalents at the end of 2025: First Solar, Las Vegas Sands or Aon?",
+  "answer": "Las Vegas Sands",
+  "unit": "name",
+  "companies": [
+   "0001274494-26-000021",
+   "0001300514-26-000013",
+   "0001628280-26-008116"
+  ],
+  "evidence": [
+   "cash 2025-12-31: | Cash and cash equivalents | $2,803,514 | $1,621,376 |",
+   "cash 2025-12-31: | Cash and cash equivalents | $3,841 | $3,650 |",
+   "cash 2025-12-31: | Cash, Short-term investments, and funds held on behalf of clients | 1,195 | 1,603 | $7,378 | 10,176 |"
+  ],
+  "options": [
+   "First Solar",
+   "Las Vegas Sands",
+   "Aon"
+  ]
+ },
+ {
+  "id": "hard-066",
+  "type": "companies",
+  "question": "Sensient Technologies, Cadre Holdings or Zurn Elkay Water Solutions: whose 2025 profit was the largest?",
+  "answer": "Zurn Elkay Water Solutions",
+  "unit": "name",
+  "companies": [
+   "0001140361-26-005311",
+   "0001104659-26-025862",
+   "0001628280-26-006372"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net Earnings (GAAP) | $134,489 | $124,666 | 7.9% |",
+   "net_income 2025-12-31: | Net income | ​ |  | $44,139 | ​ |  | $36,133 |",
+   "net_income 2025-12-31: | Net income | $198.0 |"
+  ],
+  "options": [
+   "Sensient Technologies",
+   "Cadre Holdings",
+   "Zurn Elkay Water Solutions"
+  ]
+ },
+ {
+  "id": "hard-067",
+  "type": "companies",
+  "question": "Between Aon and Willis Towers Watson, who carries more goodwill at the end of 2025?",
+  "answer": "Aon",
+  "unit": "name",
+  "companies": [
+   "0001628280-26-008116",
+   "0001193125-26-069307"
+  ],
+  "evidence": [
+   "goodwill 2025-12-31: | Goodwill | 15,797 | 15,234 |",
+   "goodwill 2025-12-31: | Goodwill | 8,938 | 8,799 |"
+  ],
+  "options": [
+   "Aon",
+   "Willis Towers Watson"
+  ]
+ },
+ {
+  "id": "hard-068",
+  "type": "companies",
+  "question": "Which company paid out less in dividends in 2025, Rollins or Noble Corporation?",
+  "answer": "Noble Corporation",
+  "unit": "name",
+  "companies": [
+   "0000084839-26-000008",
+   "0001895262-26-000076"
+  ],
+  "evidence": [
+   "dividends 2025-12-31: | Cash dividends | — | — | — | — | (327,901) | (327,901) |",
+   "dividends 2025-12-31: | Dividend payments | — | — | (320,368) | — | (320,368) |"
+  ],
+  "options": [
+   "Rollins",
+   "Noble Corporation"
+  ]
+ },
+ {
+  "id": "hard-069",
+  "type": "companies",
+  "question": "Who grew sales faster in 2025, First Solar or Solaris Energy Infrastructure?",
+  "answer": "Solaris Energy Infrastructure",
+  "unit": "name",
+  "companies": [
+   "0001274494-26-000021",
+   "0001628280-26-012501"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Net sales | $5,219,376 | $4,206,289 | $3,318,602 | $1,013,087 | 24% | $887,687 | 27% |",
+   "revenue 2024-12-31: | Net sales | $5,219,376 | $4,206,289 | $3,318,602 | $1,013,087 | 24% | $887,687 | 27% |",
+   "revenue 2025-12-31: | Total revenues | $622,205 | $313,091 | $309,114 |",
+   "revenue 2024-12-31: | Total revenues | $622,205 | $313,091 | $309,114 |"
+  ],
+  "options": [
+   "First Solar",
+   "Solaris Energy Infrastructure"
+  ]
+ },
+ {
+  "id": "hard-070",
+  "type": "companies",
+  "question": "Whose sales grew faster in 2025, Rollins's or Sensient Technologies's?",
+  "answer": "Rollins",
+  "unit": "name",
+  "companies": [
+   "0000084839-26-000008",
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "revenue 2025-12-31: | Revenues | $3,761,050 | $3,388,708 | 372,342 | 11.0 |",
+   "revenue 2024-12-31: | Revenues | $3,761,050 | $3,388,708 | 372,342 | 11.0 |",
+   "revenue 2025-12-31: | Revenue | $1,612,111 | $1,557,228 | $1,456,450 |",
+   "revenue 2024-12-31: | Revenue | $1,612,111 | $1,557,228 | $1,456,450 |"
+  ],
+  "options": [
+   "Rollins",
+   "Sensient Technologies"
+  ]
+ },
+ {
+  "id": "hard-071",
+  "type": "companies",
+  "question": "Which business generated more operating cash in 2025: Willis Towers Watson, Aon or Intercontinental Exchange?",
+  "answer": "Intercontinental Exchange",
+  "unit": "name",
+  "companies": [
+   "0001193125-26-069307",
+   "0001628280-26-008116",
+   "0001571949-26-000004"
+  ],
+  "evidence": [
+   "cfo 2025-12-31: | Operating activities | $1,775 | $1,512 |",
+   "cfo 2025-12-31: | Cash provided by operating activities | $3,481 | $3,035 |",
+   "cfo 2025-12-31: | Cash flows from operating activities | $4,662 | $4,609 | 1% | $4,609 | $3,542 | 30% |"
+  ],
+  "options": [
+   "Willis Towers Watson",
+   "Aon",
+   "Intercontinental Exchange"
+  ]
+ },
+ {
+  "id": "hard-072",
+  "type": "companies",
+  "question": "Of Nine Energy Service, Mayville Engineering and Cross Country Healthcare, which one lost the most money in 2025?",
+  "answer": "Cross Country Healthcare",
+  "unit": "name",
+  "companies": [
+   "0001532286-26-000005",
+   "0001104659-26-023496",
+   "0001628280-26-015791"
+  ],
+  "evidence": [
+   "net_income 2025-12-31: | Net loss | $(51,322) | $(41,082) | $(10,240) | 25% |",
+   "net_income 2025-12-31: | Net income (loss) and comprehensive income (loss) | ​ |  | $(8,110) | ​ |  | $25,968 | ​ |  | $7,844 |",
+   "net_income 2025-12-31: | Net loss attributable to common stockholders | $(94,852) | $(14,556) | $(80,296) | (551.6)% |"
+  ],
+  "options": [
+   "Nine Energy Service",
+   "Mayville Engineering",
+   "Cross Country Healthcare"
+  ]
+ },
+ {
+  "id": "hard-073",
+  "type": "companies",
+  "question": "Which has the smaller balance sheet at the end of 2025, Cadre Holdings or Mayville Engineering?",
+  "answer": "Mayville Engineering",
+  "unit": "name",
+  "companies": [
+   "0001104659-26-025862",
+   "0001104659-26-023496"
+  ],
+  "evidence": [
+   "assets 2025-12-31: | Total assets | ​ |  | $770,031 | ​ |  | $652,713 |",
+   "assets 2025-12-31: | Total assets | ​ |  | $563,640 | ​ |  | $445,570 |"
+  ],
+  "options": [
+   "Cadre Holdings",
+   "Mayville Engineering"
+  ]
+ },
+ {
+  "id": "hard-074",
+  "type": "companies",
+  "question": "Who spent more on R&D in 2025, First Solar or Clearwater Analytics?",
+  "answer": "First Solar",
+  "unit": "name",
+  "companies": [
+   "0001274494-26-000021",
+   "0001866368-26-000011"
+  ],
+  "evidence": [
+   "rnd 2025-12-31: | Research and development | $233,421 | $191,375 | $152,307 | $42,046 | 22% | $39,068 | 26% |",
+   "rnd 2025-12-31: | Research and development(1) | 196,228 | 150,558 | 123,925 |"
+  ],
+  "options": [
+   "First Solar",
+   "Clearwater Analytics"
+  ]
+ },
+ {
+  "id": "hard-075",
+  "type": "companies",
+  "question": "Which one keeps a larger part of sales as operating profit in 2025, Mueller Industries or First Solar?",
+  "answer": "First Solar",
+  "unit": "name",
+  "companies": [
+   "0000089439-26-000008",
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "operating_income 2025-12-27: | Operating income | 958,542 | 770,389 | 24.4 |",
+   "revenue 2025-12-27: | Net sales | $4,178,547 | $3,768,766 | 10.9% |",
+   "operating_income 2025-12-31: | Operating income | 1,596,864 | 1,394,420 | 857,266 |",
+   "revenue 2025-12-31: | Net sales | $5,219,376 | $4,206,289 | $3,318,602 | $1,013,087 | 24% | $887,687 | 27% |"
+  ],
+  "options": [
+   "Mueller Industries",
+   "First Solar"
+  ]
+ },
+ {
+  "id": "hard-076",
+  "type": "companies",
+  "question": "Which company put more money into share buybacks in 2025, CBRE or Intercontinental Exchange?",
+  "answer": "Intercontinental Exchange",
+  "unit": "name",
+  "companies": [
+   "0001138118-26-000005",
+   "0001571949-26-000004"
+  ],
+  "evidence": [
+   "buybacks 2025-12-31: | Repurchase of common stock | (968) | (627) | (665) |",
+   "buybacks 2025-12-31: | Repurchases of common stock | (1,294) | — | — |"
+  ],
+  "options": [
+   "CBRE",
+   "Intercontinental Exchange"
+  ]
+ },
+ {
+  "id": "hard-077",
+  "type": "companies",
+  "question": "Who had more inventory at the end of 2025, First Solar or Sensient Technologies?",
+  "answer": "First Solar",
+  "unit": "name",
+  "companies": [
+   "0001274494-26-000021",
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "inventory 2025-12-31: | Inventories | 736,734 | 1,084,384 |",
+   "inventory 2025-12-31: | Inventories | 678,220 | 600,302 |"
+  ],
+  "options": [
+   "First Solar",
+   "Sensient Technologies"
+  ]
+ },
+ {
+  "id": "hard-078",
+  "type": "year",
+  "question": "In which year did Sensient Technologies generate the most operating cash: 2023, 2024 or 2025?",
+  "answer": "2023",
+  "unit": "year",
+  "companies": [
+   "0001140361-26-005311"
+  ],
+  "evidence": [
+   "cfo 2023-12-31: | Net cash provided by operating activities | 127,826 | 157,151 | 169,697 |",
+   "cfo 2024-12-31: | Net cash provided by operating activities | 127,826 | 157,151 | 169,697 |",
+   "cfo 2025-12-31: | Net cash provided by operating activities | 127,826 | 157,151 | 169,697 |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "hard-079",
+  "type": "year",
+  "question": "When was Cross Country Healthcare's revenue highest: 2023, 2024 or 2025?",
+  "answer": "2023",
+  "unit": "year",
+  "companies": [
+   "0001628280-26-015791"
+  ],
+  "evidence": [
+   "revenue 2023-12-31: | Revenue from services | $1,054,293 | $1,344,004 | $2,019,728 |",
+   "revenue 2024-12-31: | Revenue from services | $1,054,293 | $1,344,004 | $(289,711) | (21.6)% |",
+   "revenue 2025-12-31: | Revenue from services | $1,054,293 | $1,344,004 | $(289,711) | (21.6)% |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "hard-080",
+  "type": "year",
+  "question": "First Solar's capital expenditures peaked in one of the years 2023, 2024 and 2025. Which one?",
+  "answer": "2024",
+  "unit": "year",
+  "companies": [
+   "0001274494-26-000021"
+  ],
+  "evidence": [
+   "capex 2023-12-31: | Purchases of property, plant and equipment | (869,875) | (1,526,076) | (1,386,775) |",
+   "capex 2024-12-31: | Purchases of property, plant and equipment | (869,875) | (1,526,076) | (1,386,775) |",
+   "capex 2025-12-31: | Purchases of property, plant and equipment | (869,875) | (1,526,076) | (1,386,775) |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "hard-081",
+  "type": "year",
+  "question": "Which of the years 2023, 2024 and 2025 was the least profitable for Cigna, by net income for shareholders?",
+  "answer": "2024",
+  "unit": "year",
+  "companies": [
+   "0001739940-26-000006"
+  ],
+  "evidence": [
+   "net_income 2023-12-31: | Shareholders' net income | $5,957 | $3,434 | $5,164 | $2,523 | 73% | $(1,730) | (34)% |  |",
+   "net_income 2024-12-31: | Shareholders' net income | $5,957 | $3,434 | $5,164 | $2,523 | 73% | $(1,730) | (34)% |  |",
+   "net_income 2025-12-31: | Shareholders' net income | $5,957 | $3,434 | $5,164 | $2,523 | 73% | $(1,730) | (34)% |  |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "hard-082",
+  "type": "year",
+  "question": "In which year did PC Connection make its highest net income: 2023, 2024 or 2025?",
+  "answer": "2024",
+  "unit": "year",
+  "companies": [
+   "0001104659-26-019108"
+  ],
+  "evidence": [
+   "net_income 2023-12-31: | Net income | ​ |  | $83,722 | ​ |  | $87,095 | ​ |  | $83,271 |",
+   "net_income 2024-12-31: | Net income | ​ |  | $83.7 | ​ |  | $87.1 | ​ |  | $(3.4) |",
+   "net_income 2025-12-31: | Net income | ​ |  | $83.7 | ​ |  | $87.1 | ​ |  | $(3.4) |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "hard-083",
+  "type": "year",
+  "question": "Looking at 2023, 2024 and 2025, when did Cadre Holdings generate the least operating cash?",
+  "answer": "2024",
+  "unit": "year",
+  "companies": [
+   "0001104659-26-025862"
+  ],
+  "evidence": [
+   "cfo 2023-12-31: | Net cash provided by operating activities | ​ |  | 63,705 | ​ |  | 31,777 | ​ |  | 73,209 |",
+   "cfo 2024-12-31: | Net cash provided by operating activities | ​ ​ ​ |  | $63,705 | ​ |  | $31,777 |",
+   "cfo 2025-12-31: | Net cash provided by operating activities | ​ ​ ​ |  | $63,705 | ​ |  | $31,777 |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "hard-084",
+  "type": "year",
+  "question": "When did Mayville Engineering earn the most from operations: 2023, 2024 or 2025?",
+  "answer": "2024",
+  "unit": "year",
+  "companies": [
+   "0001104659-26-023496"
+  ],
+  "evidence": [
+   "operating_income 2023-12-31: | Income (loss) from operations |  | ​ | (3,844) | ​ | ​ | 44,553 | ​ | ​ | 20,191 |",
+   "operating_income 2024-12-31: | Income from operations |  | ​ | (3,844) |  | (0.7)% |  | ​ | ​ | 44,553 |  | 7.7% |  | ​ | ​ | (48,397) |  | (108.6)% |  |",
+   "operating_income 2025-12-31: | Income from operations |  | ​ | (3,844) |  | (0.7)% |  | ​ | ​ | 44,553 |  | 7.7% |  | ​ | ​ | (48,397) |  | (108.6)% |  |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "hard-085",
+  "type": "year",
+  "question": "Of 2023, 2024 and 2025, which year saw the largest share buybacks at Cigna?",
+  "answer": "2024",
+  "unit": "year",
+  "companies": [
+   "0001739940-26-000006"
+  ],
+  "evidence": [
+   "buybacks 2023-12-31: | Repurchase of common stock | (3,621) | (7,034) | (2,284) |",
+   "buybacks 2024-12-31: | Repurchase of common stock | (3,621) | (7,034) | (2,284) |",
+   "buybacks 2025-12-31: | Repurchase of common stock | (3,621) | (7,034) | (2,284) |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "hard-086",
+  "type": "year",
+  "question": "Which year was best for Noble Corporation in terms of net income: 2023, 2024 or 2025?",
+  "answer": "2023",
+  "unit": "year",
+  "companies": [
+   "0001895262-26-000076"
+  ],
+  "evidence": [
+   "net_income 2023-12-31: | Net income (loss) | $216,717 | $448,353 | $481,902 |",
+   "net_income 2024-12-31: | Net income (loss) | $216,717 | $448,353 | $481,902 |",
+   "net_income 2025-12-31: | Net income (loss) | $216,717 | $448,353 | $481,902 |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "hard-087",
+  "type": "year",
+  "question": "In which of the years 2023, 2024 and 2025 did Westinghouse Air Brake Technologies generate the most cash from operations?",
+  "answer": "2024",
+  "unit": "year",
+  "companies": [
+   "0001628280-26-008067"
+  ],
+  "evidence": [
+   "cfo 2023-12-31: | Net cash provided by operating activities | 1,759 | 1,834 | 1,201 |",
+   "cfo 2024-12-31: | Operating activities | $1,759 | $1,834 |",
+   "cfo 2025-12-31: | Operating activities | $1,759 | $1,834 |"
+  ],
+  "options": [
+   "2023",
+   "2024",
+   "2025"
+  ]
+ },
+ {
+  "id": "hard-088",
+  "type": "not available",
+  "question": "What was Rollins's revenue back in 2012?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-089",
+  "type": "not available",
+  "question": "How much profit did Netflix make in 2025?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-090",
+  "type": "not available",
+  "question": "What were Starbucks' sales in 2025?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-091",
+  "type": "not available",
+  "question": "How much cash did First Solar have at the end of 2011?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-092",
+  "type": "not available",
+  "question": "Can you tell me how much Nike spent on dividends in its latest year?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-093",
+  "type": "not available",
+  "question": "What will Rollins's revenue be in 2031?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-094",
+  "type": "not available",
+  "question": "How much did Las Vegas Sands earn from its casino in Tokyo in 2025?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-095",
+  "type": "not available",
+  "question": "What was Cadre Holdings's total debt back in 2008?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-096",
+  "type": "not available",
+  "question": "How much inventory did Clearwater Analytics hold at the end of 2025?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-097",
+  "type": "not available",
+  "question": "What was Sensient Technologies's net income in 2009?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-098",
+  "type": "not available",
+  "question": "Which had the higher revenue in 2025, Tesla or Ford? Give me the revenue of the winner.",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ },
+ {
+  "id": "hard-099",
+  "type": "not available",
+  "question": "How much did Mueller Industries make in sales during 2014?",
+  "answer": null,
+  "unit": "none",
+  "companies": [],
+  "evidence": []
+ }
+]

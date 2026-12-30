@@ -67,7 +67,8 @@ def passages(text):
 def boost(p):
     lead, _, table = p.partition("\n|")
     rows = table.count("\n|")
-    return (TABLE if rows >= 2 else 1) * (MAIN if rows >= 10 and STATEMENT.search(lead) else 1)
+    title = lead[-200:] + "\n" + "\n".join(table.split("\n")[:2])  # some reports print the title inside the table
+    return (TABLE if rows >= 2 else 1) * (MAIN if rows >= 10 and STATEMENT.search(title) else 1)
 
 
 class Library:

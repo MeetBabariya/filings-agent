@@ -1,0 +1,2 @@
+{"id": "meetbabariya/filings-agent-lora2", "title": "filings-agent-lora2", "code_file": "lora2.py", "language": "python", "kernel_type": "script",
+ "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": ["meetbabariya/filings-agent-data"], "competition_sources": [], "kernel_sources": []}

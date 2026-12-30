@@ -6,7 +6,10 @@ NONE = re.compile(r"not (available|found|reported|disclosed)|n/a|unavailable", r
 
 def final(text):
     m = re.findall(r"ANSWER:\s*(.+)", text or "")
-    return m[-1].strip().strip("*` ") if m else None
+    if m:
+        return m[-1].strip().strip("*` ")
+    t = (text or "").strip().strip("*`. ")
+    return t if NONE.fullmatch(t) else None  # a bare "NOT AVAILABLE" is a clear answer
 
 
 def number(s):
@@ -27,6 +30,8 @@ def mark(q, text):
         return "correct" if NONE.search(a) else "wrong"
     if NONE.search(a):
         return "declined"
+    if q["unit"] == "year":
+        return "correct" if set(re.findall(r"20\d\d", a)) == {q["answer"]} else "wrong"
     if q["unit"] == "name":
         k = lambda n: re.sub(r"[^a-z0-9]", "", n.lower())
         names = q["options"]
@@ -35,5 +40,7 @@ def mark(q, text):
     x, y = number(a), q["answer"]
     if x is None:
         return "no answer"
+    if q.get("either_sign"):
+        x, y = abs(x), abs(y)
     tol = {"usd_m": max(0.005 * abs(y), 0.06), "%": max(0.01 * abs(y), 0.15), "x": max(0.01 * abs(y), 0.015)}[q["unit"]]
     return "correct" if abs(x - y) <= tol else "wrong"
